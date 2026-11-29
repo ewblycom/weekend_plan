@@ -186,10 +186,17 @@ function placeItems() {
   }));
 }
 function inRange(a = S.from, b = S.to, ru = S.ru) { return S.events.filter((e) => overlaps(e, a, b) && (!ru || e.lang === "ru")); }
+const DISLIKE = 0.06;   // насколько ниже среднего по ленте должен быть вкусовой балл, чтобы событие считалось «не твоим» (абсолютный порог не годится: людей, которые в основном листают «мимо», он бы ставил в минус всё)
 function deck() {
   const t0 = (e) => dayOf(e) + (timeOf(e) || "99");
   let xs = inRange().filter((e) => (!S.cats.size || S.cats.has(e.category)) && S.decided[e.id] === undefined);
-  xs.sort((x, y) => tier(x) - tier(y) || (tier(x) === 0 ? t0(x).localeCompare(t0(y)) : 0) || y.score - x.score);
+  // вкус: чем больше решений (лайк/мимо), тем сильнее лента подстраивается; заведомо «не твоё» уходит в конец колоды, а не пропадает
+  const ts = new Map(xs.map((e) => [e.id, Taste.score(S.taste, e)]));
+  const conf = Taste.confidence(S.taste);
+  const mean = xs.length ? [...ts.values()].reduce((a, b) => a + b, 0) / xs.length : 0;
+  const unlike = (e) => (conf >= 0.5 && ts.get(e.id) < mean - DISLIKE ? 1 : 0);
+  const rank = (e) => Taste.blend(S.taste, e, e.score);
+  xs.sort((x, y) => unlike(x) - unlike(y) || tier(x) - tier(y) || rank(y) - rank(x) || t0(x).localeCompare(t0(y)));
   if (S.top) { const i = xs.findIndex((e) => e.id === S.top); if (i > 0) xs.unshift(xs.splice(i, 1)[0]); }
   return xs;
 }
