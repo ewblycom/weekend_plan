@@ -432,7 +432,7 @@
 "https://prague.eu/cs/akce/dyzajn-market-zima/": {
 "booking": null,
 "description": "Letošní sérii Dyzajn marketů zakončí v Holešovické tržnici vánoční trh. Dyzajn market je výběrový trh autorské tvorby, kde můžete nakupovat originální dárky a podpořit tak 200+ lokálních značek a dyzajnérů. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Akce se účastní lokální tvůrci z České republiky, Slovenska, Maďarska, Rakouska, Ukrajiny a Itálie. Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci. Součástí akce je také pestrý food festival s výběrovou kávou, street foodem i sladkými a slanými specialitami pro vegetariány, vegany i milovníky masa.",
-"fetched": "2026-11-21",
+"fetched": "2026-11-29",
 "link": "https://www.holesovickatrznice.cz",
 "slots": []
 },
@@ -1358,6 +1358,13 @@
 "link": "https://cs.wikipedia.org/wiki/Praha-Bran%C3%ADk_(n%C3%A1dra%C5%BE%C3%AD)",
 "slots": []
 },
+"https://prague.eu/cs/akce/milujeme-betlemy/": {
+"booking": null,
+"description": "'Světlo a pohyb' jsou hlavní téma letošní výstavy. Uvidíte tedy zatím největší množství mechanických betlémů, které jsme kdy vystavovali. A i světel a světýlek si také užijete více, než kdy jindy. Vystavujeme především práce současných betlemářů. Betlémy pečlivě vybíráme z celé ČR tak, abychom Vám představili využití různých materiálů a pestrost technologií. Vedle nových betlémů vystavujeme i renovace starších betlémů.  Tvorba betlémů v Čechách byla a je velmi oblíbená. Je tedy z čeho vybírat. Těšíme se, že vás naše expozice bude inspirovat k vlastní tvorbě betlémů, případně i ke společnému vystavování.",
+"fetched": "2026-11-29",
+"link": "https://brevnovskyklaster.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/mint-market-vanoce/": {
 "booking": null,
 "description": "MINT Market v Holešovické tržnici opět před Vánoci představí tvorbu designérů a tvůrců z České republiky i ze zahraničí a nabídne možnost pořídit originální vánoční dárky v předstihu, pohodlně pod jednou střechou. Právě autorská tvorba, malé série a osobní přístup patří k tomu, co na MINT Marketech pořádaných po celé republice láká pravidelné návštěvníky. V hale 13 se představí více než sto značek s autorskou módou, ručně vyráběnými šperky, kabelkami, přírodní kosmetikou, sójovými svíčkami, papírenským zbožím, porcelánem, keramikou, bytovými doplňky i výrobky pro děti a domácí mazlíčky. MINT Market je příležitostí nasát předvánoční atmosféru, objevit nové značky a dopřát si něco dobrého k jídlu i pití.",
@@ -2038,6 +2045,13 @@
 "description": "Pražské tramvaje, autobusy i trolejbusy se opět zahalí do vánoční výzdoby. Dopravní podnik hl. m. Prahy zve na slavnostní zahájení Vánoční flotily v areálu Muzea MHD ve Střešovicích, kde návštěvníky čeká sváteční program, hudební vystoupení, rozsvícení vozidel i tradiční průvod vánočně vyzdobených vozů centrem metropole.",
 "fetched": "2026-11-25",
 "link": "https://www.dpp.cz/vanoce",
+"slots": []
+},
+"https://prague.eu/cs/akce/vanocni-jarmark/": {
+"booking": null,
+"description": "Tradiční Vánoční jarmark Švandova divadla se vrací do Peškovky!",
+"fetched": "2026-11-29",
+"link": "https://www.peskovka.cz/inscenace/898/vanocni-jarmark/7074",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-koncert-rainbow-gospel/": {
