@@ -124,7 +124,7 @@
 "https://prague.eu/cs/akce/bara-mrazkova-charge-flipping/": {
 "booking": null,
 "description": "Co se stane s nerostem, když se jeho význam začne odvíjet od očekávání budoucnosti?    Sólová výstava Báry Mrázkové zkoumá, jak se nerostné materiály proměňují ve vědecky měřitelné a ekonomicky obchodovatelné hodnoty.    Audiovizuální esej a imerzivní instalace odhalují způsoby, jimiž se komplexita přírodních materiálů převádí do dat a parametrů, které určují jejich význam pro současné i budoucí technologie. Výstava se zaměřuje na způsoby, jakými jsou nerosty zobrazovány a představovány trhu, a zároveň na to, jak se při tomto procesu vytrácí jejich materiální původ a širší ekologické, ekonomické a geopolitické souvislosti. Otevírá tak otázku, jak hodnotu nerostů vedle jejich fyzických vlastností určují také potřeby technologií a představy o budoucnosti.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://etcgalerie.cz",
 "slots": []
 },
@@ -234,7 +234,7 @@
 "https://prague.eu/cs/akce/certi-na-certovce/": {
 "booking": "https://www.certinacertovce.cz/event-details/certi-na-certovce-2026-2",
 "description": "5. prosince 2026 znovu ožijí břehy Vltavy oblíbenou rodinnou akcí Čerti na Čertovce. Každoroční mikulášské plavby promění okolí pražské Čertovka v pohádkovou scénu plnou ohně, čertovských příběhů a napětí, které děti milují. Na březích se rozparádí čertovská cháska a z temných zákoutí bude vyprávět strašidelné, ale laskavé příběhy. Na palubě celodřevěných lodí však zůstanete v teple a bezpečí. Během přibližně 30minutové plavby na lodích typu Vodouch a Bivoj potkáte nejen čerty, ale i anděla a samotného Mikuláše, který hodné děti náležitě odmění. Přijďte si užít kouzelnou atmosféru adventní Prahy z hladiny řeky a dopřejte dětem nezapomenutelný mikulášský zážitek.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.certinacertovce.cz/",
 "slots": []
 },
@@ -331,7 +331,7 @@
 "https://prague.eu/cs/akce/dido-a-aeneas/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/dido-a-aeneas-bRrriJXeQGytfiUJb2hc1w",
 "description": "Mistrovské dílo barokní opery, plné emocí a tajemství. Dido a Aeneas, ve světě i u nás neznámější dílo Henryho Purcella, je intimním a melancholickým hudebním ztvárněním Vergiliova příběhu o osudové lásce královny Dido a trójského hrdiny Aenea.",
-"fetched": "2026-11-22",
+"fetched": "2026-12-01",
 "link": "https://www.narodni-divadlo.cz/cs/predstaveni/dido-a-aeneas-bRrriJXeQGytfiUJb2hc1w?t=2026-01-15-19-00",
 "slots": [
 {
@@ -904,7 +904,7 @@
 "https://prague.eu/cs/akce/hrncirske-a-remeslne-trhy/": {
 "booking": null,
 "description": "Tradiční hrnčířské trhy se z Berouna v předvánočním období stěhují do Prahy. Ti, kdo mají rádi výrobky z hlíny, tak mají příležitost k nákupům na ploše před Průmyslovým palácem. Keramika a umělecká užitá řemesla v nepřeberném množství od 130 řemeslníků z celé České republiky.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://navystavisti.cz/udalosti/hrncirske-a-remeslne-trhy/?termin=5&program=154",
 "slots": []
 },
@@ -983,7 +983,7 @@
 "https://prague.eu/cs/akce/karlinske-vanocni-trhy/": {
 "booking": null,
 "description": "Nasajte kouzlo adventu na Karlínském náměstí. V neděli 6. prosince vás čekají tradiční vánoční trhy plné sváteční atmosféry, vůně svařeného vína, vánočních dobrot a oblíbených koled. Chybět nebude dřevěný betlém ani Ježíškova pošta, kde mohou děti odeslat svá přání Ježíškovi. Zůstaňte až do setmění a vychutnejte si pohled na slavnostně rozsvícený vánoční strom a kostel sv. Cyrila a Metoděje.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.facebook.com/events/912311148165753",
 "slots": []
 },
@@ -1092,7 +1092,7 @@
 "https://prague.eu/cs/akce/la-pelicula/": {
 "booking": null,
 "description": "Festival španělských filmů La Película se po několika letech vrací v plnohodnotné podobě a letos zve diváky do tajemné Galicie, regionu s bohatou vypravěčskou tradicí a osobitou filmovou tvorbou. Od 3. do 6. prosince uvede kino Atlas výběr oceňovaných současných snímků, které zachycují místní legendy, hledání domova, rodinné vztahy i nečekaná životní setkání. Program obohatí restaurovaný němý film Carmiña, květ Galicie s živým hudebním doprovodem a festivalový hit Sirat, oceněný na festivalu v Cannes, Evropskými filmovými cenami i španělskými cenami Goya. Přehlídku doplní také debaty zaměřené na kulturní, historické a turistické bohatství Galicie.",
-"fetched": "2026-11-22",
+"fetched": "2026-12-01",
 "link": "https://www.lapelicula.cz/#program",
 "slots": []
 },
@@ -1297,7 +1297,7 @@
 "https://prague.eu/cs/akce/mikulas-na-kampe/": {
 "booking": null,
 "description": "Mikuláš na Kampě patří k tradičním pražským předvánočním akcím, jejíž součástí je také slavnostní rozsvícení vánočního stromu. Návštěvníky čeká setkání s Mikulášem, anděly a čerty, mikulášská nadílka pro děti i bohatý doprovodný program. V romantickém prostředí ostrova Kampa nebudou chybět vánoční dobroty, tradiční malostranský betlém ani jedinečná adventní atmosféra historické Malé Strany.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://sopmsh.estranky.cz/clanky/co-se-chysta/vanoce-na-kampe-----2026.html",
 "slots": []
 },
@@ -1311,28 +1311,28 @@
 "https://prague.eu/cs/akce/mikulas-v-muzeu-mhd/": {
 "booking": "https://www.dpp.cz/zabava-a-zazitky/historie-dpp/muzeum-mhd",
 "description": "Mikulášské odpoledne ve vozovně Střešovice. Cinkot tramvají vystřídá mikulášský zvoneček. Mikuláš, anděl a čert potěší děti mezi historickými exponáty muzea MHD.",
-"fetched": "2026-11-23",
-"link": "https://www.dpp.cz/spolecnost/aktuality/detail/66_3256-kalendar-akci-2026",
+"fetched": "2026-12-01",
+"link": "https://www.dpp.cz/mikulas",
 "slots": []
 },
 "https://prague.eu/cs/akce/mikulas-v-narodopisnem-muzeu/": {
 "booking": "https://www.nm.cz/navstivte-nas/program/akce/mikulas-v-narodopisnem-muzeu1",
 "description": "Vydejte se s dětmi do Národopisného muzea na tradiční mikulášské odpoledne! Čeká vás setkání s Mikulášem, andělem a čertem, připomenutí lidových zvyků i tvořivé dílny, ve kterých si děti vyrobí čertíka ze sušených švestek nebo slaměný řetěz na vánoční stromeček. Užijte si příjemnou předvánoční atmosféru a objevte kouzlo českých lidových tradic.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.nm.cz/navstivte-nas/program/akce/mikulas-v-narodopisnem-muzeu1",
 "slots": []
 },
 "https://prague.eu/cs/akce/mikulas-v-zoo/": {
 "booking": "https://www.zoopraha.cz/navsteva/program/week.listevents/2026/11/12/-",
 "description": "5. prosince zavítá do Zoo Praha Mikuláš, anděl i čert, kteří se postarají o pravou předvánoční atmosféru a potěší zejména nejmenší návštěvníky. Součástí programu bude také tematické komentované krmení ďáblů medvědovitých v Darwinově kráteru, kde se symbolicky setká pohádkový čert se svým zvířecím jmenovcem. Mikulášská nadílka, zábava pro děti i nevšední zážitky se zvířaty udělají z návštěvy zoo příjemné adventní zastavení pro celou rodinu.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.zoopraha.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/mikulas-ve-stare-cistirne/": {
 "booking": "https://vstupenky.staracistirna.cz/ticket/detail/4582",
 "description": "Mikulášskou atmosféru v industriálním prostředí Staré čistírny odpadních vod v Bubenči oživí představení Mikulášské divadlo ve Staré čistírně. Představení v podání Sacra Cirkus nabídne jedinečnou kombinaci pohádky a ohnivé show. Těšit se můžete i na Mikuláše na chůdách, anděla a čerty chrlící oheň.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://vstupenky.staracistirna.cz/ticket/detail/1621",
 "slots": [
 {
@@ -1413,7 +1413,7 @@
 "https://prague.eu/cs/akce/mistrovstvi-sveta-v-nohejbalu/": {
 "booking": "https://msnohejbal.cz/",
 "description": "Praha se po čtyřech letech znovu stane dějištěm světového nohejbalu. Mistrovství světa v nohejbalu 2026 přivede do metropole špičkové týmy z celého světa a nabídne souboje v disciplínách jednotlivců, dvojic i trojic. Naváže tak na úspěšný šampionát z roku 2022 a potvrdí, že Praha patří mezi významná centra tohoto dynamického sportu. Český tým navíc vstupuje do domácího šampionátu jako úřadující mistr světa v několika disciplínách, což slibuje mimořádnou atmosféru i vysoká očekávání fanoušků.",
-"fetched": "2026-11-22",
+"fetched": "2026-12-01",
 "link": "https://msnohejbal.cz/",
 "slots": []
 },
@@ -1548,7 +1548,7 @@
 "https://prague.eu/cs/akce/novomestsky-advent/": {
 "booking": "https://www.nrpraha.cz/program/1595/novomestsky-advent-2026/",
 "description": "Novoměstský advent v Novoměstské radnici nabídne v neděli 13. prosince 2026 den plný sváteční atmosféry, vánočních nákupů, kreativních dílen a kulturního programu pro celou rodinu. Historické prostory radnice na Karlově náměstí ožijí adventním jarmarkem, hudebními a divadelními vystoupeními i možností zpomalit a užít si předvánoční čas v klidné a přátelské atmosféře.",
-"fetched": "2026-11-22",
+"fetched": "2026-12-01",
 "link": "https://www.nrpraha.cz",
 "slots": []
 },
@@ -2012,14 +2012,14 @@
 "https://prague.eu/cs/akce/valentyna-janu-hold-your-keys-tight/": {
 "booking": null,
 "description": "Výstava Hold Your Keys Tight představuje Valentýnu Janů jako autorku, která dlouhodobě zkoumá, jakými gesty, rytmy a postoji si ženy a queer lidé vytváří viditelnost ve veřejném prostoru, a která tuto otázku nyní přenáší do nočního města, tedy do prostředí, v němž se zranitelnost a svoboda těla prolínají nejzřetelněji. Název výstavy odkazuje k nenápadnému, ale přesto všeobecně srozumitelnému gestu klíčů sevřených mezi prsty, k tiché strategii sebeobrany, kterou si mnohé ženy osvojují cestou domů po setmění a která zároveň připomíná, že samozřejmost nočního pohybu nebyla nikdy rozdělena rovným dílem. Ústředním prvkem instalace je hybridní film, jehož námět se zrodil během autorčiny rezidence v newyorském Pioneer Works, scénář následně vznikal na rezidenci LaunchPad ve Francii a natáčení proběhlo v roce 2026 během rezidence v ISCP v New Yorku. Jeho hlavní postavou je stylizovaná hrdinka čerpající z noirové estetiky i z archetypu superhrdinky, která si však namísto role femme fatale, definované fascinací mužského pohledu (male gaze), určuje vlastní svébytnost. Ztvárňuje ji střídavě několik performerek, a Keywoman se tak místo portrétu jedné ženy stává zrcadlem kolektivní zkušenosti. Její cesta vede bytem, ulicemi nočního New Yorku i abstraktní tmou studia, a v jejím pohybu se kriticky přepisují historické figury flâneura a nightwalkera, pro něž byla svoboda toulat se městem samozřejmostí, ale pouze z mužské perspektivy.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.meetfactory.cz/cs",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanoce-na-cechaci/": {
 "booking": null,
 "description": "Vánoce na Čecháči nabídnou deset dní adventní atmosféry v srdci Vršovic. Náměstí Svatopluka Čecha oživí koncerty školních sborů, místních hudebníků a kapel, rukodělné dílny, lokální občerstvení i stánky s drobnými vánočními dárky. Vedle tradičních adventních lákadel nabídne program na Čechově náměstí i kulturní zastavení a osobitou podobu předvánočního setkávání. Součástí programu bude již podruhé nejmenší betlém v České republice vytvořený pomocí 3D tisku a audiovizuální instalace v kostele sv. Václava, která připomene jedinečné Gočárovy varhany a snahu o jejich obnovu.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://mapy.com/cs/turisticka?x=14.4583968&y=50.0688507&z=17.748",
 "slots": []
 },
@@ -2033,7 +2033,7 @@
 "https://prague.eu/cs/akce/vanoce-vanoce-mikulas-nadeluje/": {
 "booking": null,
 "description": "Muzeum Prahy zve na sváteční program inspirovaný jednou z nejoblíbenějších adventních tradic. Rodiny s dětmi se mohou zapojit do mikulášského pátrání v muzejních sálech a vydat se po stopách Mikuláše, který si letos pro malé návštěvníky připravil netradiční schovávanou. V rámci programu bude i adventní dílna zaměřená na výrobu tradičních vánočních ozdob ze slámy. Akce nabídne příjemné adventní zastavení v kulisách muzea a možnost užít si předvánoční atmosféru s celou rodinou.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.muzeumprahy.cz/vystavy-a-akce/vanoce-vanoce-mikulas-nadeluje",
 "slots": []
 },
@@ -2129,7 +2129,7 @@
 "https://prague.eu/cs/akce/veggie-vanoce/": {
 "booking": null,
 "description": "Veggie Vánoce 2026 přinesou do Galerie Mánes inspiraci pro sváteční období spojené s rostlinnou gastronomií, udržitelnějším životním stylem a ohleduplným přístupem ke zvířatům i životnímu prostředí. Návštěvníci si budou moci projít veganský vánoční trh s nabídkou občerstvení, dárků a lokálních produktů, zúčastnit se přednášek, diskusí a kulinářských ukázek nebo navštívit konferenci Plant-based 2026, která představí aktuální trendy a poznatky z oblasti rostlinné stravy.",
-"fetched": "2026-11-23",
+"fetched": "2026-12-01",
 "link": "https://www.veggievanoce.cz/",
 "slots": []
 },
