@@ -1,106 +1,21 @@
 {
- "generated_at": "2026-12-04T14:04:36+00:00",
+ "generated_at": "2026-12-04T23:23:14+00:00",
  "weekend": {
   "from": "2026-12-04",
   "to": "2026-12-06"
  },
  "counts": {
-  "telegram": 3,
-  "kudyznudy": 24,
-  "prague.eu": 149,
+  "prague.eu": 147,
+  "kudyznudy": 25,
+  "telegram": 7,
   "luma": 14,
-  "goout": 8
+  "goout": 9
  },
  "errors": {
   "tickettailor": "0 событий — возможно, изменилась вёрстка сайта",
-  "vinegret": "RuntimeError: ссылок 7, загружено 7, рубрика «Афиша» 0, с датой в Праге 0"
+  "vinegret": "RuntimeError: ссылок 9, загружено 9, рубрика «Афиша» 9, с датой в Праге 0"
  },
  "events": [
-  {
-   "source": "telegram:pozor_brno",
-   "url": "https://t.me/pozor_brno/45153",
-   "title": "В Праге откроется рождественская ярмарка керамики и ремесел",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "10:00—12:00",
-   "venue": null,
-   "city": null,
-   "category": "market",
-   "description": "🎄В Праге откроется рождественская ярмарка керамики и ремесел\n\nТрадиционная ярмарка керамики и ремесел пройдёт 5-6 декабря в выставочном комплексе в Холешовицах. На ярмарке соберутся 150 мастеров, которые привезут с собой рождественское настроение и подарки ручной работы.\n\nНа ярмарке можно будет найти оригинальную керамику и фарфор, также будут представлены изделия из стекла ручной работы, корзины, сумки, игрушки, ювелирка, косметика и рождественские украшения для дома.\n\n📅5-6.12.2026\n⏰10:00-12:00\n📍Výstaviště 67\n🎫Бесплатно\n📱Подробности\n___\n\nPozor!® - новости и жизнь в Чехии 🐊",
-   "image": "data/img/78fc0d9b7869ce.jpg",
-   "lang": "ru",
-   "free": true,
-   "price_from": null,
-   "link": null,
-   "booking": "https://www.kudyznudy.cz/akce/hrncirske-a-remeslne-trhy-v-holesovicich",
-   "slots": [],
-   "date_uncertain": false,
-   "score": 5.89,
-   "tags": [
-    "на русском",
-    "бесплатно",
-    "только сейчас"
-   ],
-   "id": "b99d468b322a"
-  },
-  {
-   "source": "telegram:vinegret_cz",
-   "url": "https://t.me/vinegret_cz/35850",
-   "title": "ДЕКАБРЬ С ПРАЖСКИМ ПУТЕШЕСТВЕННИКОМ  — РАСПИСАНИЕ ПОЕЗДОК!",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": null,
-   "venue": null,
-   "city": null,
-   "category": "market",
-   "description": "🗓  ДЕКАБРЬ С ПРАЖСКИМ ПУТЕШЕСТВЕННИКОМ  — РАСПИСАНИЕ ПОЕЗДОК!\n\n\n✓ 🇩🇪 5 декабря · Дрезден и Штолленфест\nУвидим, как по улицам Дрездена торжественно везут гигантский рождественский штоллен!\nПрага · Спеццена 1 000 крон\n\n\n✓ 🇨🇭 11–13 декабря · Берн, Монтрё и летающий Санта с фотографом\nИз Берна поедем в Монтрё смотреть, как сани Санты летят над набережной. Круиз по озеру — по желанию.\nПрага, Пльзень, Нюрнберг · Спеццена 3 200 крон\n\n\n✓ 🇫🇷 11–13 декабря · Страсбург и Кольмар\nПройдём по мостикам «Маленькой Франции» и увидим, как в Кольмаре украшают к Рождеству старинные дома.\nПрага, Пльзень, Нюрнберг ",
-   "image": "data/img/ceda9289a07b35.jpg",
-   "lang": "ru",
-   "free": null,
-   "price_from": 950,
-   "link": null,
-   "booking": "https://praguetraveller.online/tours/",
-   "slots": [],
-   "date_uncertain": false,
-   "score": 5.59,
-   "tags": [
-    "на русском",
-    "только сейчас"
-   ],
-   "id": "675cc27e0c1d"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/dotkni-se-medii",
-   "title": "Dotkni se médií 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "10:00",
-   "venue": "Vyšší odborná škola publicistiky, Spálená 76/14, Praha 1",
-   "city": null,
-   "category": "workshop",
-   "description": "Nechte se inspirovat talentovanými studenty prestižní mediální školy a získejte praktické znalosti na workshopech ze světa médií. Novinařina, sociální sítě nebo tvůrčí psaní. Jsi na střední škole?",
-   "image": "https://cdn.kudyznudy.cz/files/75/755fa361-8f77-4005-840e-7854c1acfaa7.jpg?v=20261116142414",
-   "lang": "cs",
-   "free": true,
-   "price_from": null,
-   "link": "https://www.vosp.cz/dotkni-se-medii/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "10:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 5.57,
-   "tags": [
-    "для двоих",
-    "бесплатно",
-    "только сейчас"
-   ],
-   "id": "462c4c5cf04e"
-  },
   {
    "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/tajemstvi-mesicniho-svitu-mikulasska/",
@@ -133,13 +48,207 @@
     }
    ],
    "date_uncertain": false,
-   "score": 5.35,
+   "score": 5.33,
    "tags": [
     "для двоих",
     "рядом с домом",
     "только сейчас"
    ],
    "id": "bde3bea2bb12"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/kurz-animace-malby-na-sklo",
+   "title": "Víkendový kurz animace malby na sklo",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "09:30",
+   "venue": "Aeroškola z.s., Ambrožova 9, Praha 3",
+   "city": null,
+   "category": "workshop",
+   "description": "V době, kdy stále více tvorby vzniká digitálně a s pomocí AI, má ručně vytvořená animace své jedinečné kouzlo. Na kurzu se seznámíte s principy práce s olejovými barvami a vyzkoušíte si, jak tuto malířskou techniku využít při animaci. Výsledkem bude vaše vlastní animovaná etuda.",
+   "image": "https://cdn.kudyznudy.cz/files/42/4240972b-eced-467f-b866-118e5b3c36f7.jpg?v=20261203115448",
+   "lang": "cs",
+   "free": null,
+   "price_from": 2900,
+   "link": "https://aeroskola.cz/course/kurz-animace-malby-na-sklo-a-am-1-374",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "09:30"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 5.27,
+   "tags": [
+    "для двоих",
+    "только сейчас"
+   ],
+   "id": "9a060830bd38"
+  },
+  {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Выступление пражского карильона",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Бесплатное выступление карильона - инструмента со множеством колоколов и колокольчиков, который будет играть рождественскую музыку.",
+   "image": null,
+   "lang": "ru",
+   "free": true,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 4.96,
+   "tags": [
+    "на русском",
+    "бесплатно",
+    "только сейчас"
+   ],
+   "id": "99cd0904e67a"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/vanoce-ve-svatovaclavske-vinici",
+   "title": "Vánoce na Svatováclavské vinici 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "12:00",
+   "venue": "Villa Richter, Staré zámecké schody 6, Praha 1",
+   "city": null,
+   "category": "food",
+   "description": "Přijďte si užít sváteční atmosféru v nejstarší české vinici s výhledem na Prahu v záři vánočních světel, který vám vezme dech. Když se krátí dny a vinice se zahalí do zimního klidu, přichází chvíle, kdy se světlo, víno a hudba prolnou v areálu Villa Richter v magické okamžiky.",
+   "image": "https://cdn.kudyznudy.cz/files/62/62ac5a2d-3ccd-4022-a0b3-9b30a3d0ea9c.jpg?v=20261203042716",
+   "lang": "cs",
+   "free": true,
+   "price_from": null,
+   "link": "https://www.villarichter.cz/akce-a-festivaly/",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "12:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 4.9,
+   "tags": [
+    "для двоих",
+    "бесплатно",
+    "только сейчас"
+   ],
+   "id": "16197bba72c2"
+  },
+  {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Saský vánoční trh v Praze",
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Саксонская рождественская ярмарка с региональными деликатесами и подарками.",
+   "image": null,
+   "lang": "ru",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 4.66,
+   "tags": [
+    "на русском",
+    "только сейчас"
+   ],
+   "id": "fcd05e61f849"
+  },
+  {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Забег на 2 мили",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Забег на 2 мили, без времени, призовых мест и соревнования. На финише все получат горячие блинчики с корицей!",
+   "image": null,
+   "lang": "ru",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 4.66,
+   "tags": [
+    "на русском",
+    "только сейчас"
+   ],
+   "id": "b217a8cb6375"
+  },
+  {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Японская рождественская ярмарка",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Ярмарка с чайниками, чаями и подарками из Японии.",
+   "image": null,
+   "lang": "ru",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 4.66,
+   "tags": [
+    "на русском",
+    "только сейчас"
+   ],
+   "id": "1dfd74cf1380"
+  },
+  {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Ярмарка керамики и ремесел",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Рождественская ярмарка подарков ручной работы - керамики, стеклянных ёлочных игрушек и деревянных изделий для дома.",
+   "image": null,
+   "lang": "ru",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 4.66,
+   "tags": [
+    "на русском",
+    "только сейчас"
+   ],
+   "id": "66014793d0ff"
   },
   {
    "source": "luma",
@@ -165,7 +274,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 4.75,
+   "score": 4.6,
    "tags": [
     "для двоих",
     "только сейчас"
@@ -191,7 +300,7 @@
    "booking": "https://goout.net/cs/klang-systematiek-mauricio-kagel-a-concert/szimkly/",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.61,
+   "score": 4.59,
    "tags": [
     "для двоих",
     "только сейчас"
@@ -217,7 +326,7 @@
    "booking": "https://www.livenation.cz/event/kodaline-prague-tickets-edp1657486",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.61,
+   "score": 4.59,
    "tags": [
     "для двоих",
     "только сейчас"
@@ -243,12 +352,44 @@
    "booking": "https://online.colosseum.eu/zidovske_muzeum/standard/Hall/Index/4776025/_sla_OoEkMhknRCmnEdhW_plu_ZuEw_rov__rov__xcodex_AGA1gFbU4wgLmJOw2Pjid0zgN3cixN-6RhPgow__?_gl=1*5ltr22*_gcl_aw*R0NMLjE3OTYxMTk0NTIuRUFJYUlRb2JDaE1Ja3BuQWlQcXhtQU1WcDlKRUJ4MlNpZ3NhRUFBWUFTQUFFZ0syclBEX0J3RQ..*_gcl_au*MTM0NjkzNzA1MS4xNzk2MTE5Mzcz*_ga*ODUwNDQwMjYxLjE3OTYxMTkzNzM.*_ga_DS6M34E3WR*czE3OTYxMTkzNzIkbzEkZzEkdDE3OTYxMTk0NTEkajUzJGwwJGgxMzYyMjE0NTYz",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.61,
+   "score": 4.59,
    "tags": [
     "для двоих",
     "только сейчас"
    ],
    "id": "26826ea6ea06"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/design-lock-zima",
+   "title": "Design lock – zima 2026",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Středočeské muzeum Roztoky, Zámek 1, Roztoky",
+   "city": null,
+   "category": "market",
+   "description": "Roztocký design stretch_section:section-stretched}\">Přijďte si užít kouzelnou adventní neděli 6. prosince plnou designu, autorské tvorby, vánoční atmosféry, hudby, dobrot a radosti na zámku v Roztokách. Proměníme zámek v místo, kde se potkává design s kouzlem Vánoc.",
+   "image": "https://cdn.kudyznudy.cz/getmedia/13b16598-17bb-4b92-b40e-8d5b106fb405/lidova-remesla-trhy-1360-900.jpg.aspx?width=1360&height=900&ext=.jpg",
+   "lang": "cs",
+   "free": true,
+   "price_from": null,
+   "link": "https://designlock.cz",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 4.37,
+   "tags": [
+    "для двоих",
+    "бесплатно",
+    "только сейчас"
+   ],
+   "id": "5eb732a16423"
   },
   {
    "source": "prague.eu",
@@ -261,7 +402,7 @@
    "city": null,
    "category": "festival",
    "description": "Muzeum Prahy zve na sváteční program inspirovaný jednou z nejoblíbenějších adventních tradic. Rodiny s dětmi se mohou zapojit do mikulášského pátrání v muzejních sálech a vydat se po stopách Mikuláše, který si letos pro malé návštěvníky připravil netradiční schovávanou. V rámci programu bude i adventní dílna zaměřená na výrobu tradičních vánočních ozdob ze slámy. Akce nabídne příjemné adventní zastavení v kulisách muzea a možnost užít si předvánoční atmosféru s celou rodinou.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11121009/492509506_1256856249779153_3142680380793894107_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11121009/492509506_1256856249779153_3142680380793894107_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -269,7 +410,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 4.17,
+   "score": 4.16,
    "tags": [
     "для двоих",
     "только сейчас"
@@ -295,7 +436,7 @@
    "booking": "https://goout.net/cs/adventni-koncert-ticheho-sveta-umelecky-tlumoceny-do-znakoveho-jazyka/szyoroy/",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.11,
+   "score": 4.09,
    "tags": [
     "для двоих",
     "рядом с домом"
@@ -330,7 +471,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 4.11,
+   "score": 4.09,
    "tags": [
     "для двоих",
     "рядом с домом"
@@ -356,7 +497,7 @@
    "booking": "https://www.svandovodivadlo.cz/inscenace/868/adventni-matine-pro-rodice-a-deti/6361",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.11,
+   "score": 4.09,
    "tags": [
     "для двоих",
     "рядом с домом"
@@ -382,7 +523,7 @@
    "booking": "https://pkf.enigoo.cz/app/tickets/events/575",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.11,
+   "score": 4.09,
    "tags": [
     "для двоих",
     "рядом с домом"
@@ -400,7 +541,7 @@
    "city": null,
    "category": "market",
    "description": "Tradiční hrnčířské trhy se z Berouna v předvánočním období stěhují do Prahy. Ti, kdo mají rádi výrobky z hlíny, tak mají příležitost k nákupům na ploše před Průmyslovým palácem. Keramika a umělecká užitá řemesla v nepřeberném množství od 130 řemeslníků z celé České republiky.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/02134429/645372085_26280519721578302_1529513877999151334_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/02134429/645372085_26280519721578302_1529513877999151334_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -408,12 +549,43 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 4.09,
+   "score": 4.07,
    "tags": [
     "для двоих",
     "только сейчас"
    ],
    "id": "98bccb532377"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/hrncirske-a-remeslne-trhy-v-holesovicich",
+   "title": "Vánoční hrnčířské a řemeslné trhy na Výstavišti v Praze 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Vánoce na Výstavišti, Výstaviště 67, Praha 7",
+   "city": null,
+   "category": "market",
+   "description": "Tradiční hrnčířské a řemeslné trhy se konají 5. a 6. prosince 2026 na Výstavišti Praha 7 – Holešovice. Již po 22. se zde setkají přátelé a milovníci keramiky a uměleckých řemesel, aby společně oslavili nejkrásnější svátky v roce.",
+   "image": "https://cdn.kudyznudy.cz/files/05/050be5d1-843e-4f50-a100-534763e678cb.jpg?v=20261129053030",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 4.07,
+   "tags": [
+    "для двоих",
+    "только сейчас"
+   ],
+   "id": "10676a9de1eb"
   },
   {
    "source": "prague.eu",
@@ -426,7 +598,7 @@
    "city": null,
    "category": "market",
    "description": "Nasajte kouzlo adventu na Karlínském náměstí. V neděli 6. prosince vás čekají tradiční vánoční trhy plné sváteční atmosféry, vůně svařeného vína, vánočních dobrot a oblíbených koled. Chybět nebude dřevěný betlém ani Ježíškova pošta, kde mohou děti odeslat svá přání Ježíškovi. Zůstaňte až do setmění a vychutnejte si pohled na slavnostně rozsvícený vánoční strom a kostel sv. Cyrila a Metoděje.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/20112703/AdobeStock_178139211-scaled-e1763634439949.jpeg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/20112703/AdobeStock_178139211-scaled-e1763634439949.jpeg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -434,38 +606,12 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 4.09,
+   "score": 4.07,
    "tags": [
     "для двоих",
     "только сейчас"
    ],
    "id": "82238e04f517"
-  },
-  {
-   "source": "telegram:pozor_brno",
-   "url": "https://t.me/pozor_brno/45147",
-   "title": "Tak co, pokecáme? | Разговорный клуб чешского языка - бесплатный открытый урок!👀",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "14:00",
-   "venue": null,
-   "city": null,
-   "category": "other",
-   "description": "🇨🇿Tak co, pokecáme? | Разговорный клуб чешского языка - бесплатный открытый урок!👀\n\nХочешь увереннее говорить по-чешски и наконец-то перестать бояться ошибок? Приходи знакомиться и практиковаться вместе с нами! ☕\n\n📅 Дата: 13 декабря, воскресенье\n⏰ Время: 14:00\n💸 Стоимость: Бесплатно, открытый урок\n\nНа первой встрече познакомимся, пообщаемся и определим уровень чешского ☺️ А потом при необходимости разделимся на две группы: для начинающих и продолжающих, чтобы всем было комфортно 🗣️\n\nТак что тебя ждет живая практика, новые знакомства и чешский в приятной компании :)\n\n📝 Регистрация по ссылке\n📱 T",
-   "image": "data/img/e4ab2d6660a36b.jpg",
-   "lang": "ru",
-   "free": true,
-   "price_from": null,
-   "link": null,
-   "booking": "https://forms.gle/AsDaBWAA6Hks9VVo7",
-   "slots": [],
-   "date_uncertain": false,
-   "score": 3.97,
-   "tags": [
-    "на русском",
-    "бесплатно"
-   ],
-   "id": "876e00ee6c05"
   },
   {
    "source": "prague.eu",
@@ -491,7 +637,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.85,
+   "score": 3.83,
    "tags": [
     "для двоих"
    ],
@@ -521,7 +667,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.85,
+   "score": 3.83,
    "tags": [
     "для двоих"
    ],
@@ -551,7 +697,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.85,
+   "score": 3.83,
    "tags": [
     "для двоих"
    ],
@@ -593,7 +739,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.85,
+   "score": 3.83,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -611,7 +757,7 @@
    "city": null,
    "category": "festival",
    "description": "O adventních nedělích a také 27. listopadu můžete v historickém centru Prahy potkat anděly na chůdách. Divadelní artisté z uskupení Long Vehicle Circus zpříjemní podvečerní atmosféru svým osobitým humorem, poetikou a působivým vizuálním vystoupením. S anděly se setkáte na Starém Městě, v okolí Mariánského a Staroměstského náměstí i v Karlově ulici, kde potěší každého, kdo jim přijde do cesty.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/28110846/Andele_2.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/28110846/Andele_2.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -632,12 +778,37 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.67,
+   "score": 3.66,
    "tags": [
     "для двоих",
     "рядом с домом"
    ],
    "id": "03e5dc7cb559"
+  },
+  {
+   "source": "telegram:the_cesko",
+   "url": "https://t.me/the_cesko/37585",
+   "title": "Leo Express начал продавать билеты на поезда из Праги в Мюнхен.",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "🚂 Leo Express начал продавать билеты на поезда из Праги в Мюнхен.\n\nПоезда начнут курсировать с 13 декабря 2026 года.\n\nСтоимость билетов из Праги в Регенсбург начинается от 238 крон, а в Мюнхен — от 286 крон.\n\nМаршрут будет проходить через Пльзень, Домажлице и Регенсбург. Ежедневно планируется осуществлять восемь рейсов в каждом направлении.\n\n•••\n@the_cesko — о жизни в Чехии\n⠀",
+   "image": "data/img/f664fbd7c32458.jpg",
+   "lang": "ru",
+   "free": null,
+   "price_from": 238,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 3.66,
+   "tags": [
+    "на русском"
+   ],
+   "id": "0b57165eec22"
   },
   {
    "source": "prague.eu",
@@ -650,7 +821,7 @@
    "city": null,
    "category": "festival",
    "description": "Vydejte se na netradiční adventní plavbu po Čertovce a nechte se vtáhnout do kouzelné atmosféry vánočního příběhu o cestě do Betléma. Během třicetiminutové večerní plavby lodí vás čeká hrané ztvárnění biblického příběhu s andělem, pastýři, Třemi králi i Svatou rodinou. Součástí programu je také návštěva výstavy betlémů v Muzeu Karlova mostu, díky které si vánoční atmosféru užijí malí i velcí návštěvníci. Lodě vyplouvají z podzemního přístaviště Judita na Křižovnickém náměstí v Praze 1 dne 21. prosince od 17 hodin. ​",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/19125659/913179179_1730758508990423_4716120583200380628_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/19125659/913179179_1730758508990423_4716120583200380628_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -658,43 +829,12 @@
    "booking": "https://www.plavbydobetlema.com/event-details/plavby-do-betlema-3",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.67,
+   "score": 3.66,
    "tags": [
     "для двоих",
     "рядом с домом"
    ],
    "id": "ef22fa3a85d8"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/the-gift-edit-design-pop-up",
-   "title": "The gift edit – Design Pop-up",
-   "start": "2026-12-03",
-   "end": "2026-12-05",
-   "time": "16:00",
-   "venue": "Viadukt Karlín, Prvního pluku 205/23, Praha 8",
-   "city": null,
-   "category": "exhibition",
-   "description": "Od 3. do 5. prosince 2026 se ve Viaduktu Karlín v Praze otevře The Gift Edit, třídenní designový pop-up obchod s kurátorským výběrem vánočních dárků od 15 českých a slovenských autorů a značek. Objevíte zde keramiku, sklo, šperky, módu, autorské objekty i interiérové doplňky.",
-   "image": "https://cdn.kudyznudy.cz/files/c0/c07bb1c9-27b1-4f1a-b397-7977d2e61ba7.jpg?v=20261123101053",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.nalejto.com/the-gift-edit",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-03",
-     "time": "16:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.66,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "2dc75cf4db34"
   },
   {
    "source": "prague.eu",
@@ -715,7 +855,7 @@
    "booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szshjoy/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -740,7 +880,7 @@
    "booking": "https://luma.com/carlos.sarduy",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -765,7 +905,7 @@
    "booking": "https://www.mlp.cz/cz/ticketing/12800",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -790,7 +930,7 @@
    "booking": "https://goout.net/cs/vanocni-koncert-rainbow-gospel/sznimpy/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -824,7 +964,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -849,7 +989,7 @@
    "booking": "https://www.nrpraha.cz/program/1576/adventni-koncert-ceskeho-kytaroveho-orchestru/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -874,7 +1014,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -899,7 +1039,7 @@
    "booking": "https://www.mestskadivadlaprazska.cz/inscenace/2480/originalni-prazsky-synkopicky-orchestr/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -924,7 +1064,7 @@
    "booking": "https://goout.net/cs/vanocni-koncert-chorea-bohemica/szqhwny/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -949,7 +1089,7 @@
    "booking": "https://goout.net/cs/ceska-mse-vanocni/szwauny/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -974,7 +1114,7 @@
    "booking": "https://goout.net/cs/ceska-mse-vanocni-jakuba-jana-ryby-ve-chvalske-stodole/szmhuoy/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -999,7 +1139,7 @@
    "booking": "https://www.livenation.cz/event/bryan-adams-roll-with-the-punches-prague-tickets-edp1652657",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -1024,7 +1164,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -1049,7 +1189,7 @@
    "booking": "https://www.jazzdock.cz/cs/koncert/jazz-dock-orchestra-93",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
@@ -1079,151 +1219,33 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.61,
+   "score": 3.59,
    "tags": [
     "для двоих"
    ],
    "id": "c07fa75b253c"
   },
   {
-   "source": "prague.eu",
-   "url": "https://prague.eu/cs/akce/vanocni-koncert-prahy-7/",
-   "title": "Vánoční koncert v kostele sv. Antonína",
-   "start": "2026-12-16",
-   "end": "2026-12-16",
-   "time": "19:30",
-   "venue": "Kostel sv. Antonína Paduánského",
-   "city": null,
-   "category": "concert",
-   "description": "Předvánoční období na Sedmičce vyvrcholí tradiční Českou mší vánoční, kterou městská část připravila na středu 16. prosince v kostele sv. Antonína na Strossmayerově náměstí.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/28130931/Advent-P7_vanocni-koncert-2048x1622-1-e1764331879924.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.svatyantonin.cz",
-   "booking": null,
-   "slots": [],
-   "date_uncertain": false,
-   "score": 3.61,
-   "tags": [
-    "для двоих"
-   ],
-   "id": "c052c52d69e8"
-  },
-  {
    "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/cas-pod-psa-2",
-   "title": "Čas pod psa",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "19:00",
-   "venue": "Komorní divadlo Kalich, Rytířská 31, Praha 1",
+   "url": "https://www.kudyznudy.cz/akce/vanocni-koncert-peveckeho-sboru-valeriana",
+   "title": "Vánoční koncert pěveckého sboru Valeriana",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "17:00",
+   "venue": "Oblastní muzeum Praha-východ, příspěvková organizace, Památník národního útlaku a odboje, Hlavní 11, Panenské Břežany",
    "city": null,
    "category": null,
-   "description": "V uvolnění ženy tančí i zpívají, užívají si nabyté svobody. A dokonce jsou přinuceny prožít společně v uzamčeném podniku noc. Tím, který děj posunuje, hodnotí i zamotává, je postava číšníka, který na základě prožitého, ženy nemá rád.",
-   "image": "https://cdn.kudyznudy.cz/files/ec/ec317be3-b9e9-4486-bf19-6443ab556389.jpg?v=20261204071839",
+   "description": "V Santiniho kapli svaté Anny v panenských Břežanech. Vystoupí pěvecký soubor Valeriana, který navodí tu správnou předvánoční atmosféru. V průběhu večera zazní adventní a rorátní písně, vánoční filmové melodie a na závěr nebudou chybět ani české koledy.",
+   "image": "https://cdn.kudyznudy.cz/files/1b/1bc728f7-2cde-4111-8f84-7e087fa3f44f.jpg?v=20261125185915",
    "lang": "cs",
    "free": null,
-   "price_from": null,
-   "link": "https://www.divadlokalich.cz/komorni-kalich/program/",
-   "booking": "https://www.divadlokalich.cz/komorni-kalich/repertoar/cas-pod-psa/?utm_source=facebook_komorni&utm_medium=social&utm_campaign=fbwall&utm_content=FB_udalost_CasPodPsa",
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "19:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.5,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "d5566e0ee378"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/the-bladderstones-2",
-   "title": "The BladderStones & Vladimír Václavek",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "19:00",
-   "venue": "Jazz Dock, Janáčkovo nábřeží 2, Praha",
-   "city": null,
-   "category": null,
-   "description": "Když The BladderStones pozvali Vladimíra Václavka ke společnému setkání při příležitosti křtu svého alba, nikdo ještě netušil, že jde o začátek nové hudební kapitoly.",
-   "image": "https://cdn.kudyznudy.cz/files/96/969c1457-51b7-4018-90d4-528ce6e278b0.jpg?v=20261124202646",
-   "lang": "cs",
-   "free": null,
-   "price_from": 270,
-   "link": "https://www.jazzdock.cz/cs/text/odkazy",
-   "booking": "https://www.jazzdock.cz/cs/koncert/the-bladderstones-18",
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "19:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.5,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "9beb86684000"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/peter-lipa-band-1",
-   "title": "Peter Lipa Band",
-   "start": "2026-12-04",
-   "end": "2026-12-05",
-   "time": "22:00",
-   "venue": "Jazz Dock, Janáčkovo nábřeží 2, Praha",
-   "city": null,
-   "category": null,
-   "description": "Do Jazz Docku se vrací nestor slovenské jazzové a bluesové scény zpěvák Peter Lipa! 75 let v plném nasazení, to byl název koncertu, na kterém Peter Lipa oslavil své kulaté narozeniny. Tisíc diváků a množství vynikajících hudebníků a zpěváků přišlo pozdravit nestora československé hudební scény.",
-   "image": "https://cdn.kudyznudy.cz/files/86/865f2772-4018-487e-8107-2fa241a5c6eb.jpg?v=20261124202600",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.jazzdock.cz/cs/text/odkazy",
-   "booking": "https://www.jazzdock.cz/cs/koncert/peter-lipa-band-1-7",
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "22:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.5,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "51b90d0bd84c"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/traperi-a-robert-krestan",
-   "title": "Trapeři a Robert Křesťan",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "20:00",
-   "venue": "Stará mydlárna spol. s r. o., nám. Karla IV. 140, Mělník",
-   "city": null,
-   "category": null,
-   "description": "Koncert kapely v klubu Stará mydlárna Mělník. Legendární kapela, nezapomenutelné písně a večer plný skvělé muziky! Přijďte si užít jedinečný koncert legendární brněnské skupiny Trapeři s Robertem Křesťanem, která slaví již 55 let od svého vzniku!",
-   "image": "https://cdn.kudyznudy.cz/files/71/71dc1676-ad9e-4a9e-b432-056205060270.jpg?v=20261203120841",
-   "lang": "cs",
-   "free": null,
-   "price_from": 400,
-   "link": "https://staramydlarna.cz",
+   "price_from": 50,
+   "link": "https://panenske-brezany.muzeumbrandys.cz/cz/",
    "booking": null,
    "slots": [
     {
-     "date": "2026-12-04",
-     "time": "20:00"
+     "date": "2026-12-06",
+     "time": "17:00"
     }
    ],
    "date_uncertain": false,
@@ -1232,38 +1254,7 @@
     "для двоих",
     "только сейчас"
    ],
-   "id": "f914dd513345"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/ema-destinnova-vice-nez-diva",
-   "title": "Recitál věnovaný Emě Destinnové",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "18:00",
-   "venue": "Muzeum umění a designu Benešov, Malé náměstí 74, Benešov",
-   "city": null,
-   "category": null,
-   "description": "V pátek 4. prosince Vs zveme do MUDu na výjimečný recitál věnovaný Emě Destinnové, která patří k nejvýraznějším osobnostem české hudební historie. Její jméno je spojeno především s velkou operní kariérou a světovými scénami. Její osobnost však byla mnohem vrstevnatější.",
-   "image": "https://cdn.kudyznudy.cz/files/89/89d88b13-24da-477a-8d12-45e5ef2856bc.jpg?v=20261121085110",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://mudbenesov.cz/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "18:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.5,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "8c92bcee001f"
+   "id": "2e02494a39ca"
   },
   {
    "source": "prague.eu",
@@ -1284,7 +1275,7 @@
    "booking": "https://divadlopohadek.cz/porad/1200-kdyz-je-v-pekle-nedele/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.35,
+   "score": 3.33,
    "tags": [
     "только сейчас"
    ],
@@ -1301,7 +1292,7 @@
    "city": null,
    "category": "festival",
    "description": "Tři adventní soboty ve Ctěnicích přiblíží návštěvníkům kouzlo staročeských Vánoc i proměny vánočních tradic v průběhu staletí. Speciální kostýmované prohlídky zámku provedou malé i velké a nabídnou poutavé vyprávění o historii Vánoc, lidových zvycích, štědrovečerních obyčejích i tradicích, které se dochovaly dodnes. V autentické atmosféře zámeckého areálu Ctěnice ožijí příběhy českých Vánoc, vůně svátečního času i dávno zapomenuté obyčeje. Akce je vhodná pro rodiny s dětmi, které se zábavnou formou seznámí s vánočními tradicemi našich předků.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/01122435/587900246_1248050184024998_1064430193769992583_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/01122435/587900246_1248050184024998_1064430193769992583_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1309,42 +1300,11 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "для двоих"
    ],
    "id": "20c02899e9c3"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/talkshow-na-pivo-se-smetanou-s-hostem-janem-pokorn",
-   "title": "Talkshow – Na pivo se Smetanou s hostem Tomášem Řepkou",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "19:00",
-   "venue": "Únětický pivovar a.s., Rýznerova 19, Únětice",
-   "city": null,
-   "category": "other",
-   "description": "Na pivo se Smetanou: Tentokrát bez červené karty, zato s Tomášem Řepkou. Přijďte si užít večer plný humoru, fotbalových historek a odpovědí, které se jen tak nikde nedozvíte. Moderátor Jan Smetana si tentokrát pozval hosta -Tomáše Řepku, bývalého fotbalového reprezentanta.",
-   "image": "https://cdn.kudyznudy.cz/files/c0/c0be8f98-4e59-4755-92b3-0cf2ba104d76.jpg?v=20261127213152",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.unetickypivovar.cz/akce/talkshow-na-pivo-se-smetanou-host-tomas-repka",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "19:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 3.17,
-   "tags": [
-    "для двоих",
-    "только сейчас"
-   ],
-   "id": "f2cbbf08f226"
   },
   {
    "source": "prague.eu",
@@ -1357,7 +1317,7 @@
    "city": null,
    "category": "festival",
    "description": "Kdo bude mít v sobotu 5. prosince oči na stopkách, může v metru narazit na neobvyklou posádku. Historickou soupravou Ečs na trase A mezi Želivského a Dejvickou se od 12.27 do 16.39 hodin budou vozit Mikuláš, anděl a čert, kteří cestou rozdají dětem malé dárečky.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/24091249/Metro_6.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/24091249/Metro_6.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1365,7 +1325,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1383,7 +1343,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikulášské odpoledne ve vozovně Střešovice. Cinkot tramvají vystřídá mikulášský zvoneček. Mikuláš, anděl a čert potěší děti mezi historickými exponáty muzea MHD.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/15103833/318679513-513574890735056-4868760871390554467-n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/15103833/318679513-513574890735056-4868760871390554467-n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1391,7 +1351,7 @@
    "booking": "https://www.dpp.cz/zabava-a-zazitky/historie-dpp/muzeum-mhd",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1409,7 +1369,7 @@
    "city": null,
    "category": "festival",
    "description": "Vydejte se s dětmi do Národopisného muzea na tradiční mikulášské odpoledne! Čeká vás setkání s Mikulášem, andělem a čertem, připomenutí lidových zvyků i tvořivé dílny, ve kterých si děti vyrobí čertíka ze sušených švestek nebo slaměný řetěz na vánoční stromeček. Užijte si příjemnou předvánoční atmosféru a objevte kouzlo českých lidových tradic.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/10/06134817/20161206-NM-Workshop-42-e1793969368545.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/10/06134817/20161206-NM-Workshop-42-e1793969368545.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1417,7 +1377,7 @@
    "booking": "https://www.nm.cz/navstivte-nas/program/akce/mikulas-v-narodopisnem-muzeu1",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1435,7 +1395,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikuláš, čert a anděl zavítají v pátek na Mariánské náměstí. Na děti čeká mikulášská nadílka, čertovské opékání buřtů i hudební program. Chybět nebude ani krampus čert a akce vyvrcholí velkou ohnivou show.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/26104856/mikulas_na_marianskem_1720_2026.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/26104856/mikulas_na_marianskem_1720_2026.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1443,7 +1403,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1461,7 +1421,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikuláš na Kampě patří k tradičním pražským předvánočním akcím, jejíž součástí je také slavnostní rozsvícení vánočního stromu. Návštěvníky čeká setkání s Mikulášem, anděly a čerty, mikulášská nadílka pro děti i bohatý doprovodný program. V romantickém prostředí ostrova Kampa nebudou chybět vánoční dobroty, tradiční malostranský betlém ani jedinečná adventní atmosféra historické Malé Strany.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/06121113/20241205_175648_3588.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/06121113/20241205_175648_3588.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1469,7 +1429,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1487,7 +1447,7 @@
    "city": null,
    "category": "festival",
    "description": "5. prosince zavítá do Zoo Praha Mikuláš, anděl i čert, kteří se postarají o pravou předvánoční atmosféru a potěší zejména nejmenší návštěvníky. Součástí programu bude také tematické komentované krmení ďáblů medvědovitých v Darwinově kráteru, kde se symbolicky setká pohádkový čert se svým zvířecím jmenovcem. Mikulášská nadílka, zábava pro děti i nevšední zážitky se zvířaty udělají z návštěvy zoo příjemné adventní zastavení pro celou rodinu.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/26123020/Foto-2_Z09_4199.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/26123020/Foto-2_Z09_4199.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1495,7 +1455,7 @@
    "booking": "https://www.zoopraha.cz/navsteva/program/week.listevents/2026/11/12/-",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1513,7 +1473,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikulášskou atmosféru v industriálním prostředí Staré čistírny odpadních vod v Bubenči oživí představení Mikulášské divadlo ve Staré čistírně. Představení v podání Sacra Cirkus nabídne jedinečnou kombinaci pohádky a ohnivé show. Těšit se můžete i na Mikuláše na chůdách, anděla a čerty chrlící oheň.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/11123011/585361355_1406819794781268_5251767880377039369_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/11123011/585361355_1406819794781268_5251767880377039369_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1530,7 +1490,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
@@ -1548,7 +1508,7 @@
    "city": null,
    "category": "festival",
    "description": "5. prosince 2026 znovu ožijí břehy Vltavy oblíbenou rodinnou akcí Čerti na Čertovce. Každoroční mikulášské plavby promění okolí pražské Čertovka v pohádkovou scénu plnou ohně, čertovských příběhů a napětí, které děti milují. Na březích se rozparádí čertovská cháska a z temných zákoutí bude vyprávět strašidelné, ale laskavé příběhy. Na palubě celodřevěných lodí však zůstanete v teple a bezpečí. Během přibližně 30minutové plavby na lodích typu Vodouch a Bivoj potkáte nejen čerty, ale i anděla a samotného Mikuláše, který hodné děti náležitě odmění. Přijďte si užít kouzelnou atmosféru adventní Prahy z hladiny řeky a dopřejte dětem nezapomenutelný mikulášský zážitek.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/26102948/DSA5641.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/26102948/DSA5641.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1556,12 +1516,43 @@
    "booking": "https://www.certinacertovce.cz/event-details/certi-na-certovce-2026-2",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
    ],
    "id": "989a86c548b6"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/mikulasska-plavba-na-lodi-krale-jiriho",
+   "title": "Adventní plavby na lodi Krále Jiřího 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Výletní a restaurační loď Král Jiří, Zámecké nábřeží, Poděbrady",
+   "city": null,
+   "category": "other",
+   "description": "Zažijte kouzlo Vánoc z paluby lodi! Nechte předvánoční shon na břehu a vyplujte s námi vstříc té pravé adventní atmosféře. Čeká vás příjemná plavba za doprovodu vánočních koled, vůně svařeného vína a sváteční pohody.",
+   "image": "https://cdn.kudyznudy.cz/files/55/553e033d-543f-405d-b686-f5fae97cd1fd.jpg?v=20261203120252",
+   "lang": "cs",
+   "free": null,
+   "price_from": 225,
+   "link": "http://pruhpolabi.cz/kontakt/",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 3.16,
+   "tags": [
+    "для двоих",
+    "только сейчас"
+   ],
+   "id": "b8303cfcca15"
   },
   {
    "source": "prague.eu",
@@ -1574,7 +1565,7 @@
    "city": null,
    "category": "festival",
    "description": "Do adventního času můžete vkročit šetrným a tvořivým způsobem v Toulcově dvoře. Potěší vás stánky s ručními výrobky, řemeslné dílny, kde si sami vytvoříte osobité vánoční dárky, i malování na keramiku v dílně sociálního podniku Envira. Ve středověkém špýcharu se otevře výstava betlémů. Děti si užijí divadelní představení, zpívání koled i oblíbený průvod světel, který každoročně rozzáří dvůr. A až si budete chtít oddechnout, čeká na vás přírodní areál se zvířaty.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/06094631/487240121_1086315840204465_7432401509470044005_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/06094631/487240121_1086315840204465_7432401509470044005_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1582,7 +1573,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.17,
+   "score": 3.16,
    "tags": [
     "для двоих"
    ],
@@ -1607,7 +1598,7 @@
    "booking": "https://goout.net/cs/listky/voila/gmdmb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.11,
+   "score": 3.09,
    "tags": [
     "только сейчас"
    ],
@@ -1627,12 +1618,12 @@
    "image": "https://goout.net/i/139/1397766-383.jpg",
    "lang": "cs",
    "free": null,
-   "price_from": 590,
+   "price_from": 650,
    "link": "https://www.cocuma.cz/company/plg/",
    "booking": "https://goout.net/cs/listky/half-me+special-guests-lastelle-prompts-kora-winter/lbqmb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.11,
+   "score": 3.09,
    "tags": [
     "только сейчас"
    ],
@@ -1662,7 +1653,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.11,
+   "score": 3.09,
    "tags": [
     "только сейчас"
    ],
@@ -1679,7 +1670,7 @@
    "city": null,
    "category": "market",
    "description": "Každou adventní neděli bude na Trzích na Jiřáku probíhat design market s nabídkou tipů na vánoční dárky od lokální prodejců. Dárky, které dávají smysl a udělají radost. Dárky od srdce, vůně svařáku, zvuk koled a zimní atmosféra pod širým nebem — to všechno přímo u kostela Nejsvětějšího Srdce Páně, v samém srdci Vinohrad. Nebudou chybět ani prodejci s cukrovím, stromky, dobrotami a dalšími věcmi, které k Vánocům patří.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/19124306/316954877_2120001275054706_1221253410878781722_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/19124306/316954877_2120001275054706_1221253410878781722_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1704,7 +1695,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 3.09,
+   "score": 3.07,
    "tags": [
     "для двоих"
    ],
@@ -1721,7 +1712,7 @@
    "city": null,
    "category": "market",
    "description": "Galerie Mánes bude hostit Vánoční Lemarket 2026, tradiční přehlídku českého designu a lokálních značek. Třídenní akce představí tvorbu nezávislých designérů, řemeslníků, umělců i začínajících tvůrců a nabídne inspiraci pro předvánoční nákupy. Návštěvníci zde najdou originální dárky, módní doplňky, šperky, autorskou tvorbu i aktuální designové trendy. Lemarket zároveň poskytne prostor domácím značkám a vytvoří příjemnou adventní atmosféru v prostředí galerie na břehu Vltavy.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/23110826/LM4-1.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/23110826/LM4-1.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1729,7 +1720,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.09,
+   "score": 3.07,
    "tags": [
     "для двоих"
    ],
@@ -1746,7 +1737,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoce na Čecháči nabídnou deset dní adventní atmosféry v srdci Vršovic. Náměstí Svatopluka Čecha oživí koncerty školních sborů, místních hudebníků a kapel, rukodělné dílny, lokální občerstvení i stánky s drobnými vánočními dárky. Vedle tradičních adventních lákadel nabídne program na Čechově náměstí i kulturní zastavení a osobitou podobu předvánočního setkávání. Součástí programu bude již podruhé nejmenší betlém v České republice vytvořený pomocí 3D tisku a audiovizuální instalace v kostele sv. Václava, která připomene jedinečné Gočárovy varhany a snahu o jejich obnovu.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/23115937/Vanoce-na-Cechaci.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/23115937/Vanoce-na-Cechaci.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1754,7 +1745,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.09,
+   "score": 3.07,
    "tags": [
     "для двоих"
    ],
@@ -1771,7 +1762,7 @@
    "city": null,
    "category": "market",
    "description": "Letošní sérii Dyzajn marketů zakončí v Holešovické tržnici vánoční trh. Dyzajn market je výběrový trh autorské tvorby, kde můžete nakupovat originální dárky a podpořit tak 200+ lokálních značek a dyzajnérů. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Akce se účastní lokální tvůrci z České republiky, Slovenska, Maďarska, Rakouska, Ukrajiny a Itálie. Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci. Součástí akce je také pestrý food festival s výběrovou kávou, street foodem i sladkými a slanými specialitami pro vegetariány, vegany i milovníky masa.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/29110331/406654284_741124231380233_2207907972547196783_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/29110331/406654284_741124231380233_2207907972547196783_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -1779,7 +1770,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 3.09,
+   "score": 3.07,
    "tags": [
     "для двоих"
    ],
@@ -1907,37 +1898,6 @@
    "id": "66ce944ee728"
   },
   {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/polabske-vanocni-trhy-na-vystavisti-v-lyse-nad-lab",
-   "title": "Polabské vánoční trhy na výstavišti v Lysé nad Labem 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-06",
-   "time": "09:00",
-   "venue": "Výstaviště Lysá nad Labem, spol. s r.o., Masarykova 1727, Lysá nad Labem",
-   "city": null,
-   "category": "market",
-   "description": "Polabské vánoční trhy v Lysé nad Labem mají svou tradici přes 20 let. Tři prodloužené adventní víkendy vás vtáhnou do vánoční atmosféry! Užijte si Mikulášské vánoční trhy 4. – 6. 12., Stříbrné vánoční trhy 11. – 13. 12. a Zlaté vánoční trhy 18. – 20. 12. 2026.",
-   "image": "https://cdn.kudyznudy.cz/files/9c/9c00bdbd-3c62-4752-abda-76317902118e.jpg?v=20260807135623",
-   "lang": "cs",
-   "free": true,
-   "price_from": null,
-   "link": "https://www.vll.cz/vanocni-trhy-2025",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "09:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 2.89,
-   "tags": [
-    "бесплатно",
-    "только сейчас"
-   ],
-   "id": "ce4240a5dc2d"
-  },
-  {
    "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/profitart-nothing-else-mothers/",
    "title": "Nothing else, Mothers",
@@ -1961,7 +1921,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.85,
+   "score": 2.83,
    "tags": [
     "для двоих",
     "рядом с домом",
@@ -1997,11 +1957,41 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.85,
+   "score": 2.83,
    "tags": [
     "рядом с домом"
    ],
    "id": "0b8cde86232f"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/prvni-ceska-dulni-via-ferrata",
+   "title": "Adrenalin v Jílovém u Prahy – prohlídka důlní via ferraty nad štolou Václav",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "14:00",
+   "venue": "Montanika z.s., Luka pod Medníkem č. ev. 1032, Jílové u Prahy",
+   "city": null,
+   "category": "sport",
+   "description": "Kromě obrovských dobývek z doby Karla IV i 20. století, uvidíte fluorescenční krápníky kalcitu, zlato přímo v žíle a také přehled toho nejlepšího ze štoly Václav. Zážitková prohlídka zlatého dolu s jízdou důlním vláčkem a výstupem pomocí via ferraty do největších vydobytých prostor dolu Pepř.",
+   "image": "https://cdn.kudyznudy.cz/files/8e/8e706b18-ae39-43b6-97b6-9bbc582e4b97.jpg?v=20261128130444",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.jilovskezlatedoly.cz",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "14:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.82,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "726818a8028d"
   },
   {
    "source": "prague.eu",
@@ -2014,7 +2004,7 @@
    "city": null,
    "category": "festival",
    "description": "Tradiční mikulášská v Písecké bráně. Tentokrát bude nadílka s Michalem Nesvatbou.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/03115355/596044164_1536918837905934_9100087988672619736_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/03115355/596044164_1536918837905934_9100087988672619736_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2022,101 +2012,127 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 2.67,
+   "score": 2.66,
    "tags": [
     "только сейчас"
    ],
    "id": "5b57578d4eb8"
   },
   {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45176",
+   "title": "Рождественские рынки",
+   "start": null,
+   "end": null,
+   "time": null,
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "Pozor!® - новости и жизнь в Чехии 🐊",
+   "image": null,
+   "lang": "ru",
+   "free": null,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": true,
+   "score": 2.66,
+   "tags": [
+    "на русском"
+   ],
+   "id": "077257a3ae26"
+  },
+  {
    "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/sasky-vanocni-trh",
-   "title": "Saský vánoční trh v Praze",
-   "start": "2026-12-04",
-   "end": "2026-12-05",
+   "url": "https://www.kudyznudy.cz/akce/advent-na-tvrzi-malesov",
+   "title": "Advent na tvrzi Malešov 2026",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
    "time": "11:00",
-   "venue": "Kontaktní kancelář Svobodného státu Sasko, U Lužického semináře 13, Praha 1",
+   "venue": "Tvrz Malešov, Malešov",
    "city": null,
    "category": "market",
-   "description": "Kontaktní kancelář Svobodného státu Sasko v Praze zve opět na tradiční Saský vánoční trh ve svém dvoře v ulici U Lužického semináře 13 na Praze 1. Vánoční trh se koná v pátek 4. a v sobotu 5. prosince, vždy od 11 do 21 hodin.",
-   "image": "https://cdn.kudyznudy.cz/files/32/321029a7-784f-4a4d-961d-80101984e3b3.jpg?v=20261203070635",
+   "description": "Přijďte si užít kouzelnou adventní atmosféru na historickou Tvrz Malešov! 6. prosince od 11 do 17 hodin tu na vás čekají tradiční řemeslné trhy plné originálních výrobků od šikovných tvůrců zblízka i zdaleka – příležitost pořídit vánoční dárky s duší.",
+   "image": "https://cdn.kudyznudy.cz/files/b3/b3103d91-6dd2-4f90-a1b0-051936b51a9e.jpg?v=20261203162811",
    "lang": "cs",
    "free": null,
    "price_from": null,
-   "link": "https://www.cz.sachsen.de/cz/sasky-vanocni-trh-v-praze-5445.html",
+   "link": "https://www.malesov.cz",
    "booking": null,
    "slots": [
     {
-     "date": "2026-12-04",
+     "date": "2026-12-06",
      "time": "11:00"
     }
    ],
    "date_uncertain": false,
-   "score": 2.59,
+   "score": 2.57,
    "tags": [
     "только сейчас"
    ],
-   "id": "fcd05e61f849"
+   "id": "282706e9a171"
   },
   {
    "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/prvni-adventni-tyden-v-zahradach-myslin",
-   "title": "Advent v Zahradách Myšlín",
-   "start": "2026-12-04",
+   "url": "https://www.kudyznudy.cz/akce/adventni-trhy-na-nadvori-vlasskeho-dvora",
+   "title": "Adventní trhy na nádvoří Vlašského dvora v Kutné Hoře 2026",
+   "start": "2026-12-06",
    "end": "2026-12-06",
    "time": "10:00",
-   "venue": "Zahrady Myšlín, Myšlín 187, Mnichovice",
+   "venue": "Průvodcovská služba Kutná Hora p. o., Havlíčkovo nám. 552, Kutná Hora",
    "city": null,
    "category": "market",
-   "description": "Zažijte advent jako za starých časů! Zavítejte do Zahrad Myšlín, kde vás čeká svátečně nazdobená chalupa, vůně domácího cukroví, horký svařák, vánoční koledy a praskající oheň v peci. Vydejte se s dětmi na vánoční stezku vychutnejte si kouzlo tradičních Vánoc v malebném prostředí Ladova kraje!",
-   "image": "https://cdn.kudyznudy.cz/files/53/5375a0e7-e850-43c7-95f0-7d4492c9fc1a.jpg?v=20261203142123",
+   "description": "Pojďme rozsvítit nádvoří, načerpat vánoční náladu a oživit Vlašský dvůr v Kutné Hoře. Historické prostředí někdejšího královského sídla doplní o adventních nedělích sváteční atmosféra a bohatý program pro návštěvníky.",
+   "image": "https://cdn.kudyznudy.cz/files/fc/fcf076f7-9ad0-4832-aa1c-8b6a221555e5.jpg?v=20261203140850",
    "lang": "cs",
    "free": null,
    "price_from": null,
-   "link": "https://www.zahradymyslin.cz",
+   "link": "https://www.kutnahora.cz/",
    "booking": null,
    "slots": [
     {
-     "date": "2026-12-04",
+     "date": "2026-12-06",
      "time": "10:00"
     }
    ],
    "date_uncertain": false,
-   "score": 2.59,
+   "score": 2.57,
    "tags": [
     "только сейчас"
    ],
-   "id": "2583c7bd7750"
+   "id": "e35978d46e1e"
   },
   {
    "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/adventni-trhy-v-podebradech",
-   "title": "Adventní trhy v Poděbradech 2026",
-   "start": "2026-12-04",
+   "url": "https://www.kudyznudy.cz/akce/andilkovy-svatecni-trampoty",
+   "title": "Andílkovy sváteční trampoty",
+   "start": "2026-12-06",
    "end": "2026-12-06",
-   "time": "10:00",
-   "venue": "Trhy Aleš, spol. s r.o., Jiřího náměstí, Poděbrady",
+   "time": "11:00",
+   "venue": "Divadlo Bez Hranic, Křesomyslova 14, Praha 4",
    "city": null,
-   "category": "market",
-   "description": "Zažijte kouzlo Vánoc v Poděbradech! Co vás čeká? Město Poděbrady, Městské kulturní centrum Poděbrady a firma TRHY ALEŠ vás srdečně zvou na tradiční adventní trhy. Zastavte se na něco dobrého, zahřejte si ruce o hrnek svařáku a vyberte dárky, které mají svůj příběh.",
-   "image": "https://cdn.kudyznudy.cz/files/0d/0d160e66-19f7-4e60-bad2-6079656a819f.jpg?v=20261122071337",
+   "category": null,
+   "description": "Každý správný anděl má mít křídla. Jenže křídla nejsou samozřejmostí – ta se musí zasloužit. A čím jiným než dobrým skutkem? Andílek Niklas je ale na páchání dobra poněkud… pohodlný. Každý správný anděl má mít křídla. Jenže křídla nejsou samozřejmostí ta se musí zasloužit.",
+   "image": "https://cdn.kudyznudy.cz/files/69/69f7f1db-5aec-4c5f-b3eb-444ed61fed10.jpg?v=20261203040650",
    "lang": "cs",
    "free": null,
-   "price_from": null,
-   "link": "https://www.festivalyvina.cz/",
+   "price_from": 250,
+   "link": "http://www.divadlomiraon.cz/",
    "booking": null,
    "slots": [
     {
-     "date": "2026-12-04",
-     "time": "10:00"
+     "date": "2026-12-06",
+     "time": "11:00"
     }
    ],
    "date_uncertain": false,
-   "score": 2.59,
+   "score": 2.5,
    "tags": [
+    "рядом с домом",
     "только сейчас"
    ],
-   "id": "75dbb69e09cd"
+   "id": "c44129003598"
   },
   {
    "source": "goout",
@@ -2137,7 +2153,7 @@
    "booking": "https://goout.net/cs/listky/krest-knihy-roxy-kopnes-do-plechovky-a-dva-dny-se-tanci/jydqb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 2.47,
+   "score": 2.46,
    "tags": [
     "для двоих",
     "бесплатно"
@@ -2176,7 +2192,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [
     "для двоих",
     "идёт долго"
@@ -2207,7 +2223,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [],
    "id": "0ce130eb8a0a"
   },
@@ -2235,7 +2251,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [],
    "id": "e45ab54ea3c9"
   },
@@ -2263,7 +2279,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [],
    "id": "193f0865e6d5"
   },
@@ -2291,7 +2307,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [],
    "id": "80c05aa66323"
   },
@@ -2314,35 +2330,9 @@
    "booking": "https://www.imagetheatre.cz/show/betlemska-hvezda-host/",
    "slots": [],
    "date_uncertain": false,
-   "score": 2.35,
+   "score": 2.33,
    "tags": [],
    "id": "e8c8a56d68d9"
-  },
-  {
-   "source": "prague.eu",
-   "url": "https://prague.eu/cs/akce/vanoce-na-vinici/",
-   "title": "Vánoce na Vinici",
-   "start": "2026-12-05",
-   "end": "2027-01-03",
-   "time": null,
-   "venue": "Villa Richter",
-   "city": null,
-   "category": "food",
-   "description": "Akce Vánoce na vinici zve o víkendech do vyhřívaného stanu na sklenku svařeného vína či punče, k procházkám mezi vinicemi i k obdivování výhledů na adventně rozzářenou Prahu.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/01112307/vanoce-na-vinici-vanocni-ozdoby-vyhled-na-prahu.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.villarichter.cz/silvestr-na-vinici/",
-   "booking": null,
-   "slots": [],
-   "date_uncertain": false,
-   "score": 2.25,
-   "tags": [
-    "для двоих",
-    "идёт долго"
-   ],
-   "id": "e4d3ce24ec98"
   },
   {
    "source": "prague.eu",
@@ -2363,12 +2353,158 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 2.17,
+   "score": 2.16,
    "tags": [
     "рядом с домом",
     "только сейчас"
    ],
    "id": "e4833427c411"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/svet-mineralu-a-sperku",
+   "title": "Předvánoční Svět minerálů a šperků v Praze 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "09:30",
+   "venue": "Svět Minerálů a Šperků Praha, Výstaviště 67, Praha 7",
+   "city": null,
+   "category": "exhibition",
+   "description": "Předvánoční Veletrh minerálů a šperků se koná v sobotu 5. a v neděli 6. prosince 2026. Veletrh minerálů a krystalů, šperků a drahých a léčivých kamenů se koná na pražském Holešovickém Výstavišti v Křižíkově pavilonu (2000 m2). Každý zde najde to své z nádherného a tajemného světa minerálů a šperků.",
+   "image": "https://cdn.kudyznudy.cz/files/4f/4f72d2b1-122b-4559-baca-0b94f977a200.jpg?v=20261204030307",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.svetmineralupraha.cz/",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "09:30"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.16,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "ffe199d8deeb"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/pecky-mezinarodni-vystava-zeleznicnich-modelu-a-k",
+   "title": "Výstava železničních modelů a kolejišť v Pečkách 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "09:00",
+   "venue": "Sdružení železničních modelářů, Žerotínova 281, Pečky",
+   "city": null,
+   "category": "exhibition",
+   "description": "Velká výstava železničních modelů a provozních kolejišť čeká všechny příznivce modelových vláčků a mašinek na výstavě Spolku železničních modelářů Pečky. Modeláři vám představí přes 10 provozních kolejišť všech modelových měřítek od nejmenšího po zahradní velikost.",
+   "image": "https://cdn.kudyznudy.cz/files/f2/f2f29e2a-5ed0-48ae-b324-8dc5279c0320.jpg?v=20260102125459",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://szmpecky.webnode.cz/pravidelne-vystavy/",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "09:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.16,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "4249544eff9e"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/komentovana-prohlidka-vystavy-cingischan-s-autorem",
+   "title": "Komentovaná prohlídka výstavy Umění z vosku s následným určováním ceroplastik",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:30",
+   "venue": "Národopisné muzeum Národního muzea, Kinského zahrada 98, Praha 5",
+   "city": null,
+   "category": "exhibition",
+   "description": "Vydejte se s námi do fascinujícího světa vosku a objevte umění, které dokáže překvapovat svou krásou, precizností i nečekanou mírou realismu.  Komentovaná prohlídka výstavy Umění z vosku vám představí ceroplastiku pozoruhodnou umělecko-řemeslnou techniku, jejíž tradice sahá až do 16. století.",
+   "image": "https://cdn.kudyznudy.cz/files/7d/7df4f60c-964d-4c7b-b30e-6fe4e85f8155.jpg?v=20261203142712",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.nm.cz/navstivte-nas/objekty/narodopisne-muzeum-narodniho-muzea",
+   "booking": "https://www.nm.cz/navstivte-nas/program/akce/komentovana-prohlidka-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik",
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "10:30"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.16,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "e763072f20b0"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/advent-na-hrade-v-tynci",
+   "title": "Advent na hradě v Týnci nad Sázavou 2026",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "14:00",
+   "venue": "Hrad a muzeum Týnec nad Sázavou, Nádvoří Hodějovského 48, Týnec nad Sázavou",
+   "city": null,
+   "category": "exhibition",
+   "description": "Zveme vás na příjemné prožití adventu v Týnci nad Sázavou v roce 2026. Každou adventní neděli se můžete těšit na volně přístupné výstavy, dílničky pro děti, tradiční minitržiště a speciální program.",
+   "image": "https://cdn.kudyznudy.cz/files/af/af521180-fd15-40e6-9362-a520512b41b1.jpg?v=20261122185510",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.hradtynec.cz/",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "14:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.16,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "653bb8fd48a7"
+  },
+  {
+   "source": "prague.eu",
+   "url": "https://prague.eu/cs/akce/vanoce-na-vinici/",
+   "title": "Vánoce na Vinici",
+   "start": "2026-12-05",
+   "end": "2027-01-03",
+   "time": null,
+   "venue": "Villa Richter",
+   "city": null,
+   "category": "food",
+   "description": "Akce Vánoce na vinici zve o víkendech do vyhřívaného stanu na sklenku svařeného vína či punče, k procházkám mezi vinicemi i k obdivování výhledů na adventně rozzářenou Prahu.",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/01112307/vanoce-na-vinici-vanocni-ozdoby-vyhled-na-prahu.jpg",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.villarichter.cz/silvestr-na-vinici/",
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 2.1,
+   "tags": [
+    "для двоих",
+    "идёт долго"
+   ],
+   "id": "e4d3ce24ec98"
   },
   {
    "source": "prague.eu",
@@ -2389,7 +2525,7 @@
    "booking": "https://goout.net/cs/g-f-handel-mesias/szhvbmy/",
    "slots": [],
    "date_uncertain": false,
-   "score": 2.11,
+   "score": 2.09,
    "tags": [],
    "id": "62ed411194fc"
   },
@@ -2412,7 +2548,7 @@
    "booking": "https://www.mlp.cz/cz/ticketing/12789",
    "slots": [],
    "date_uncertain": false,
-   "score": 2.11,
+   "score": 2.09,
    "tags": [],
    "id": "566661eedbe4"
   },
@@ -2440,66 +2576,93 @@
     }
    ],
    "date_uncertain": false,
-   "score": 2.11,
+   "score": 2.09,
    "tags": [],
    "id": "dd03dc693dd9"
   },
   {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/kafe-s-fararkou-12",
-   "title": "Sousedské jamování",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "19:30",
-   "venue": "Atrium Žižkov, Čajkovského 12/12a, Praha 3",
+   "source": "goout",
+   "url": "https://goout.net/cs/ideal-tour-2026-vypsana-fixa/szwqwly/",
+   "title": "Ideál tour 2026: Vypsaná fixa",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time": null,
+   "venue": "Velký sál Lucerna, Štěpánská 704/61, Praha",
    "city": null,
-   "category": "other",
-   "description": "Možná máte doma několik hudebních nástrojů. Většinou jsou to kytary, někde v koutě leží banjo, nebo alespoň něco, co ho vzdáleně připomíná, a dost možná i ukulele, na které už jen sedá prach. Možná teprve s hudbou začínáte a přemýšlíte, jak by zněl Wonderwall v kostele.",
-   "image": "https://cdn.kudyznudy.cz/files/6e/6eac8267-64b0-4ca9-902a-b3a534671c30.jpg?v=20261128173926",
+   "category": "concert",
+   "description": null,
+   "image": "https://goout.net/i/110/1108140-383.jpg",
    "lang": "cs",
-   "free": true,
-   "price_from": null,
-   "link": "https://atriumzizkov.cz/predstaveni/volnocasove/sousedske-jamovani/sousedske-jamovani-4",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "19:30"
-    }
-   ],
+   "free": null,
+   "price_from": 700,
+   "link": "https://www.lucpra.com/index.php/cz/",
+   "booking": "https://goout.net/cs/listky/ideal-tour-2026-vypsana-fixa/abhnb/",
+   "slots": [],
    "date_uncertain": false,
-   "score": 1.97,
-   "tags": [
-    "бесплатно",
-    "только сейчас"
-   ],
-   "id": "bb293e364887"
+   "score": 2.09,
+   "tags": [],
+   "id": "1986a4e82241"
   },
   {
    "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/oslava-svatku-sv-barbory-a-rozsviceni-vanocniho-s",
-   "title": "Oslava svátku sv. Barbory a rozsvícení vánočního stromu v Kutné Hoře 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": null,
-   "venue": "Palackého náměstí, Palackého náměstí 377, Kutná Hora",
+   "url": "https://www.kudyznudy.cz/akce/muj-nejlepsi-kamarad",
+   "title": "Můj nejlepší kamarád",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "19:00",
+   "venue": "Komorní divadlo Kalich, Rytířská 31, Praha 1",
+   "city": null,
+   "category": null,
+   "description": "Komediální archetyp hravého lháře, který se dokáže vykroutit i ze zdánlivě bezvýchodných situací a vymýšlí si s takovou intenzitou, jako by to byl skutečně zažil, migruje světovou dramatikou od antiky přes Alarcóna, Corneille, Goldoniho až právě po Érica Assouse.",
+   "image": "https://cdn.kudyznudy.cz/files/63/639d43dc-0e4f-44d7-bb9c-8a9db58c7502.jpg?v=20261204072212",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.divadlokalich.cz/komorni-kalich/program/",
+   "booking": "https://www.divadlokalich.cz/komorni-kalich/repertoar/muj-nejlepsi-kamarad/?utm_source=facebook_komorni&utm_medium=social&utm_campaign=fbwall&utm_content=FB_udalost_MujNejlepsiKamarad",
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "19:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.0,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "903faaf7a5c3"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/narodni-muzeum-aspon-na-vikend-se-stan-ditetem-m",
+   "title": "Dny otevřených dveří Národního muzea 2026",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Národní muzeum, Vinohradská 1, Praha",
    "city": null,
    "category": "other",
-   "description": "Tradiční akce u příležitosti svátku patronky města sv. Barbory a rozsvícení vánočního stromu. Letos 4. 12. 2026. I symbol letošních vánočních svátků pro Palackého náměstí v Kutné Hoře pochází stejně jako v loňském roce z areálu ČKD Kutná Hora.",
-   "image": "https://cdn.kudyznudy.cz/files/f8/f817224b-739c-4096-9bc8-63dc87ce754c.jpg?v=20261104075732",
+   "description": "Národní muzeum je největší instituce svého druhu v ČR, uchovává víc než 20 milionů sbírkových předmětů a spravuje 16 pražských i mimopražských muzejních objektů. Národní muzeum pro návštěvníky připravilo vstup zdarma do všech svých muzejních objektů v Praze i mimo hlavní město.",
+   "image": "https://cdn.kudyznudy.cz/files/31/31752c21-1240-44b7-9a48-ae0af8542552.webp?v=20261201165227",
    "lang": "cs",
    "free": true,
    "price_from": null,
-   "link": "https://www.kutnahora.cz",
+   "link": "https://www.nm.cz/",
    "booking": null,
-   "slots": [],
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "10:00"
+    }
+   ],
    "date_uncertain": false,
-   "score": 1.97,
+   "score": 1.96,
    "tags": [
     "бесплатно",
     "только сейчас"
    ],
-   "id": "ee9f03a19ba4"
+   "id": "8f1d34917aca"
   },
   {
    "source": "prague.eu",
@@ -2520,7 +2683,7 @@
    "booking": "https://msnohejbal.cz/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.85,
+   "score": 1.82,
    "tags": [],
    "id": "bae7fdd1c14e"
   },
@@ -2535,7 +2698,7 @@
    "city": null,
    "category": "festival",
    "description": "Od 20. listopadu do 6. prosince 2026 se v Praze uskuteční 31. ročník Pražského divadelního festivalu německého jazyka, který dlouhodobě představuje to nejzajímavější ze současného německojazyčného divadla. Festival každoročně přiváží do české metropole významné soubory, režiséry a inscenace z Německa, Rakouska, Švýcarska i dalších německy mluvících zemí. Letošní ročník nese motto(GE)WISSEN / (S)VĚDOMÍ, které se promítne do výběru letošního programu i témat otevírajících otázky poznání, vědění, odpovědnosti a lidské zkušenosti.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/16111838/Kammerspiele_Werkraum_2x241Titel_HP1_24.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/16111838/Kammerspiele_Werkraum_2x241Titel_HP1_24.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2543,7 +2706,7 @@
    "booking": "https://www.theater.cz/program/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "734493920096"
   },
@@ -2558,7 +2721,7 @@
    "city": null,
    "category": "festival",
    "description": "Festival španělských filmů La Película se po několika letech vrací v plnohodnotné podobě a letos zve diváky do tajemné Galicie, regionu s bohatou vypravěčskou tradicí a osobitou filmovou tvorbou. Od 3. do 6. prosince uvede kino Atlas výběr oceňovaných současných snímků, které zachycují místní legendy, hledání domova, rodinné vztahy i nečekaná životní setkání. Program obohatí restaurovaný němý film Carmiña, květ Galicie s živým hudebním doprovodem a festivalový hit Sirat, oceněný na festivalu v Cannes, Evropskými filmovými cenami i španělskými cenami Goya. Přehlídku doplní také debaty zaměřené na kulturní, historické a turistické bohatství Galicie.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/12111310/Filmbild-23-©-2026-Match-Factory-Productions-GmbH-Frida-Films-S.L-e1794479425288.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/12111310/Filmbild-23-©-2026-Match-Factory-Productions-GmbH-Frida-Films-S.L-e1794479425288.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2566,7 +2729,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "917f1c9b4528"
   },
@@ -2581,7 +2744,7 @@
    "city": null,
    "category": "festival",
    "description": "Festival asijských filmů FILMASIA se koná tradičně na začátku prosince a do Prahy každoročně přiváží snímky, které výrazně zaujaly na světových filmových festivalech i v kinech po celém světě. Letošní 22. ročník s podtitulem Nit osudu propojí příběhy z Hongkongu, Jižní Koreje, Japonska, Tchaj-wanu a Vietnamu. Vedle oceňovaných filmů nabídne také setkání s filmaři a filmařkami a představí nové talenty současné asijské kinematografie.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/01115332/GOOD-TRIP_STILL-828_5.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/01115332/GOOD-TRIP_STILL-828_5.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2589,9 +2752,39 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "38a49143ddba"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/adventni-plavby-prahou",
+   "title": "Adventní plavby Prahou s Prague Boats 2026",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "15:30",
+   "venue": "Prague Boats, Dvořákovo nábřeží 6, Praha 1",
+   "city": null,
+   "category": "other",
+   "description": "Vychutnejte si letos předvánoční čas a nalaďte se svátečně na adventních plavbách. Adventní plavby představují ideální příležitost pro setkání s rodinou, přáteli nebo kolegy a vychutnání si předvánoční atmosféry na svátečně vyzdobených parnících a lodích.",
+   "image": "https://cdn.kudyznudy.cz/files/47/477d1abc-e705-454b-bf65-fa1ed8307c25.jpg?v=20261106134651",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.prague-boats.cz/cs/dvouhodinova-adventni-plavba",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "15:30"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 1.66,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "2ce99e654e33"
   },
   {
    "source": "luma",
@@ -2617,7 +2810,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [
     "только сейчас"
    ],
@@ -2642,7 +2835,7 @@
    "booking": "https://goout.net/cs/listky/zlomena-scena-presents-overview-prague/trrob/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [
     "только сейчас"
    ],
@@ -2667,7 +2860,7 @@
    "booking": "https://goout.net/cs/listky/triocacib-prague-expo-dog-2026/goqob/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [
     "только сейчас"
    ],
@@ -2684,7 +2877,7 @@
    "city": null,
    "category": "festival",
    "description": "Snow Film Fest se vrací do Prahy s výběrem nejlepších světových i českých filmů o horách, zimních expedicích a outdoorových dobrodružstvích. Patnáctý ročník festivalu nabídne strhující příběhy špičkových sportovců, odvážné výstupy na horské vrcholy, freeridové sjezdy i výpravy do ledových krajin. Pražská zastávka festivalu se uskuteční v úterý 8. prosince v kině Aero. Celorepubliková přehlídka probíhá od 25. října 2026 do 31. ledna 2027 v kinech a kulturních sálech po celé České republice a Slovensku.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/14092235/Kotik_Antarctica_photocredit_Christoph_Thoresen_OfaLifetime.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/10/14092235/Kotik_Antarctica_photocredit_Christoph_Thoresen_OfaLifetime.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2692,7 +2885,7 @@
    "booking": "https://www.bez.cz/festivaly/snow-film-fest-praha--kino-aero/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "5d7d5886817b"
   },
@@ -2707,7 +2900,7 @@
    "city": null,
    "category": "festival",
    "description": "Máte oblíbené vánoční tradice a baví vás tvořit a být kreativní? Nebo si jen chcete před vánočním shonem oddychnout a nasát trochu vánoční atmosféry? Prožijte si adventní čas v Národním zemědělském muzeu nejen v tvořivých dílnách v sobotu 12. prosince.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/28090503/231216_Advent_foto-KC-398.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/28090503/231216_Advent_foto-KC-398.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2715,7 +2908,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "caa810e0de2f"
   },
@@ -2730,7 +2923,7 @@
    "city": null,
    "category": "festival",
    "description": "Plamínek Betlémského světla je již desítky let vnímán jako symbol Vánoc, vzájemné solidarity, přátelství, klidu a míru. Do České republiky putuje z Betléma přes Rakousko a jeho tradiční distribuci zajišťují skauti, kteří jej následně rozvážejí do stovek měst a obcí po celé zemi. Letos se o šíření Betlémského světla postarají již 37. rokem. Pražané si budou moci odnést plamínek domů z vybraných kostelů, veřejných institucí i dalších míst ve městě, kde jej budou rozdávat skauti a dobrovolníci.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/01123611/img-8414.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/01123611/img-8414.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2738,7 +2931,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "461cd32c4985"
   },
@@ -2753,7 +2946,7 @@
    "city": null,
    "category": "festival",
    "description": "Zapojte se do vánoční nadílky pro zvířata a přineste jim jablka nebo mrkev. Chovatelé jim je v následujících dnech předají. Štědrý den v zoo zpestří komentovaná krmení oblíbených zvířat i ukázka tréninku lachtanů.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/20115353/488608068_1070238395137318_2633937058364166498_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/20115353/488608068_1070238395137318_2633937058364166498_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2761,7 +2954,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.67,
+   "score": 1.66,
    "tags": [],
    "id": "e1697b688b5e"
   },
@@ -2776,7 +2969,7 @@
    "city": null,
    "category": "market",
    "description": "Na trhu na Řezáčově náměstí můžete nakupovat udržitelně do proutěných košíků a po zvážení odnášet v papírových nebo vlastních obalech. Nakoupíte zde kvalitní a čerstvé potraviny podle sezóny přímo od farmářů, v bio i ne-bio kvalitě, řezané byliny, houby, koření, cukrovinky, mošty, med, oleje, pečivo a chléb, domácí vajíčka od slepic s výběhem, nakládanou zeleninu, květiny, víno, pivo, různé lahůdky. Můžete se tu najíst, napít a dát si dát kávu. Sympatické je umístění trhu pod stromy, které i v letních měsících dávají příjemný stín.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/22104330/FT-Hermanak-34.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/22104330/FT-Hermanak-34.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2797,7 +2990,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [
     "для двоих",
     "идёт долго"
@@ -2815,7 +3008,7 @@
    "city": null,
    "category": "market",
    "description": "V hale 22 můžete po celý rok, kromě nedělí, nakupovat nepřeberné množství čerstvých produktů. Čeká vás ovoce a zelenina, pečivo, vejce, mléko, sýry, bylinky, ryby i maso, ale také med, houby, květiny či asijské speciality — vše od lokálních i zahraničních prodejců, často v bio kvalitě. V sezóně navíc najdete některé stánky i venku před halou.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/16130731/HALA-222744.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/16130731/HALA-222744.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2832,7 +3025,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "2702a5ee1b6b"
   },
@@ -2847,7 +3040,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční atmosféra se po roce vrací na Mariánské náměstí před Novou radnici. Dobročinné vánoční trhy nabídnou výrobky příspěvkových a neziskových organizací i chráněných dílen, které potěší originálními dárky, dekoracemi a řemeslnými výrobky. Letošní ročník se ponese v duchu oblíbených postaviček českých večerníčků a přinese návštěvníkům program pro malé i velké.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/12093047/vanoce-na-marianskem.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/12093047/vanoce-na-marianskem.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2855,7 +3048,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [
     "для двоих",
     "идёт долго"
@@ -2873,7 +3066,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy před kostelem Nejsvětějšího Srdce Páně nabídnou tradiční adventní stánky s dárky, řemeslnými výrobky, vánočními dekoracemi, horkými nápoji a svátečními specialitami. Sváteční atmosféru vytvoří slavnostně rozsvícený vánoční strom, oblíbená Srdíčková lípa a bohatý kulturní program plný koncertů, pohádek, vystoupení dětí i dalších adventních překvapení.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/04134949/931744835_2492810237912729_1787232147571339084_n.png@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/04134949/931744835_2492810237912729_1787232147571339084_n.png",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2881,7 +3074,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [
     "для двоих",
     "идёт долго"
@@ -2899,7 +3092,7 @@
    "city": null,
    "category": "market",
    "description": "Farmářské Trhy na Jiřáku patří mezi oblíbené trhy v Praze. Na náměstí Jiřího z Poděbrad se pravidelně setkávají lokální farmáři, výrobci i milovníci kvalitních potravin. Návštěvníci zde najdou čerstvou zeleninu a ovoce, bylinky, pečivo, sýry, bioprodukty i rukodělné výrobky — vše v příjemné atmosféře komunitního setkávání. Trhy se konají několikrát týdně a nabízejí pestrý výběr sezónních produktů přímo od českých producentů.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/05092347/01jzp-1.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/05092347/01jzp-1.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2916,7 +3109,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "7ed6e2cc7fa5"
   },
@@ -2931,7 +3124,7 @@
    "city": null,
    "category": "market",
    "description": "Novoměstský advent v Novoměstské radnici nabídne v neděli 13. prosince 2026 den plný sváteční atmosféry, vánočních nákupů, kreativních dílen a kulturního programu pro celou rodinu. Historické prostory radnice na Karlově náměstí ožijí adventním jarmarkem, hudebními a divadelními vystoupeními i možností zpomalit a užít si předvánoční čas v klidné a přátelské atmosféře.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/09113759/Advent_NMR_2019_099.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/09/09113759/Advent_NMR_2019_099.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2939,7 +3132,7 @@
    "booking": "https://www.nrpraha.cz/program/1595/novomestsky-advent-2026/",
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "cc5555e2c1db"
   },
@@ -2954,7 +3147,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční jarmark ve Škodově paláci zve na příjemné adventní zastavení. Ve vestibulu budovy Magistrátu hl. m. Prahy opět najdete pestrou nabídku vánočního zboží. Přijďte si vychutnat předvánoční atmosféru, načerpat inspiraci na sváteční dárky a zpestřit si adventní čas návštěvou tradičního jarmarku.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/11142634/AdobeStock_127215475.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/11142634/AdobeStock_127215475.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2962,7 +3155,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "19c76b268612"
   },
@@ -2977,7 +3170,7 @@
    "city": null,
    "category": "market",
    "description": "Veggie Vánoce 2026 přinesou do Galerie Mánes inspiraci pro sváteční období spojené s rostlinnou gastronomií, udržitelnějším životním stylem a ohleduplným přístupem ke zvířatům i životnímu prostředí. Návštěvníci si budou moci projít veganský vánoční trh s nabídkou občerstvení, dárků a lokálních produktů, zúčastnit se přednášek, diskusí a kulinářských ukázek nebo navštívit konferenci Plant-based 2026, která představí aktuální trendy a poznatky z oblasti rostlinné stravy.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/23132731/AdobeStock_880819870.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/23132731/AdobeStock_880819870.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -2985,7 +3178,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "fabfe987b178"
   },
@@ -3000,7 +3193,7 @@
    "city": null,
    "category": "market",
    "description": "Tradiční Vánoční jarmark Švandova divadla se vrací do Peškovky!",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/10/20164548/PESKOVKA-VANOCNI-JARMARK-foto-Richard-Moucka-33.jpeg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/10/20164548/PESKOVKA-VANOCNI-JARMARK-foto-Richard-Moucka-33.jpeg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -3008,9 +3201,129 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 1.59,
+   "score": 1.57,
    "tags": [],
    "id": "fe43e9e69272"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/zamecky-advent-na-konopisti",
+   "title": "Vánoce v dobách Belle Époque na zámku Konopiště",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "14:00",
+   "venue": "Konopiště, Konopiště 1, Benešov",
+   "city": null,
+   "category": "history",
+   "description": "Vánoce stejně jako za časů arcivévody Františka Ferdinanda d´Este. VÁNOČNÍ PROHLÍDKY: O víkendu 5. a 6.12. se koanjí prohlídky zámku, které návštěvníky zavedou do vánočního období a atmosféry sídel vysoké aristokracie.",
+   "image": "https://cdn.kudyznudy.cz/files/9b/9b6618d7-6cc9-4978-b940-1e552e6b4307.jpg?v=20261203112824",
+   "lang": "cs",
+   "free": null,
+   "price_from": 90,
+   "link": "https://www.zamek-konopiste.cz",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "14:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 1.5,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "92f714aa9ab3"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/advent-na-hrade-1",
+   "title": "Advent na hradě Křivoklát",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Křivoklát, Křivoklát 47",
+   "city": null,
+   "category": "history",
+   "description": "Přijďte si odpočinout od předvánočního shonu, dát si horký svařák či medovinu, nakoupit originální dárky a užít si bohatý kulturní program pro celou rodinu. Advent na hradě Křivoklát Zažijte kouzelnou předvánoční atmosféru v kulisách jednoho z nejvýznamnějších českých hradů.",
+   "image": "https://cdn.kudyznudy.cz/files/61/61155d0a-9441-425e-97c9-22fa06f38ea9.jpg?v=20261129143243",
+   "lang": "cs",
+   "free": null,
+   "price_from": 180,
+   "link": "https://www.hrad-krivoklat.cz/cs",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 1.5,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "4cf1b2e32d78"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/adventni-koncert-tadooba",
+   "title": "Advent na Točníku",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "time": "10:00",
+   "venue": "Točník, Točník 1",
+   "city": null,
+   "category": "history",
+   "description": "Vánoční pohoda na hradě, hra pro děti a vánoční dobroty. Vánoce na hradě.",
+   "image": "https://cdn.kudyznudy.cz/files/8a/8a53c56e-cf87-408b-a65f-f6e85ec4e541.jpg?v=20261129134650",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.hrad-tocnik.cz/cs",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-05",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 1.5,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "f5a1a55d5736"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/ceska-mse-vanocni-j-j-ryba-4",
+   "title": "Česká mše vánoční – J. J. Ryba na hradě Karlštejn ",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "17:00",
+   "venue": "Karlštejn, Karlštejn 172",
+   "city": null,
+   "category": "history",
+   "description": "Tradiční mše vánoční Jana Jakuba Ryby zazní v Rytířském sále Císařského paláce hradu Karlštejn. Tradiční Česká mše Vánoční J. J. Ryby po dvou letech opět v Rytířském sále Císařského paláce od 17:00 a od 19:00 hodin. Účikuje Smíšený pěvecký sbor SLAVOŠ Beroun",
+   "image": "https://cdn.kudyznudy.cz/files/4c/4c31ecd7-8a45-42c1-bd5c-8fbd7e06380f.jpg?v=20260917185435",
+   "lang": "cs",
+   "free": null,
+   "price_from": 90,
+   "link": "https://www.hrad-karlstejn.cz/cs/akce/9336-ceska-mse-vanocni-na-karlstejne",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "17:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 1.5,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "ad3de56acf47"
   },
   {
    "source": "prague.eu",
@@ -3039,31 +3352,6 @@
   },
   {
    "source": "prague.eu",
-   "url": "https://prague.eu/cs/akce/deti-detem-vanocni-benefice-pro-deti-z-detskych-domovu/",
-   "title": "Děti dětem — vánoční benefice pro děti z dětských domovů",
-   "start": "2026-12-14",
-   "end": "2026-12-14",
-   "time": "17:00—19:00",
-   "venue": "Tyršův dům (Michnův palác)",
-   "city": null,
-   "category": "festival",
-   "description": "Gymnastky z T. J. Sokol Hodkovičky vystoupí v historickém Tyršově domě společně s dětmi z dětských domovů. Návštěvníky čeká adventní podvečer plný pohybu, hudby a radosti v jedinečném prostředí nedaleko Kampy a Karlova mostu. Veškerý výtěžek ze vstupného bude věnován zapojeným dětským domovům.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/03132832/2025_Vanocni-benefice_TJ-Sokol-Hodkovicky.jpg@webp",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.sokolhodkovicky.cz/aktuality/",
-   "booking": null,
-   "slots": [],
-   "date_uncertain": false,
-   "score": 1.17,
-   "tags": [
-    "для двоих"
-   ],
-   "id": "74c5babf7b25"
-  },
-  {
-   "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/pokelandia-adventure/",
    "title": "Pokélandia Adventure",
    "start": "2026-09-25",
@@ -3073,7 +3361,7 @@
    "city": null,
    "category": "exhibition",
    "description": "V přízemí obchodního domu Bílá labuť najdete projekt spojující komunity Pokémon pod jednu střechu.  Prostor nabízí 1. muzeum Pokémon karet na světě - jde o výstavu soukromé sbírky Jana Solfronka. Expozice obsahuje sochy v životní velikosti, průřez edicemi od roku 1998 do současnosti. K vidění je přes 40 setů karet, interaktivní část s originálními gameboyi nebo kvízem, který Pokémon člověku nejlépe sedí. Celým prostorem výstavy se nese také příběh propojený se 2 dobrodružnými hrami.  2. částí celého prostoru je eventová místnost pro turnaje v karetních hrách, pro setkávání a výměny sběratelů, Přednášky, workshopy, semináře. 3. částí je kamenná prodejna Pokémon TCG, plyšáků, figurek, stavebnic a dalšího Pokémon merche.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11121645/063efce9-0a68-43b4-a64f-41b4b097312f_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11121645/063efce9-0a68-43b4-a64f-41b4b097312f_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -3089,34 +3377,6 @@
    "id": "d8cdcc8cbda5"
   },
   {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/stribrne-vanocni-dny-veletrh-darku-a-dekoraci",
-   "title": "Veletrh dárků a dekorací – Stříbrné vánoční dny v Praze 2026",
-   "start": "2026-12-03",
-   "end": "2026-12-06",
-   "time": "10:00",
-   "venue": "ABF, a.s., Beranových 667, Praha 9",
-   "city": null,
-   "category": "exhibition",
-   "description": "Veletrh letos již po sedmnácté nadělí tisíce tipů na dárky! Veletrh dárků, dekorací a spotřebního zboží vdechne sváteční atmosféru výstavnímu areálu PVA Expo Praha ve dnech 3. – 6. prosince 2026.",
-   "image": "https://cdn.kudyznudy.cz/files/ed/edfff87b-ff25-4c70-a9b3-53013d1ba6a8.jpg?v=20260818131941",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://vanocnidny.cz/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-03",
-     "time": "10:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 1.16,
-   "tags": [],
-   "id": "38c1fd8a2148"
-  },
-  {
    "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/festival-svata-lucie/",
    "title": "Festival Svatá Lucie",
@@ -3127,7 +3387,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Festival Sv. Lucie, pořádaný ve spolupráci Galerie hlavního města Prahy a Signal Festivalu, zaplní areál Trojského zámku světlem, uměním a nevšedními zážitky. Prostřednictvím pěti originálních instalací rozvíjí téma Labyrintu, které letos zastřešuje celoroční výstavní program zámku, a zve návštěvníky k objevování vztahů mezi člověkem, prostorem, technologií a okolním světem. Trasa areálem vyvrcholí videomappingem na fasádě zámku, který historickou památku rozzáří a vytvoří z ní působivou světelnou podívanou.. Svátek svaté Lucie je tradičně spojován se světlem přicházejícím do nejtemnější části roku, a právě světlo se stává ústředním motivem celé akce.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/12102823/Sv-Lucie_GHMP_Slavik_V2_028.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/12/12102823/Sv-Lucie_GHMP_Slavik_V2_028.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -3141,6 +3401,31 @@
   },
   {
    "source": "prague.eu",
+   "url": "https://prague.eu/cs/akce/deti-detem-vanocni-benefice-pro-deti-z-detskych-domovu/",
+   "title": "Děti dětem — vánoční benefice pro děti z dětských domovů",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "time": "17:00—19:00",
+   "venue": "Tyršův dům (Michnův palác)",
+   "city": null,
+   "category": "festival",
+   "description": "Gymnastky z T. J. Sokol Hodkovičky vystoupí v historickém Tyršově domě společně s dětmi z dětských domovů. Návštěvníky čeká adventní podvečer plný pohybu, hudby a radosti v jedinečném prostředí nedaleko Kampy a Karlova mostu. Veškerý výtěžek ze vstupného bude věnován zapojeným dětským domovům.",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/03132832/2025_Vanocni-benefice_TJ-Sokol-Hodkovicky.jpg",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.sokolhodkovicky.cz/aktuality/",
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 1.16,
+   "tags": [
+    "для двоих"
+   ],
+   "id": "74c5babf7b25"
+  },
+  {
+   "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/milujeme-betlemy/",
    "title": "Milujeme betlémy!",
    "start": "2026-12-20",
@@ -3150,7 +3435,7 @@
    "city": null,
    "category": "exhibition",
    "description": "'Světlo a pohyb' jsou hlavní téma letošní výstavy. Uvidíte tedy zatím největší množství mechanických betlémů, které jsme kdy vystavovali. A i světel a světýlek si také užijete více, než kdy jindy. Vystavujeme především práce současných betlemářů. Betlémy pečlivě vybíráme z celé ČR tak, abychom Vám představili využití různých materiálů a pestrost technologií. Vedle nových betlémů vystavujeme i renovace starších betlémů.  Tvorba betlémů v Čechách byla a je velmi oblíbená. Je tedy z čeho vybírat. Těšíme se, že vás naše expozice bude inspirovat k vlastní tvorbě betlémů, případně i ke společnému vystavování.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/10103327/IMG_20260104_151345-1536x1157-1.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2025/11/10103327/IMG_20260104_151345-1536x1157-1.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -3190,7 +3475,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.11,
+   "score": 1.09,
    "tags": [
     "только сейчас"
    ],
@@ -3245,7 +3530,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.97,
+   "score": 0.96,
    "tags": [
     "бесплатно"
    ],
@@ -3275,7 +3560,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.97,
+   "score": 0.96,
    "tags": [
     "бесплатно"
    ],
@@ -3305,7 +3590,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.97,
+   "score": 0.96,
    "tags": [
     "бесплатно"
    ],
@@ -3335,7 +3620,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.97,
+   "score": 0.96,
    "tags": [
     "бесплатно"
    ],
@@ -3369,7 +3654,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3399,57 +3684,11 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
    "id": "1a17d01380e5"
-  },
-  {
-   "source": "prague.eu",
-   "url": "https://prague.eu/cs/akce/krysar/",
-   "title": "Krysař",
-   "start": "2026-09-18",
-   "end": "2026-12-13",
-   "time": "19:00",
-   "venue": "Divadlo Kalich",
-   "city": null,
-   "category": "theater",
-   "description": "Osudový muzikál! Sami jsme ho přivolali… Do města se vrací Krysař!",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/13055904/102-max-1200x1200-1.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/krysar/",
-   "booking": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/krysar/",
-   "slots": [
-    {
-     "date": "2026-12-11",
-     "time": "19:00"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "14:30"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "19:00"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "13:30"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "18:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 0.85,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "609a1bf88ba0"
   },
   {
    "source": "prague.eu",
@@ -3475,7 +3714,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3505,7 +3744,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3543,7 +3782,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3573,7 +3812,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3607,7 +3846,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3637,7 +3876,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3671,7 +3910,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3701,7 +3940,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3731,7 +3970,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3769,7 +4008,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.85,
+   "score": 0.83,
    "tags": [
     "идёт долго"
    ],
@@ -3811,7 +4050,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [],
    "id": "0d7b157b7493"
   },
@@ -3826,7 +4065,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikuláš, anděl a čert zavítají i letos na Václavské Vánoce. V sobotu 5. prosince 2026 od 17 hodin budou v parku za Staroměstskou radnicí na Staroměstském náměstí rozdávat dětem sladké odměny a přinesou do centra Prahy pravou mikulášskou atmosféru. Přijďte si užít jeden z nejoblíbenějších adventních podvečerů v rámci Václavských Vánoc.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/24123016/IMG_0608.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/24123016/IMG_0608.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -3834,7 +4073,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -3867,7 +4106,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [],
    "id": "3564eaa58c68"
   },
@@ -3895,7 +4134,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [],
    "id": "8cd18c96322e"
   },
@@ -3923,7 +4162,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [],
    "id": "3c61218c7c4a"
   },
@@ -3946,35 +4185,9 @@
    "booking": "https://goout.net/cs/listky/abeceda-strachu-twajlajt-zivi-nebo-mrtvi/asqob/",
    "slots": [],
    "date_uncertain": false,
-   "score": 0.67,
+   "score": 0.66,
    "tags": [],
    "id": "f2ec87eda659"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/brusleni-na-karlove-namesti-v-koline",
-   "title": "Bruslení na Karlově náměstí v Kolíně",
-   "start": "2026-12-04",
-   "end": "2027-01-06",
-   "time": null,
-   "venue": "Město Kolín, Karlovo náměstí 78, Kolín",
-   "city": null,
-   "category": "sport",
-   "description": "Máte rádi bruslení? Na Karlově náměstí pro vás bude připraveno úžasné umělé kluziště! Zažijte radost z bruslení pod zářícími vánočními světly a užijte si s rodinou či přáteli netradiční zábavu v centru města. Kluziště bude pro veřejnost k dispozici od 4. prosince až do 6.",
-   "image": "https://cdn.kudyznudy.cz/files/81/8144b6c1-81a6-4271-93af-4888f948c50c.jpg?v=20261106142658",
-   "lang": "cs",
-   "free": true,
-   "price_from": null,
-   "link": "https://www.kolinzije.cz",
-   "booking": null,
-   "slots": [],
-   "date_uncertain": false,
-   "score": 0.65,
-   "tags": [
-    "бесплатно",
-    "идёт долго"
-   ],
-   "id": "d5a84f13ccfb"
   },
   {
    "source": "prague.eu",
@@ -3995,7 +4208,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.61,
+   "score": 0.59,
    "tags": [
     "идёт долго"
    ],
@@ -4012,7 +4225,7 @@
    "city": null,
    "category": "market",
    "description": "Na pěší zóně u stanice metra Anděl na vás čekají krásně nazdobené stánky s klasickým vánočním zbožím, originálními dárky a voňavé občerstvení. Každý den od 8 do 20 hodin si můžete dát něco dobrého na zahřátí a nakoupit vše, co k Vánocům patří.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/18114847/jpgtif_DSC2111.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/18114847/jpgtif_DSC2111.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4020,43 +4233,12 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.59,
+   "score": 0.57,
    "tags": [
     "рядом с домом",
     "идёт долго"
    ],
    "id": "307da954fbd7"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/bezpecne-misto-vystava-pro-deti-v-galerii-recesse",
-   "title": "Bezpečné místo – výstava pro děti v galerii Recesse",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "16:00",
-   "venue": "Galerie RECesse, Břevnovská 212/1, Praha 6",
-   "city": null,
-   "category": "exhibition",
-   "description": "Jak vypadá bezpečné místo? Obrázková výstava podle knihy Herrmannovic holka vypráví skutečný příběh Evičky, od dětství za první republiky až po Terezín. Na vernisáži výstavou provede autorka knihy a Eviččina vnučka Klára Dvořáková. Pro děti z prvního stupně budou kvízy a výtvarné dílničky.",
-   "image": "https://cdn.kudyznudy.cz/files/44/447508ba-825a-4ac8-9019-e03f072af9d9.jpg?v=20261129103608",
-   "lang": "cs",
-   "free": true,
-   "price_from": null,
-   "link": "https://recesse.tumblr.com",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "16:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 0.46,
-   "tags": [
-    "бесплатно",
-    "только сейчас"
-   ],
-   "id": "c47406f55374"
   },
   {
    "source": "prague.eu",
@@ -4102,7 +4284,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.35,
+   "score": 0.32,
    "tags": [
     "идёт долго"
    ],
@@ -4132,7 +4314,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.35,
+   "score": 0.32,
    "tags": [
     "идёт долго"
    ],
@@ -4162,7 +4344,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.35,
+   "score": 0.32,
    "tags": [
     "идёт долго"
    ],
@@ -4187,7 +4369,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.35,
+   "score": 0.32,
    "tags": [
     "идёт долго"
    ],
@@ -4204,7 +4386,7 @@
    "city": null,
    "category": "festival",
    "description": "Nahlédněte do zákulisí chovu zvířat a zjistěte, jak probíhá jejich krmení a trénink. Během komentovaných krmení a cvičení se od chovatelů dozvíte zajímavosti o chování zvířat, jejich potravě i péči, kterou jim Zoo Praha věnuje. Ideální příležitost zažít zvířata zblízka a odnést si spoustu nových poznatků.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/22110733/foto-1_d85_6750_export-slon-na-ledu-foto-petr-hamernk.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/22110733/foto-1_d85_6750_export-slon-na-ledu-foto-petr-hamernk.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4212,7 +4394,7 @@
    "booking": "https://www.zoopraha.cz/navsteva/program/komentovana-krmeni-cviceni",
    "slots": [],
    "date_uncertain": false,
-   "score": 0.17,
+   "score": 0.16,
    "tags": [
     "идёт долго"
    ],
@@ -4229,7 +4411,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Co se stane s nerostem, když se jeho význam začne odvíjet od očekávání budoucnosti?    Sólová výstava Báry Mrázkové zkoumá, jak se nerostné materiály proměňují ve vědecky měřitelné a ekonomicky obchodovatelné hodnoty.    Audiovizuální esej a imerzivní instalace odhalují způsoby, jimiž se komplexita přírodních materiálů převádí do dat a parametrů, které určují jejich význam pro současné i budoucí technologie. Výstava se zaměřuje na způsoby, jakými jsou nerosty zobrazovány a představovány trhu, a zároveň na to, jak se při tomto procesu vytrácí jejich materiální původ a širší ekologické, ekonomické a geopolitické souvislosti. Otevírá tak otázku, jak hodnotu nerostů vedle jejich fyzických vlastností určují také potřeby technologií a představy o budoucnosti.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18153858/Detail-plakat-2_1.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18153858/Detail-plakat-2_1.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4255,7 +4437,7 @@
    "city": null,
    "category": "market",
    "description": "Každou sobotu ožívá náplavka na břehu Vltavy jedním z největších farmářských trhů v republice, kde více než devadesát stánků nabízí čerstvé produkty od prověřených pěstitelů, chovatelů a výrobců. K pohodové sobotě patří bohatá gastronomie, kvalitní káva a živá hudba, které spolu s výhledem na Pražský hrad vytvářejí jedinečnou tržní atmosféru.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/31085925/Naplavka_6.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/31085925/Naplavka_6.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4276,7 +4458,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.09,
+   "score": 0.07,
    "tags": [
     "идёт долго"
    ],
@@ -4293,7 +4475,7 @@
    "city": null,
    "category": "market",
    "description": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/15122142/481086264_1041559144679445_6937361057754772119_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4314,7 +4496,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.09,
+   "score": 0.07,
    "tags": [
     "идёт долго"
    ],
@@ -4331,7 +4513,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy na náměstí Míru každoročně otevírají adventní sezónu v Praze a ani letošní rok nebude výjimkou. Před kostelem sv. Ludmily vyroste řada malebných stánků, které nabídnou široký výběr vánočního zboží — od ozdob, keramických betlémů či dřevěných hraček až po výrobky z ovčího rouna, umělecké šperky a tradiční sváteční dobroty. Zapomenout můžete na předvánoční shon a vychutnat si kouzelnou atmosféru adventu provoněnou svařeným vínem a typickým vánočním občerstvením. Trhy na Míráku jsou jedním velkých pražských vánočních trhů a nabídka bude opět bohatá a plná originálního zboží.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/05104422/IMG_2223.webp@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/05104422/IMG_2223.webp",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4339,7 +4521,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.09,
+   "score": 0.07,
    "tags": [
     "идёт долго"
    ],
@@ -4356,7 +4538,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy na náměstí Republiky přinesou od 25. listopadu do 24. prosince 2026 tradiční předvánoční atmosféru do centra Prahy. V prostoru směrem do ulice V Celnici vyrostou desítky stánků s pestrou nabídkou vánočního zboží — od jmelí, adventních věnců, svíček, svícnů či ozdob až po hračky, cukrovinky, betlémy, adventní kalendáře i výrobky uměleckých řemesel. Nechybět bude ani typické vánoční občerstvení, které krásně dokreslí slavnostní náladu. Stačí se zastavit, zapomenout na shon a vychutnat si kouzlo Vánoc pod širým nebem.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/11141645/AdobeStock_468749161.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/11141645/AdobeStock_468749161.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4364,7 +4546,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.09,
+   "score": 0.07,
    "tags": [
     "идёт долго"
    ],
@@ -4381,7 +4563,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy na Tylově náměstí přinesou do pražských Vinohrad tradiční adventní atmosféru pod širým nebem. Od 26. listopadu do 24. prosince nabídnou stánky s vánočním zbožím, řemeslnými výrobky, dekoracemi, dárky i typickými sezonními pochoutkami. Komornější trhy jsou příjemnou alternativou k velkým vánočním trhům v centru města a lze je snadno spojit s návštěvou nedalekých vánočních trhů na náměstí Míru.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/24162525/483523820_1035700985256740_8759810899351806935_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/24162525/483523820_1035700985256740_8759810899351806935_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4389,72 +4571,11 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.09,
+   "score": 0.07,
    "tags": [
     "идёт долго"
    ],
    "id": "82a5ca7c13a9"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/vanoce-okolo-sveta-drazdansky-detsky-filharmonicky",
-   "title": "Vánoce okolo světa – Drážďanský dětský filharmonický sbor",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "19:00",
-   "venue": "Velvarská Kulturní Společnost, Náměstí krále Vladislava 224, Velvary",
-   "city": null,
-   "category": null,
-   "description": "Zažijte kouzlo Vánoc v podání jednoho z nejznámějších a nejúspěšnějších dětských sborů v Německu. Drážďanský dětský filharmonický sbor přiveze do Velvarské Záložny pestrý hudební program, který vás provede vánočními tradicemi a melodiemi z různých koutů světa.",
-   "image": "https://cdn.kudyznudy.cz/files/84/847a8cc1-f5de-4dc0-ba49-5b1908bf8848.jpg?v=20261127210101",
-   "lang": "cs",
-   "free": null,
-   "price_from": 250,
-   "link": "https://www.velvarskakulturni.cz",
-   "booking": "https://www.smsticket.cz/vstupenky/77129-drazdansky-detsky-filharmonicky-sbor-velvarska-zalozna-velvary",
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "19:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": 0.0,
-   "tags": [
-    "только сейчас"
-   ],
-   "id": "4991b895b374"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/betlemy-bazilika-sv-petra-a-pavla-na-vysehrade",
-   "title": "Betlémy 2026 – bazilika sv. Petra a Pavla na Vyšehradě",
-   "start": "2026-12-03",
-   "end": "2027-01-28",
-   "time": "10:00",
-   "venue": "Římskokatolická farnost u kostela sv. Petra a Pavla Praha-Vyšehrad, K rotundě 100/10, Praha 2",
-   "city": null,
-   "category": "other",
-   "description": "Jesličky byly pravděpodobně zhotoveny ještě v 19. století. Tomuto období by odpovídala i polychromie utvořená z barev tlumených odstínů. Betlém byl doplněn stylizovanou salaší ze dřeva se šindelovou krytinou. Betlém tvoří třináct postav včetně Svaté rodiny v životní velikosti a pět figur zvířat.",
-   "image": "https://cdn.kudyznudy.cz/files/31/317b116d-55b2-4c90-97b8-115e8514f3c2.jpg?v=20261124152455",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.krestanskevanoce.cz/kostel/180/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-03",
-     "time": "10:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": -0.33,
-   "tags": [
-    "рядом с домом",
-    "идёт долго"
-   ],
-   "id": "a9900d18c471"
   },
   {
    "source": "prague.eu",
@@ -4467,7 +4588,7 @@
    "city": null,
    "category": "exhibition",
    "description": "J. Neruda, S. K. Neumann, T. R. Field – Třikrát nově v Muzeu literatury. Na hraně zítřka, Bílovice nad Svitavou 1915 a Špatně jsem dopad jsou názvy nových sálů, které se otevírají v rámci stále expozice Muzea literatury PNP.   Tři pozoruhodní autoři: Jan Neruda coby novinář, který v lehkém duchu nového žurnalistického útvaru – fejetonu – předjímá mnoho ze současných technických nástrojů každodennosti. Speciálně pro tento sál byl natočen krátký film na motivy Nerudovy sci-fi povídky. Stanislav Kostka Neumann jako básník zahradník, snící tulák a zároveň burácející hlas znějící svého času z moravských Bílovic. A v posledku nezařaditelný T. R. Field, bůh outsiderů a zpěvák nonsensových rýmů. To vše zasazeno v originální architektuře stálé expozice „Rozečtený svět“.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/02/02102634/news-unor.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/02/02102634/news-unor.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4517,7 +4638,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Dne 5. února 2026 uplynulo 230 let od založení Společnosti vlasteneckých přátel umění, soukromé společnosti, jejímž hlavním záměrem bylo otevření veřejně přístupné obrazárny a posléze i vytvoření umělecké sbírky. Umělecká díla získaná Společností vlasteneckých přátel umění jsou dodnes základními kameny sbírkového fondu NGP a řada z nich je vystavena v expozici 1796—1918: Umění dlouhého století, která se již svým názvem k tomuto spolku vztahuje. V rámci této expozice bude u příležitosti výročí otevřena komorní výstava, jež stručně nastíní 230 let vývoje, který vyústil v dnešní podobu NGP, jež byla zřízena zákonem v roce 1949, a tedy i existenci druhé předchůdkyně NGP, kterou byla Moderní galerie, založená roku 1902 císařem Františkem Josefem I.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/03/23114836/Snimek-obrazovky-2026-03-23-113702_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/03/23114836/Snimek-obrazovky-2026-03-23-113702_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4542,7 +4663,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Tato jedinečná expozice, pořádaná ve spolupráci s Muzeem Policie České republiky, poutavou a moderní formou přibližuje mladým lidem nejen svět nejslavnějšího detektiva všech dob, ale také mimořádnou osobnost jeho stvořitele, sira Arthura Conana Doyla. Sir Arthur Conan Doyle byl nejen významným spisovatelem, ale také lékařem, intelektuálem a pozorovatelem lidské povahy. Ve své tvorbě dokázal propojit logiku, vědecké myšlení, dedukci i hluboký smysl pro detail tak, jako jeho hrdina soukromý detektiv Sherlock Holmes. Výstava nabízí jedinečný interaktivní zážitek, během něhož se studenti stávají součástí vyšetřování a prostřednictvím autentických scén, dobových rekvizit, multimediálních stanovišť i vizuálně působivého prostředí objevují atmosféru viktoriánského Londýna i samotný proces vyšetřování. Projekt zároveň otevírá zajímavý přesah do oblasti literatury, historie, kriminalistiky, psychologie, ale také biologie, chemie i matematiky. Připraven je soubor pracovních listů inspirovaných výstavou a také zábavný kvíz. Na výstavě se spolu se svými studenty stanete součástí vyšetřování zločinu a přímo pod vedením a s nápovědami samotného Sherlocka Holmese případ vyřešíte. Hned u vstupu všichni obdrží speciální vyšetřovatelský zápisník, do kterého si zapisují svoje závěry a děrují možnosti. Na konci výstavy právě pomocí vyplněného zápisníku rozluští šifru a odhalí zločin. Mnoho interaktivních prvků a úkolů zaujme starší i mladší studenty a žáky a podpoří je v jejich soustředění a zájmu o vyšetřování. Historické kulisy a rekvizity navodí jedinečnou atmosféru starého Londýna v době 2. průmyslové revoluce.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/08/04144512/IMG01568_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/08/04144512/IMG01568_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4567,7 +4688,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Radku Částkovou a Magdalenu Šimurdovou pojí stejná východiska v posthumanismu, které ohledávají prostřednictvím experimentálního zkoumání vlastností různých přírodních nebo průmyslově vyráběných materiálů v souladu s principy nového materialismu. Sdílenou fascinací se stává anorganická příroda plná sedimentů a vrstevnatých hornin. Instalace shromažďuje dosavadní materiálový výzkum obou umělkyň. Zkoumá rudy, písek, sklo, cement nebo sádru, které transmutuje do nových kompozic. Výstava Murmuring Matter tak ztělesňuje naslouchání hmotě, používaným materiálům.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/08161327/Murmuring-Matter-Pragovka-Gallery.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/08161327/Murmuring-Matter-Pragovka-Gallery.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4592,7 +4713,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Dějiny sběratelství v sobě skrývají řadu pokladů, zcela výjimečné místo v nich ale zaujímají takzvané kabinety kuriozit. Rozmanité sbírky nejen umění, ale i dalších cenností, historických i etnografických artefaktů nebo přírodnin budovali od renesance především zástupci šlechty, panovníci nebo zcestovalí a dobře situovaní měšťané. A právě kabinety kuriozit nevyhnutelně vytanou na mysli při setkání s obdivuhodnou sbírkou Oldřicha Uttendorfského. Mimořádná šíře témat, oborů, geografického původu i období vzniku může na první pohled budit zdání nahodilosti. Ve skutečnosti je ale odrazem hlubokého zájmu o lidský život. A skutečně, jakkoliv rozmanitá sbírka Oldřicha Uttendorfského je, jedno téma se neodbytně vrací: koloběh života. Jako bývalý porodník má majitel sbírky vcelku přirozeně zvláštní cit pro motivy odkazující ke zrození, ale i samotnému životu a jeho konečnosti. Návštěvníky výstavy proto zveme: vstupte do tohoto dechberoucího kabinetu života, odložte svá očekávání i zažité představy o umění a nechte se vést zvědavostí.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/02145327/JT-Oldrich-Uttendorfsky-1-web.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/02145327/JT-Oldrich-Uttendorfsky-1-web.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4617,7 +4738,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Cyklus obrazů otevírá prostor mezi pohybem a zastavením, mezi soustředěním na okolní svět a návratem k sobě. Vrstvené kresby na průsvitném plátně zachycují zkušenost setrvání, proměny a hledání nového rytmu v době neustálého pohybu.     Výstavu můžete navštívit během otevírací doby kulturního centra. Děje se toho ale u nás spousta, včetně akcí soukromého rázu. Pokud tedy chcete mít jistotu, že bude výstava přístupná v čase, kdy k nám plánujete vyrazit, napište nám na instagramu, e-mailem nebo rovnou zavolejte.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/10/14095508/1-2_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/10/14095508/1-2_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4642,7 +4763,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Jméno Kamila Lhotáka (1912–1990) si asi nejčastěji spojujeme s obrazy a malbami, avšak jeho tvorba a zapojení do umělecké činnosti byly mnohem rozsáhlejší. Byl velmi aktivní rovněž na poli grafiky, kde vytvořil na sedm set prací. Jeho ilustrační tvorbu můžeme obdivovat mimo jiné ve více než čtyřech stovkách knih, které doplnil svými kresbami. Právě na tyto tři hlavní směry umělcovy činnosti je zaměřena tato výstava, umístěná v prostorách Villy Pellé.    Výstava Kamil Lhoták – Krajina snů zachycuje autorovu tvorbu v celé její šíři, od počátečních krůčků umělce ve třicátých letech minulého století až po završení v letech osmdesátých, přičemž návštěvníkům přibližuje několik zásadních oblastí a témat, které byly pro dílo Kamila Lhotáka určující a charakteristické. Umělcovo mistrovství nám představují jak práce drobných rozměrů, tak velkoformátová plátna.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/30142033/Kamil-Lhotak_Divka-z-rozpustenymi-vlasy_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/30142033/Kamil-Lhotak_Divka-z-rozpustenymi-vlasy_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4667,7 +4788,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Jak mediální a měřící technologie ovlivňují naše vnímání světa a vztah k němu?  Výstava Terra Incognita se na tuto otázku pokusí odpovědět pomocí filmových esejí a galerijních instalací. Zdůrazní při tom procesy, které v dlouhodobé perspektivě propojují zobrazování Země s jejím chápáním jako zdroje určeného k těžbě a přeměně v kapitál. Současně poukáže na to, že samotné mediální a měřící přístroje jsou na těžbě surovin závislé, protože obsahují různé minerály a drahé kovy. Kurátor: Martin Netočný",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/08/19134337/1-99999x750_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/08/19134337/1-99999x750_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4692,7 +4813,7 @@
    "city": null,
    "category": "exhibition",
    "description": "První společná výstava v Evropě dvojice předních umělců z řad severoamerických Prvních národů zkoumá, co nám předměty ve sbírkách prozrazují o institucích, které je uchovávají. Kdo rozhoduje o tom, co se zachová a jaké příběhy kolují mezi lidmi, objekty a místy?",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/16140033/foto-vystava-Rudolfinum_zdroj_Duane-Linklater-macistan-installation-view-Secession-2025.-Courtesy-of-the-artist-Catriona-Jeffries-Vancouver-kurimanzutto.-Photo-Iris-Ranzinger1-3.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/09/16140033/foto-vystava-Rudolfinum_zdroj_Duane-Linklater-macistan-installation-view-Secession-2025.-Courtesy-of-the-artist-Catriona-Jeffries-Vancouver-kurimanzutto.-Photo-Iris-Ranzinger1-3.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4717,7 +4838,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Jak se v průběhu staletí proměňoval pohled člověka na svět rostlin a zvířat? Výstava Historia naturalis v Galerii Klementinum vás provede staletími přírodovědného poznání prostřednictvím vzácných rukopisů, inkunábulí a starých tisků z 15.–18. století, které uchovává Národní knihovna ČR. Výstava je rozdělena do tematických celků, které sledují jednotlivé oblasti přírodovědného poznání – botaniku, zoologii, mykologii, entomologii či pomologii – a zároveň ukazuje, jak se jejich vnímání a popis v průběhu času proměňovaly.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11113949/Historia-naturalis_dokumentace-vystavy_19_10_26_web-3_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11113949/Historia-naturalis_dokumentace-vystavy_19_10_26_web-3_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4742,7 +4863,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Cizí slova, která zpravidla odrazují širší veřejnost od čtení umělecko-vědeckých textů, by neměla být nástrojem pseudointelektuální exhibice, ale nenahraditelnou pomůckou k popisu jevů, které se vymykají každodennosti. Umění je v našich životech právě takovým jevem, a proto k vysvětlení toho, co se odehrává například na fotografiích Ivana Pinkavy, nestačí pouhá základní slovní zásoba. Pokud nejsou určité pojmy, například z poststrukturalistického slovníku, používány a do omrzení opakovány pouze jako módní manýra, pak nás hledání správného výrazu pro popis složitých vztahů v rámci umělecké kompozice dokáže nasměrovat na dobrodružnou cestu časem a prostorem, na cestu dobrodružství poznání. K takové cestě zve i výstava fotografií Ivana Pinkavy, neboť ve snaze proniknout za povrchovou vrstvu jeho lidských těl, naakumulovaných materiálů či atypických hromad objektů překračujeme kategorie jednoduchých popisů krásy.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/03120524/Snimek-obrazovky-2026-11-03-120211_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/03120524/Snimek-obrazovky-2026-11-03-120211_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4767,7 +4888,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Málokdo dokázal pojmenovat specifičnost českých reálií pozdního socialismu tak jako fotografka Iren Stehli.    Zatímco její zřejmě nejznámější a nejosobnější časosběrný cyklus Libuna (1974–2009) mapuje život romské ženy a její rodiny na pražském Žižkově, na opačném pólu stojí Pražské výlohy (od 1978 dodnes), rozsáhlý rozbor obsahové lability veřejného prostoru. Mezi těmito dvěma polohami se však otevírá mnoho jiných témat a prostorů zachycených v dalších cyklech, z nichž některé jsou dodnes téměř neznámé.    Iren Stehli vyrůstala ve švýcarském Zürichu ve dvojjazyčném prostředí (matka byla Češka) a od 60. let se do Prahy opakovaně vracela, aby po krátké epizodě studií slavistiky počátkem 70. let začala navštěvovat katedru fotografie FAMU, která tehdy představovala oázu relativní svobody.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04121401/thumb_5881_exhibition_big.jpeg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04121401/thumb_5881_exhibition_big.jpeg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4792,7 +4913,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Heriot (ze staroanglického heregeat, „válečná výstroj“) byla feudální posmrtná dávka: po smrti poddaného si pán nárokoval jeho zbroj, nejlepšího koně či šaty.    Hájek s Hanouskem ručně splétají kroužkové zbroje z měděného, mosazného a ocelového drátu a věší je na vysoký dřevěný věšák jako odevzdanou výstroj. Jenže prázdné nejsou. V jejich průsvitných hrudích se rýsují barevně opletené plíce a srdce a z rukávů splývají ozdobné šňůry se střapci. Jsou něčím mezi zbrojí, oděvem a anatomickým modelem: výstrojí, kterou lze svléknout a odevzdat, a přesto si v sobě ponechává cosi z těla.    Pomalá, obsesivní práce, kterou duo samo popisuje jako „přechod od duševní dřevitosti k duševní kovovosti“, tu nabývá doslovné podoby: dřevo nese, kov dýchá. Výstavu doplňují kresby, abstrahované, jakoby gravitací ztěžklé pohledy dvou postav ležících na lůžku.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04115204/Hajek_Hanousek_Heriot-invitation-1_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04115204/Hajek_Hanousek_Heriot-invitation-1_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4817,7 +4938,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Martin Eder: SAINTS – NO HEAVEN IN THE SKY představuje novou samostatnou výstavu německého umělce Martina Edera v DSC Gallery. Výstava otevírá téma víry, spirituality a současného vztahu člověka k představě nebe a posvátna. Prostřednictvím malby, symboliky a výrazné vizuální estetiky Eder vytváří napětí mezi sakrálním a profánním, krásou a znepokojením, duchovním ideálem a lidskou zkušeností.  Výstava zve návštěvníky k zamyšlení nad tím, zda jsme nepřestali věřit v nebe právě proto, že jsme si ho začali budovat sami.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04092810/31bf090a-d750-4c13-9f06-6450eb609acc.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04092810/31bf090a-d750-4c13-9f06-6450eb609acc.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4842,7 +4963,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Fotografie není statická. Pohybuje se mezi minulostí a současností, skutečností a konstrukcí, soukromým a veřejným prostorem, záznamem a fikcí.    Výstava Continuum propojuje několik generací autorek a autorů Fotograf Contemporary a ukazuje fotografii jako médium, které se neustále proměňuje podle toho, kdo s ním pracuje, jakými prostředky a k čemu je používá.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11110228/01_Marie-Tomanova_Kate-Surrealism-2021_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11110228/01_Marie-Tomanova_Kate-Surrealism-2021_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4867,7 +4988,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Dcery povodně jsou vizuálně i tematicky vrstevnatým filmovým dílem, které propojuje intimní rodinný příběh s mytologií a ekologicko-politickým komentářem.    V centru vyprávění stojí tři generace žen – dcera, matka a babička – jejichž dialogy a vzpomínky se prolínají s polofiktivními televizními reportážemi o povodních, archivními záběry divoké vody a animovanými sekvencemi o vodních bytostech.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11111651/2_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/11111651/2_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4892,7 +5013,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Od oceánských hlubin po vesmír se společnost vydává za hranice známého a obyvatelného světa. Vzdálená a neznámá místa si představujeme, mapujeme a zkoumáme. Technologiemi mediované procesy místa přetváří v krajiny zdrojů a příležitostí. Těmto imaginativním světům čísel a užitku pak podléhají všechny další hodnoty, vztahy a podoby, které si s krajinou spojujeme.  Výstava Infinite Frontiers zkoumá, jak se vědecké poznání a technologický pokrok prolínají s koloniálními představami, mocenskými zájmy a touhou po nových územích. Připomíná, že žádná hranice není jen čárou na mapě a žádné „neznámé“ místo není prázdné. Jaké vztahy ke vzdáleným světům vytváříme – a co si do nich přenášíme ze světa, který už obýváme?",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18160210/896630689_18388715257234246_7857998252916973975_n_orez_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18160210/896630689_18388715257234246_7857998252916973975_n_orez_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4917,7 +5038,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Výstavní projekt Magnetic Trip Aleny Kotzmannové, který vzniká ve spolupráci s kurátorem Pavlem Kubesou přímo pro prostor Galerie NoD, přináší autorskou uměleckou sondu do magnetického dění uvnitř Země.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/02140227/alena_A4web-1_1_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/12/02140227/alena_A4web-1_1_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4942,7 +5063,7 @@
    "city": null,
    "category": "exhibition",
    "description": "V adventních týdnech a o vánočních svátcích proběhne v Botanické zahradě Přírodovědecké fakulty UK Vánoční výstava. Ocitnete se ve světě našich předků. Okouzlí vás stovky ozdob vycházejících z lidových tradic. Oživíte staré zvyky nerozlučně spjaté s vánočními svátky. Uvidíte ozdoby z rozličných materiálů, nápadité dekorace, betlémy v různém provedení, figurky s vánoční a mikulášskou tematikou, pohádkové postavičky a spoustu dalších krásných a rozmanitých výtvarných počinů. Nebude chybět ani bohatý doprovodný program, v němž si přijdou na své děti i hraví a tvořiví dospělí.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18151531/pernicky-11_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/18151531/pernicky-11_small.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4967,7 +5088,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Letošní tradiční vánoční výstava v podzemních prostorách Betlémské kaple představuje předměty nesoucí rozmanité stopy lidové zdobnosti, především ty spojené s adventem a Vánocemi. Atmosféru doplňují betlémy, ozdobené vánoční stromečky i nejrůznější zvykoslovné artefakty. Výstava zároveň odhaluje, s jakým citem dokázali naši předkové zkrášlovat předměty každodenní potřeby prostou, nevyumělkovanou krásou.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04162055/20.Betlemske-svetlo.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/04162055/20.Betlemske-svetlo.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -4987,89 +5108,24 @@
    "title": "Iva Hüttnerová — Obrázky",
    "start": "2026-12-03",
    "end": "2027-01-03",
-   "time": "10:00",
+   "time": null,
    "venue": "Novoměstská radnice",
    "city": null,
    "category": "exhibition",
    "description": "Výstava olejů a grafik herečky a výtvarnice Ivy Hüttnerové. Věnuje se výtvarné tvorbě přes padesát let, měla mnoho výstav u nás i v zahraničí. Na Novoměstské radnici v Praze vystavuje již pošesté.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/25094125/20261114232535_small.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/11/25094125/20261114232535_small.jpg",
    "lang": "cs",
    "free": null,
-   "price_from": 100,
+   "price_from": null,
    "link": "https://www.nrpraha.cz",
    "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-03",
-     "time": "10:00"
-    }
-   ],
+   "slots": [],
    "date_uncertain": false,
    "score": -0.34,
    "tags": [
     "идёт долго"
    ],
    "id": "e910489e60b1"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/pribramske-betlemy",
-   "title": "Příbramské betlémy – výstava betlémů z hornického Příbramska",
-   "start": "2026-12-04",
-   "end": "2027-01-03",
-   "time": "09:00",
-   "venue": "Důl Vojtěch, Husova 29, Příbram",
-   "city": null,
-   "category": "exhibition",
-   "description": "Výstava z cyklu Příbramské betlémy představí ve dnech 4. 12. 2026 – 3. 1. 2027 na dole Vojtěch jesličkářskou tvorbu známého příbramského profesionálního řezbáře Antonína Smetáka (1888–1964). Smetákovo jméno mezi příbramskými patrioty a milovníky betlémů dodnes rezonuje.",
-   "image": "https://cdn.kudyznudy.cz/files/7f/7f6def62-6009-48d2-a6d8-f0ac42e7bfb2.jpg?v=20261201134208",
-   "lang": "cs",
-   "free": null,
-   "price_from": 30,
-   "link": "https://www.muzeum-pribram.cz",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "09:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": -0.34,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "6d9a23895f17"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/znovuobnoveny-betlem-v-revnicovskem-kostele",
-   "title": "Znovuobnovený betlém v řevničovském kostele",
-   "start": "2026-12-04",
-   "end": "2027-12-04",
-   "time": "16:00",
-   "venue": "Občanské sdružení Řevničov, z.s., Karlovarská 98, Řevničov",
-   "city": null,
-   "category": null,
-   "description": "V kostele sv. Petra a Pavla v Řevničově bude během adventních akcí k vidění znovuobnovený betlém. Také v letošním roce je rozšířen o dalších více než 10 postav. Během adventních akcí si můžete prohlédnout znovuobnovený betlém v kostele sv. Petra a Pavla v Řevničově.",
-   "image": "https://cdn.kudyznudy.cz/files/79/79219473-565f-47f0-83f3-691016afdcf9.jpg?v=20261129102058",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://os-revnicov.cz",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "16:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": -0.5,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "c00bb71e6290"
   },
   {
    "source": "prague.eu",
@@ -5090,7 +5146,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "идёт долго"
    ],
@@ -5115,7 +5171,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "идёт долго"
    ],
@@ -5140,7 +5196,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "идёт долго"
    ],
@@ -5165,7 +5221,7 @@
    "booking": "https://goout.net/cs/listky/anna-jagellonska-1503-1547-kralovna-na-prahu-nove-doby/bqumb/",
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "идёт долго"
    ],
@@ -5190,7 +5246,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "идёт долго"
    ],
@@ -5207,7 +5263,7 @@
    "city": null,
    "category": "festival",
    "description": "Mikulášský program na trzích na Staroměstském náměstí s čertovsko-andělskou kapelou. V sobotu 5. prosince se v srdci Prahy se v centru Prahy sejdou pohádkové bytosti: Mikuláš, čerti a andělé. Společně s dětmi si užijí akci plnou písniček, her, soutěží, zábavy a sladkých odměn. Po celý den budou připraveny i mikulášské dílničky.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/02090433/Mikulas-na-Staromestskem-namesti-2024-3.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/02090433/Mikulas-na-Staromestskem-namesti-2024-3.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5215,13 +5271,76 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.83,
+   "score": -0.84,
    "tags": [
     "туристический центр",
     "рядом с домом",
     "только сейчас"
    ],
    "id": "271d97cb94c0"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/andelska-postovna-a-prazska-mobilni-zvonohra-na-sl",
+   "title": "Andělská poštovna a Pražská mobilní zvonohra na Slunečním městě",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "15:00",
+   "venue": "Ovál, Sluneční park, Jaromíra Vejvody, Praha-Zbraslav",
+   "city": null,
+   "category": "kids",
+   "description": "Zažijte kouzelné adventní odpoledne na Slunečním městě na Zbraslavi! V neděli 6. prosince od 15 do 18 hodin čeká na děti Andělská poštovna, kde mohou napsat přání Ježíškovi, setkat se s anděly i čertíky. V 16 a 17 hodin se rozezní 57 zvonů unikátní Pražské mobilní zvonohry. V neděli 6.",
+   "image": "https://cdn.kudyznudy.cz/files/01/01aea56a-ed53-47b9-bcfd-721ec749c5c0.jpg?v=20261203145314",
+   "lang": "cs",
+   "free": true,
+   "price_from": null,
+   "link": null,
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "15:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": -1.95,
+   "tags": [
+    "рядом с домом",
+    "бесплатно",
+    "только сейчас"
+   ],
+   "id": "466567d4d5cd"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/v-zaveji-5",
+   "title": "V závěji",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "15:00",
+   "venue": "Divadlo Palace, Václavské náměstí 43, Praha 1",
+   "city": null,
+   "category": null,
+   "description": "Česká premiéra komedie Petera Quiltera. Venku je vánice a skutečná sněhová kalamita, která působí jako konec světa. Vycházet z domu se nejenom nedoporučuje, ale dokonce je to i zakázané. A přesto někdo buší na Patrickovy dveře. Sousedka Judith si totiž nutně potřebuje vypůjčit pár vajec.",
+   "image": "https://cdn.kudyznudy.cz/files/4c/4c9ff504-b246-4a72-82d0-222b45eeb803.jpg?v=20261204055752",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.divadlokalich.cz/komorni-kalich/program",
+   "booking": "https://www.divadlokalich.cz/komorni-kalich/program/",
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "15:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": -2.0,
+   "tags": [
+    "туристический центр",
+    "только сейчас"
+   ],
+   "id": "e02e694f30dc"
   },
   {
    "source": "prague.eu",
@@ -5295,7 +5414,7 @@
    "city": null,
    "category": "market",
    "description": "Každé úterý a čtvrtek se na malebném Malostranském náměstí konají oblíbené trhy, kde můžete objevovat pestrou nabídku výrobků od českých pěstitelů a chovatelů, od zeleniny a ovoce až po mléčné a masné produkty či vejce. Doplňují je stánky místních kaváren a restaurací s občerstvením a nápoji a řemeslné zboží. Trhy nabízejí nejen kvalitní potraviny, ale také jedinečnou atmosféru historické Malé Strany, kde se místní i návštěvníci potkávají, ochutnávají a užívají si přátelské prostředí.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/23124248/518300639_1333113725488383_5521580299313940465_n.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/03/23124248/518300639_1333113725488383_5521580299313940465_n.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5320,7 +5439,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": -2.41,
+   "score": -2.43,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -5339,7 +5458,7 @@
    "city": null,
    "category": "market",
    "description": "Václavské Vánoce 2026 se vzhledem k probíhající revitalizaci horní části Václavského náměstí uskuteční v parku za radnicí na Staroměstském náměstí. Místo je však to jediné, co se mění. Nezaměnitelná atmosféra 17. ročníku Václavských Vánoc zůstává, stejně tak jako podpora neziskových organizací, a tedy stánky s dárky z jejich chráněných dílen, široká nabídka občerstvení, fajn kapely, dětské sbory, Mikuláš, Betlémské světlo i Štědrovečerní bohoslužba pod širým nebem.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/14105120/IMG_0265-1-e1763113972175.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/11/14105120/IMG_0265-1-e1763113972175.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5347,7 +5466,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -2.41,
+   "score": -2.43,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -5366,7 +5485,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy na Václavském náměstí 2026 nabídnou adventní čas v jeho nejživější podobě, s vůní svařeného vína, ručně vyráběnými dárky z českých dílen a každodenním kulturním programem přímo v srdci města. Dřevěné domky lemující spodní část náměstí spojí tradiční řemesla s moderní gastronomií, zatímco hudební vystoupení, pěvecké sbory i rodinné programy budou doprovázet celé období až do Tří králů.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/17092738/20221110-DSC07251.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/17092738/20221110-DSC07251.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5374,7 +5493,7 @@
    "booking": "https://trhypraha.cz/program/kulturni-program-vaclavske-namesti",
    "slots": [],
    "date_uncertain": false,
-   "score": -2.41,
+   "score": -2.43,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -5393,7 +5512,7 @@
    "city": null,
    "category": "market",
    "description": "Vánoční trhy na Staroměstském náměstí patří k největším a nejnavštěvovanějším svátečním akcím v České republice. Každoročně oživují historické centrum Prahy a přibližují návštěvníkům tradice českých Vánoc. V posledních letech si získávají pozornost a uznání světových médií, která je pravidelně řadí mezi nejkrásnější vánoční trhy na světě. Návštěvníky čekají desítky stylových stánků především s českými výrobky, pestrá nabídka gastronomických specialit i každodenní kulturní program plný hudby a folkloru. Dominantou náměstí je slavnostně nasvícený vánoční strom, zatímco vůně svařeného vína a tóny vánočních koled dotvářejí sváteční atmosféru.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/26142157/strom_staromestske_nam2-1.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/12/26142157/strom_staromestske_nam2-1.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5406,7 +5525,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": -2.41,
+   "score": -2.43,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -5467,7 +5586,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -3.33,
+   "score": -3.34,
    "tags": [
     "для двоих",
     "туристический центр",
@@ -5499,7 +5618,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": -3.65,
+   "score": -3.68,
    "tags": [
     "туристический центр",
     "идёт долго"
@@ -5553,7 +5672,7 @@
    "city": null,
    "category": "exhibition",
    "description": "Výstava \"Dary pro prezidenta z daleka i blízka II.\" nabízí jedinečný pohled na roli darů ve světě diplomacie i místních tradic. Vybrané exponáty jsou výběrem z protokolárních i osobních darů, které prezident Petr Pavel obdržel od zahraničních státníků, představitelů regionů i občanů v roce 2025. Součástí výběru jsou také některé dary věnované první dámě Evě Pavlové.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/03/09120651/24-a-25-23.7.25.japonsko-verij-talir.jpg@webp",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2026/03/09120651/24-a-25-23.7.25.japonsko-verij-talir.jpg",
    "lang": "cs",
    "free": null,
    "price_from": null,
@@ -5567,66 +5686,6 @@
     "идёт долго"
    ],
    "id": "a58ea08f453c"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/jak-lakomy-cert-nadeloval-mikulasska-pohadka-1",
-   "title": "Jak se čert polepšil – Mikulášská pohádka",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "17:30",
-   "venue": "Divadlo Procity, Slezská, 856/74, Praha 3",
-   "city": null,
-   "category": "kids",
-   "description": "Mikulášská pohádka Jak lakomý čert musel nadělovat je představení pro děti, plné pohádkové atmosféry. Vhodné pro diváky od 3 let.  Mikulášská pohádka Jak lakomý čert musel nadělovat je představení pro děti, plné pohádkové atmosféry, barevných kostýmů a veselých písní, které rozveselí malé diváky a",
-   "image": "https://cdn.kudyznudy.cz/files/26/2672c746-8e88-4e93-b0dc-df59db355811.jpg?v=20261203114517",
-   "lang": "cs",
-   "free": null,
-   "price_from": 270,
-   "link": "https://divadloprocity.cz/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "17:30"
-    }
-   ],
-   "date_uncertain": false,
-   "score": -4.75,
-   "tags": [
-    "только сейчас"
-   ],
-   "id": "a086dec79ff7"
-  },
-  {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/certovsky-pekelny-novak",
-   "title": "Pohádkově čertovský Novák 2026",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "time": "16:00",
-   "venue": "Město Příbram, Tyršova 108, Příbram",
-   "city": null,
-   "category": "kids",
-   "description": "Čertovský Novák nabídne peklo s čerty, Mikuláše, živou hudbu i vánoční náměstíčko.  Sportovní zařízení města Příbram zvou všechny malé i velké návštěvníky, aby si společně užili odpoledne plné čertovských zážitků, zábavy a vánoční atmosféry v areálu Nového rybníka v Příbrami.",
-   "image": "https://cdn.kudyznudy.cz/files/93/93d31670-c748-4c9f-a4e4-fc6b4122a94c.jpg?v=20261130161632",
-   "lang": "cs",
-   "free": null,
-   "price_from": 150,
-   "link": "https://www.poznejpribram.cz/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-04",
-     "time": "16:00"
-    }
-   ],
-   "date_uncertain": false,
-   "score": -4.75,
-   "tags": [
-    "только сейчас"
-   ],
-   "id": "93017d18524b"
   },
   {
    "source": "prague.eu",
@@ -5676,12 +5735,43 @@
     }
    ],
    "date_uncertain": false,
-   "score": -4.83,
+   "score": -4.84,
    "tags": [
     "туристический центр",
     "идёт долго"
    ],
    "id": "97a863341926"
+  },
+  {
+   "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/akce-pro-deti-za-apostoly-na-staromestskou-radnici-1",
+   "title": "Za apoštoly na Staroměstskou radnici",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "09:00",
+   "venue": "Prague City Tourism a.s., Žatecká 110/2, Praha",
+   "city": null,
+   "category": "kids",
+   "description": "Dobrodružná prohlídka pro děti a rodiče. Děti se mohou těšit na blízké setkání s apoštoly a poutavé vyprávění o zasedání městské rady za časů pana krále. Prozkoumají starodávné síně a sestoupí do hlubokého podzemí radnice.",
+   "image": "https://cdn.kudyznudy.cz/files/03/03416414-5c8e-4857-8445-9c2ffbe08ba3.jpg?v=20261204100704",
+   "lang": "cs",
+   "free": null,
+   "price_from": 200,
+   "link": null,
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-06",
+     "time": "09:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": -6.75,
+   "tags": [
+    "туристический центр",
+    "только сейчас"
+   ],
+   "id": "e17f97c03d9f"
   }
  ]
 }
