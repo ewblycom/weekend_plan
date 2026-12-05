@@ -16,7 +16,7 @@
 "https://prague.eu/cs/akce/adventni-koncert-ceskeho-kytaroveho-orchestru/": {
 "booking": "https://www.nrpraha.cz/program/1576/adventni-koncert-ceskeho-kytaroveho-orchestru/",
 "description": "Adventní čas v Novoměstské radnici zpříjemní koncert Českého kytarového orchestru, který pod vedením Vladimíra Novotného představí pestrý program napříč hudebními žánry. Soubor více než dvaceti kytaristů nabídne originální orchestrální pojetí klasické kytary a skladby sahající od známých děl klasických autorů přes filmové a populární melodie až po hudbu inspirovanou jazzem, swingem či folklorem. Chybět nebude ani skladba, která navodí pravou adventní atmosféru – v kytarovém podání zazní některá z oblíbených vánočních melodií v netradiční orchestrální úpravě.",
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "link": "https://www.nrpraha.cz",
 "slots": []
 },
@@ -1039,7 +1039,7 @@
 "https://prague.eu/cs/akce/karel-plihal-recital/": {
 "booking": "https://www.mlp.cz/cz/ticketing/12789",
 "description": "Písničkář, kytarista a básník Karel Plíhal vystoupí 10. prosince 2026 ve Velkém sále Městské knihovny v Praze. V rámci komorního recitálu zazní jeho známé písně i poetické texty, které si během let získaly několik generací posluchačů. Na pódiu ho doprovodí kytarista Petr Fiala.",
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "link": "https://www.mlp.cz/cz/akce/karel-plihal-recital-0/8560",
 "slots": []
 },
@@ -1228,7 +1228,7 @@
 "https://prague.eu/cs/akce/louskacek-pro-unicef/": {
 "booking": "https://fok.cz/louskacek",
 "description": "Vánoční atmosféra v Obecním domě ožije hudbou, tancem i dětskými hlasy. Pražští symfonikové spojují druhé jednání Čajkovského Kouzelného Louskáčka s Brittenovou lyrikou a zapojují dětský sbor i mladé tanečníky, čímž vzniká slavnostní večer plný fantazie, emocí i radosti. Benefiční koncert pro UNICEF slibuje nejen silný umělecký zážitek, ale i špetku svátečního kouzla s přesahem.",
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "link": "https://fok.cz/louskacek",
 "slots": [
 {
@@ -1334,6 +1334,13 @@
 "time": "16:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/memorial-alfreda-nikodema/": {
+"booking": null,
+"description": "Ledová Vltava, desítky odvážných plavců a tradice stará osm desetiletí. Memoriál Alfreda Nikodéma, nejstarší otužilecký závod v České republice, se i letos vrací do centra Prahy. Jubilejní 80. ročník se uskuteční u Národního divadla mezi Slovanským a Střeleckým ostrovem, kde se na tratích 100, 300 a 750 metrů utkají zkušení otužilci i noví nadšenci. Akce nese jméno pražského zlatníka a průkopníka otužování Alfreda Nikodéma, který zde v roce 1923 společně s několika odvážnými plavci založil tradici zimního plavání ve Vltavě. Přijďte zažít jedinečnou atmosféru zimní Prahy a povzbudit účastníky jednoho z nejstarších otužileckých závodů v Evropě.",
+"fetched": "2026-12-05",
+"link": "https://www.otuzilci-praha.cz/cz/",
+"slots": []
 },
 "https://prague.eu/cs/akce/mikulas-na-kampe/": {
 "booking": null,
@@ -2218,7 +2225,7 @@
 "https://prague.eu/cs/akce/zeleninovy-trh-v-holesovicke-trznici/": {
 "booking": null,
 "description": "V hale 22 můžete po celý rok, kromě nedělí, nakupovat nepřeberné množství čerstvých produktů. Čeká vás ovoce a zelenina, pečivo, vejce, mléko, sýry, bylinky, ryby i maso, ale také med, houby, květiny či asijské speciality — vše od lokálních i zahraničních prodejců, často v bio kvalitě. V sezóně navíc najdete některé stánky i venku před halou.",
-"fetched": "2026-11-27",
+"fetched": "2026-12-05",
 "link": "https://www.holesovickatrznice.cz/hala-22",
 "slots": [
 {
