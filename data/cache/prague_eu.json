@@ -30,7 +30,7 @@
 "https://prague.eu/cs/akce/adventni-matine-pro-rodice-a-deti/": {
 "booking": "https://www.svandovodivadlo.cz/inscenace/868/adventni-matine-pro-rodice-a-deti/6361",
 "description": "Předvánoční čas přináší chvíle klidu, radosti a setkávání. Zpříjemněte si adventní dopoledne koncertem dětského smyčcového orchestru, na kterém vás mladí hudebníci provedou pestrým programem plným svěžesti, energie a sváteční atmosféry.",
-"fetched": "2026-11-28",
+"fetched": "2026-12-06",
 "link": "https://www.svandovodivadlo.cz/inscenace/868/adventni-matine-pro-rodice-a-deti/6361",
 "slots": []
 },
@@ -50,18 +50,10 @@
 },
 "https://prague.eu/cs/akce/andelske-prochazky/": {
 "booking": null,
-"description": "O adventních nedělích a také 27. listopadu můžete v historickém centru Prahy potkat anděly na chůdách. Divadelní artisté z uskupení Long Vehicle Circus zpříjemní podvečerní atmosféru svým osobitým humorem, poetikou a působivým vizuálním vystoupením. S anděly se setkáte na Starém Městě, v okolí Mariánského a Staroměstského náměstí i v Karlově ulici, kde potěší každého, kdo jim přijde do cesty.",
-"fetched": "2026-11-28",
+"description": "O adventních nedělích můžete v historickém centru Prahy potkat anděly na chůdách. Divadelní artisté z uskupení Long Vehicle Circus zpříjemní podvečerní atmosféru svým osobitým humorem, poetikou a působivým vizuálním vystoupením. S anděly se setkáte na Starém Městě, v okolí Mariánského a Staroměstského náměstí i v Karlově ulici, kde potěší každého, kdo jim přijde do cesty.",
+"fetched": "2026-12-06",
 "link": "https://www.facebook.com/events/2636984416804688/2636984423471354",
 "slots": [
-{
-"date": "2026-11-27",
-"time": "17:00"
-},
-{
-"date": "2026-11-29",
-"time": "17:00"
-},
 {
 "date": "2026-12-06",
 "time": "17:00"
@@ -789,7 +781,7 @@
 "https://prague.eu/cs/akce/festival-svata-lucie/": {
 "booking": null,
 "description": "Festival Sv. Lucie, pořádaný ve spolupráci Galerie hlavního města Prahy a Signal Festivalu, zaplní areál Trojského zámku světlem, uměním a nevšedními zážitky. Prostřednictvím pěti originálních instalací rozvíjí téma Labyrintu, které letos zastřešuje celoroční výstavní program zámku, a zve návštěvníky k objevování vztahů mezi člověkem, prostorem, technologií a okolním světem. Trasa areálem vyvrcholí videomappingem na fasádě zámku, který historickou památku rozzáří a vytvoří z ní působivou světelnou podívanou.. Svátek svaté Lucie je tradičně spojován se světlem přicházejícím do nejtemnější části roku, a právě světlo se stává ústředním motivem celé akce.",
-"fetched": "2026-11-28",
+"fetched": "2026-12-06",
 "link": "https://www.signalfestival.com/aktuality/signal-x-ghmp-zveme-na-prosincovy-festival-svetla-sv-lucie-2026",
 "slots": []
 },
@@ -1130,7 +1122,7 @@
 "https://prague.eu/cs/akce/lemarket-vanoce/": {
 "booking": null,
 "description": "Galerie Mánes bude hostit Vánoční Lemarket 2026, tradiční přehlídku českého designu a lokálních značek. Třídenní akce představí tvorbu nezávislých designérů, řemeslníků, umělců i začínajících tvůrců a nabídne inspiraci pro předvánoční nákupy. Návštěvníci zde najdou originální dárky, módní doplňky, šperky, autorskou tvorbu i aktuální designové trendy. Lemarket zároveň poskytne prostor domácím značkám a vytvoří příjemnou adventní atmosféru v prostředí galerie na břehu Vltavy.",
-"fetched": "2026-11-28",
+"fetched": "2026-12-06",
 "link": "https://www.lemarket.cz/",
 "slots": []
 },
@@ -1241,6 +1233,58 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/louskacek-vanocni-pribeh-ve-statni-opere/": {
+"booking": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ",
+"description": "Bez Čajkovského Louskáčka nejsou Vánoce.",
+"fetched": "2026-12-06",
+"link": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ",
+"slots": [
+{
+"date": "2026-12-27",
+"time": "15:00"
+},
+{
+"date": "2026-12-27",
+"time": "19:00"
+},
+{
+"date": "2026-12-29",
+"time": "15:00"
+},
+{
+"date": "2026-12-29",
+"time": "19:00"
+},
+{
+"date": "2026-12-30",
+"time": "15:00"
+},
+{
+"date": "2026-12-30",
+"time": "19:00"
+},
+{
+"date": "2027-01-02",
+"time": "15:00"
+},
+{
+"date": "2027-01-02",
+"time": "19:00"
+},
+{
+"date": "2027-01-15",
+"time": "19:00"
+},
+{
+"date": "2027-01-16",
+"time": "14:00"
+},
+{
+"date": "2027-01-16",
+"time": "18:00"
+}
+]
+},
 "https://prague.eu/cs/akce/malostranske-trhy/": {
 "booking": null,
 "description": "Každé úterý a čtvrtek se na malebném Malostranském náměstí konají oblíbené trhy, kde můžete objevovat pestrou nabídku výrobků od českých pěstitelů a chovatelů, od zeleniny a ovoce až po mléčné a masné produkty či vejce. Doplňují je stánky místních kaváren a restaurací s občerstvením a nápoji a řemeslné zboží. Trhy nabízejí nejen kvalitní potraviny, ale také jedinečnou atmosféru historické Malé Strany, kde se místní i návštěvníci potkávají, ochutnávají a užívají si přátelské prostředí.",
@@ -1308,7 +1352,7 @@
 "https://prague.eu/cs/akce/martin-eder-saints-no-heaven-in-the-sky/": {
 "booking": null,
 "description": "Martin Eder: SAINTS – NO HEAVEN IN THE SKY představuje novou samostatnou výstavu německého umělce Martina Edera v DSC Gallery. Výstava otevírá téma víry, spirituality a současného vztahu člověka k představě nebe a posvátna. Prostřednictvím malby, symboliky a výrazné vizuální estetiky Eder vytváří napětí mezi sakrálním a profánním, krásou a znepokojením, duchovním ideálem a lidskou zkušeností.  Výstava zve návštěvníky k zamyšlení nad tím, zda jsme nepřestali věřit v nebe právě proto, že jsme si ho začali budovat sami.",
-"fetched": "2026-11-28",
+"fetched": "2026-12-06",
 "link": "https://www.dscgallery.com",
 "slots": []
 },
@@ -1475,7 +1519,7 @@
 "https://prague.eu/cs/akce/musica-bohemica/": {
 "booking": "https://eshop.muzeumprahy.cz/ticket/detail/15650",
 "description": "Dopřejte si adventní zastavení v kouzelném prostředí Zámeckého areálu Ctěnice. Soubor Musica Bohemica pod vedením svého zakladatele Jaroslava Krčka nabídne výběr adventních písní z barokních kancionálů, lidových vánočních písní a koled z Česka i ze zahraničí, doplněný o barokní duchovní skladby. Nechte se v předvánočním čase unést sváteční atmosférou a hudbou, která k adventu neodmyslitelně patří.",
-"fetched": "2026-11-28",
+"fetched": "2026-12-06",
 "link": "https://eshop.muzeumprahy.cz/ticket/detail/15651",
 "slots": [
 {
