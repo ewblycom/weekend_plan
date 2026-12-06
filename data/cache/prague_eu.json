@@ -1105,6 +1105,74 @@
 "link": "https://toulcuvdvur.cz/akce/setrne-vanoce-adventni-setkani-na-praze-15-16",
 "slots": []
 },
+"https://prague.eu/cs/akce/krysar/": {
+"booking": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/krysar/",
+"description": "Osudový muzikál! Sami jsme ho přivolali… Do města se vrací Krysař!",
+"fetched": "2026-12-06",
+"link": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/krysar/",
+"slots": [
+{
+"date": "2026-09-18",
+"time": "19:00"
+},
+{
+"date": "2026-09-19",
+"time": "14:30"
+},
+{
+"date": "2026-09-19",
+"time": "19:00"
+},
+{
+"date": "2026-09-20",
+"time": "13:30"
+},
+{
+"date": "2026-09-20",
+"time": "18:00"
+},
+{
+"date": "2026-10-30",
+"time": "19:00"
+},
+{
+"date": "2026-10-31",
+"time": "14:30"
+},
+{
+"date": "2026-10-31",
+"time": "19:00"
+},
+{
+"date": "2026-11-01",
+"time": "13:30"
+},
+{
+"date": "2026-11-01",
+"time": "18:00"
+},
+{
+"date": "2026-12-11",
+"time": "19:00"
+},
+{
+"date": "2026-12-12",
+"time": "14:30"
+},
+{
+"date": "2026-12-12",
+"time": "19:00"
+},
+{
+"date": "2026-12-13",
+"time": "13:30"
+},
+{
+"date": "2026-12-13",
+"time": "18:00"
+}
+]
+},
 "https://prague.eu/cs/akce/la-pelicula/": {
 "booking": null,
 "description": "Festival španělských filmů La Película se po několika letech vrací v plnohodnotné podobě a letos zve diváky do tajemné Galicie, regionu s bohatou vypravěčskou tradicí a osobitou filmovou tvorbou. Od 3. do 6. prosince uvede kino Atlas výběr oceňovaných současných snímků, které zachycují místní legendy, hledání domova, rodinné vztahy i nečekaná životní setkání. Program obohatí restaurovaný němý film Carmiña, květ Galicie s živým hudebním doprovodem a festivalový hit Sirat, oceněný na festivalu v Cannes, Evropskými filmovými cenami i španělskými cenami Goya. Přehlídku doplní také debaty zaměřené na kulturní, historické a turistické bohatství Galicie.",
