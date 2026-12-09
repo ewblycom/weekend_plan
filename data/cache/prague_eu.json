@@ -48,6 +48,26 @@
 "link": "https://www.nod.roxy.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/andelicek-tonicek/": {
+"booking": "https://www.svandovodivadlo.cz/inscenace/227/andelicek-tonicek",
+"description": "Co všechno se může stát malému andělíčkovi Toníčkovi, když ho svatý Petr pošle zvěstovat narození Ježíška. Musíte cestou dávat pozor na dráty vysokého napětí, letadla a hlavně na čerty. A když se k tomu malý Toníček tak trochu ztratí, tak už je to opravdu dobrodružství. Naštěstí poradí tři králové a hlavně zářící kometa ukáže cestu z nesnází. A tak zpívejme spolu „Narodil se nám“.",
+"fetched": "2026-12-09",
+"link": "https://www.svandovodivadlo.cz/inscenace/227/buchty-a-loutky-andelicek-tonicek/4392",
+"slots": [
+{
+"date": "2026-11-29",
+"time": "15:00"
+},
+{
+"date": "2026-11-29",
+"time": "17:00"
+},
+{
+"date": "2026-12-20",
+"time": "17:00"
+}
+]
+},
 "https://prague.eu/cs/akce/andelske-prochazky/": {
 "booking": null,
 "description": "O adventních nedělích můžete v historickém centru Prahy potkat anděly na chůdách. Divadelní artisté z uskupení Long Vehicle Circus zpříjemní podvečerní atmosféru svým osobitým humorem, poetikou a působivým vizuálním vystoupením. S anděly se setkáte na Starém Městě, v okolí Mariánského a Staroměstského náměstí i v Karlově ulici, kde potěší každého, kdo jim přijde do cesty.",
@@ -866,13 +886,6 @@
 "link": "https://www.vipergallery.org/cs",
 "slots": []
 },
-"https://prague.eu/cs/akce/hrncirske-a-remeslne-trhy/": {
-"booking": null,
-"description": "Tradiční hrnčířské trhy se z Berouna v předvánočním období stěhují do Prahy. Ti, kdo mají rádi výrobky z hlíny, tak mají příležitost k nákupům na ploše před Průmyslovým palácem. Keramika a umělecká užitá řemesla v nepřeberném množství od 130 řemeslníků z celé České republiky.",
-"fetched": "2026-12-01",
-"link": "https://navystavisti.cz/udalosti/hrncirske-a-remeslne-trhy/?termin=5&program=154",
-"slots": []
-},
 "https://prague.eu/cs/akce/hudba-pro-dusi/": {
 "booking": "https://goout.net/cs/v-a-kopriva-missa-pastoralis/szhwnpy/",
 "description": "Cyklus Hudba pro duši přináší do kostela Panny Marie Vítězné koncerty klasické hudby doplněné o poutavý výklad k autorům a skladbám. V historickém prostředí Pražského Jezulátka vzniká prostor pro výjimečný kulturní zážitek, inspiraci i duchovní zastavení. Letošní řadu uzavře 15. prosince slavnostní Česko-latinská pastýřská mše v podání souborů Vox De Profundis, Harmonia Louny a Temere musicantes.",
@@ -1009,6 +1022,13 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/josef-capek-o-pejskovi-a-kocicce/": {
+"booking": "https://orfeus.cz/divadlo-pro-deti.php",
+"description": "To bylo tenkrát, když pejsek a kočička spolu hospodařili a chtěli všechno dělat tak, jak to dělají velcí lidé. Ale oni to vždycky tak neuměli …",
+"fetched": "2026-12-09",
+"link": "https://www.divadlopuk.cz/o-pejskovi-a-kocicce/",
+"slots": []
+},
 "https://prague.eu/cs/akce/kabinet-zivota-vystava-soukrome-sbirky-oldricha-uttendorfskeho/": {
 "booking": null,
 "description": "Dějiny sběratelství v sobě skrývají řadu pokladů, zcela výjimečné místo v nich ale zaujímají takzvané kabinety kuriozit. Rozmanité sbírky nejen umění, ale i dalších cenností, historických i etnografických artefaktů nebo přírodnin budovali od renesance především zástupci šlechty, panovníci nebo zcestovalí a dobře situovaní měšťané. A právě kabinety kuriozit nevyhnutelně vytanou na mysli při setkání s obdivuhodnou sbírkou Oldřicha Uttendorfského. Mimořádná šíře témat, oborů, geografického původu i období vzniku může na první pohled budit zdání nahodilosti. Ve skutečnosti je ale odrazem hlubokého zájmu o lidský život. A skutečně, jakkoliv rozmanitá sbírka Oldřicha Uttendorfského je, jedno téma se neodbytně vrací: koloběh života. Jako bývalý porodník má majitel sbírky vcelku přirozeně zvláštní cit pro motivy odkazující ke zrození, ale i samotnému životu a jeho konečnosti. Návštěvníky výstavy proto zveme: vstupte do tohoto dechberoucího kabinetu života, odložte svá očekávání i zažité představy o umění a nechte se vést zvědavostí.",
@@ -1016,42 +1036,11 @@
 "link": "https://www.galeriemagnusart.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/kapka-medu-pro-verunku/": {
-"booking": "https://www.hdk.cz/repertoar/kapka-medu-pro-verunku",
-"description": "Příběh o lásce, přátelství, o modré planetě a o tom, jak to bylo anebo mohlo být dál v království Popelky, Zlatovlásky a Hloupého Honzy, jestli uměli opravdu vládnout a jestli náhodou neudělali někde chybu…",
-"fetched": "2026-12-02",
-"link": "https://www.hdk.cz/repertoar/kapka-medu-pro-verunku#terminy-predstaveni",
-"slots": [
-{
-"date": "2026-10-27",
-"time": "10:00"
-},
-{
-"date": "2026-11-24",
-"time": "10:00"
-},
-{
-"date": "2026-12-07",
-"time": "10:00"
-},
-{
-"date": "2026-12-08",
-"time": "10:00"
-}
-]
-},
 "https://prague.eu/cs/akce/karel-plihal-recital/": {
 "booking": "https://www.mlp.cz/cz/ticketing/12789",
 "description": "Písničkář, kytarista a básník Karel Plíhal vystoupí 10. prosince 2026 ve Velkém sále Městské knihovny v Praze. V rámci komorního recitálu zazní jeho známé písně i poetické texty, které si během let získaly několik generací posluchačů. Na pódiu ho doprovodí kytarista Petr Fiala.",
 "fetched": "2026-12-05",
 "link": "https://www.mlp.cz/cz/akce/karel-plihal-recital-0/8560",
-"slots": []
-},
-"https://prague.eu/cs/akce/karlinske-vanocni-trhy/": {
-"booking": null,
-"description": "Nasajte kouzlo adventu na Karlínském náměstí. V neděli 6. prosince vás čekají tradiční vánoční trhy plné sváteční atmosféry, vůně svařeného vína, vánočních dobrot a oblíbených koled. Chybět nebude dřevěný betlém ani Ježíškova pošta, kde mohou děti odeslat svá přání Ježíškovi. Zůstaňte až do setmění a vychutnejte si pohled na slavnostně rozsvícený vánoční strom a kostel sv. Cyrila a Metoděje.",
-"fetched": "2026-12-01",
-"link": "https://www.facebook.com/events/912311148165753",
 "slots": []
 },
 "https://prague.eu/cs/akce/kluziste-na-letne/": {
@@ -1072,6 +1061,13 @@
 "time": "09:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/knihex/": {
+"booking": "https://www.knihex.cz/program",
+"description": "Knihex je místo, kde můžete strávit klidně celý den. Kromě samotných knih tu na vás čeká bohatý doprovodný program: workshopy, autorská čtení, křty knih, představení pro děti i příjemná zóna k odpočinku. Jarmark Knihex je prostor, kde se v přátelské a uvolněné atmosféře potkávají čtenáři s nakladateli. Nabízí pestrý výběr knih od kvalitních menších nakladatelství, která zde osobně představují jejich vydavatelé a vydavatelky a rádi se pouštějí do živých rozhovorů se svými čtenáři.",
+"fetched": "2026-12-09",
+"link": "https://www.holesovickatrznice.cz",
+"slots": []
 },
 "https://prague.eu/cs/akce/komentovana-krmeni/": {
 "booking": "https://www.zoopraha.cz/navsteva/program/komentovana-krmeni-cviceni",
@@ -1121,22 +1117,6 @@
 "fetched": "2026-12-08",
 "link": null,
 "slots": []
-},
-"https://prague.eu/cs/akce/lakomec/": {
-"booking": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/lakomec/",
-"description": "Komediální mistrovství s nádechem jemné melancholie, smysl pro detail i obrovská energie Pavla Zedníčka jsou zárukou dalšího zajímavého pohledu na tento věčný lidský typ. Divadlo Kalich přináší Lakomce současného, bez krajek a paruk, ale s krásou a jiskrou Molièrova jazyka. Oproštěný od kudrlinek nekompromisně nastavuje zrcadlo nám samotným přesně tak, jak to s neskutečnou chutí a odhodláním dělal už sám Molière svým současníkům.",
-"fetched": "2026-12-07",
-"link": "https://www.divadlokalich.cz/divadlo-kalich/repertoar/lakomec/",
-"slots": [
-{
-"date": "2026-11-09",
-"time": "19:00"
-},
-{
-"date": "2026-12-15",
-"time": "19:00"
-}
-]
 },
 "https://prague.eu/cs/akce/lemarket-vanoce/": {
 "booking": null,
@@ -1634,13 +1614,6 @@
 "time": "19:00"
 }
 ]
-},
-"https://prague.eu/cs/akce/snow-film-fest/": {
-"booking": "https://www.bez.cz/festivaly/snow-film-fest-praha--kino-aero/",
-"description": "Snow Film Fest se vrací do Prahy s výběrem nejlepších světových i českých filmů o horách, zimních expedicích a outdoorových dobrodružstvích. Patnáctý ročník festivalu nabídne strhující příběhy špičkových sportovců, odvážné výstupy na horské vrcholy, freeridové sjezdy i výpravy do ledových krajin. Pražská zastávka festivalu se uskuteční v úterý 8. prosince v kině Aero. Celorepubliková přehlídka probíhá od 25. října 2026 do 31. ledna 2027 v kinech a kulturních sálech po celé České republice a Slovensku.",
-"fetched": "2026-12-03",
-"link": "https://snowfilmfest.cz/",
-"slots": []
 },
 "https://prague.eu/cs/akce/soucasne-hudebni-slovensko-konvergencie-2025/": {
 "booking": "https://pkf.enigoo.cz/app/tickets/events/575",
