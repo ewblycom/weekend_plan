@@ -1209,7 +1209,7 @@
 "https://prague.eu/cs/akce/memorial-alfreda-nikodema/": {
 "booking": null,
 "description": "Ledová Vltava, desítky odvážných plavců a tradice stará osm desetiletí. Memoriál Alfreda Nikodéma, nejstarší otužilecký závod v České republice, se i letos vrací do centra Prahy. Jubilejní 80. ročník se uskuteční u Národního divadla mezi Slovanským a Střeleckým ostrovem, kde se na tratích 100, 300 a 750 metrů utkají zkušení otužilci i noví nadšenci. Akce nese jméno pražského zlatníka a průkopníka otužování Alfreda Nikodéma, který zde v roce 1923 společně s několika odvážnými plavci založil tradici zimního plavání ve Vltavě. Přijďte zažít jedinečnou atmosféru zimní Prahy a povzbudit účastníky jednoho z nejstarších otužileckých závodů v Evropě.",
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "link": "https://www.otuzilci-praha.cz/cz/",
 "slots": []
 },
@@ -2028,39 +2028,83 @@
 "https://prague.eu/cs/akce/zeleninovy-trh-v-holesovicke-trznici/": {
 "booking": null,
 "description": "V hale 22 můžete po celý rok, kromě nedělí, nakupovat nepřeberné množství čerstvých produktů. Čeká vás ovoce a zelenina, pečivo, vejce, mléko, sýry, bylinky, ryby i maso, ale také med, houby, květiny či asijské speciality — vše od lokálních i zahraničních prodejců, často v bio kvalitě. V sezóně navíc najdete některé stánky i venku před halou.",
-"fetched": "2026-12-05",
+"fetched": "2026-12-13",
 "link": "https://www.holesovickatrznice.cz/hala-22",
 "slots": [
 {
-"date": "2026-11-27",
+"date": "2026-12-09",
 "time": "07:30"
 },
 {
-"date": "2026-11-28",
+"date": "2026-12-10",
 "time": "07:30"
 },
 {
-"date": "2026-11-30",
+"date": "2026-12-11",
 "time": "07:30"
 },
 {
-"date": "2026-12-01",
+"date": "2026-12-12",
 "time": "07:30"
 },
 {
-"date": "2026-12-02",
+"date": "2026-12-14",
 "time": "07:30"
 },
 {
-"date": "2026-12-03",
+"date": "2026-12-15",
 "time": "07:30"
 },
 {
-"date": "2026-12-04",
+"date": "2026-12-16",
 "time": "07:30"
 },
 {
-"date": "2026-12-05",
+"date": "2026-12-17",
+"time": "07:30"
+},
+{
+"date": "2026-12-18",
+"time": "00:00"
+},
+{
+"date": "2026-12-19",
+"time": "00:00"
+},
+{
+"date": "2026-12-21",
+"time": "00:00"
+},
+{
+"date": "2026-12-22",
+"time": "00:00"
+},
+{
+"date": "2026-12-23",
+"time": "00:00"
+},
+{
+"date": "2026-12-24",
+"time": "07:30"
+},
+{
+"date": "2026-12-28",
+"time": "07:30"
+},
+{
+"date": "2026-12-29",
+"time": "07:30"
+},
+{
+"date": "2026-12-30",
+"time": "07:30"
+},
+{
+"date": "2026-12-31",
+"time": "07:30"
+},
+{
+"date": "2027-01-02",
 "time": "07:30"
 }
 ]
