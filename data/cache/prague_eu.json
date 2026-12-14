@@ -6,19 +6,41 @@
 "link": "https://www.fotografgallery.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/advent-v-muzeu/": {
-"booking": null,
-"description": "Máte oblíbené vánoční tradice a baví vás tvořit a být kreativní? Nebo si jen chcete před vánočním shonem oddychnout a nasát trochu vánoční atmosféry? Prožijte si adventní čas v Národním zemědělském muzeu nejen v tvořivých dílnách v sobotu 12. prosince.",
-"fetched": "2026-12-10",
-"link": "https://www.nzm.cz/aktualne-v-muzeu/akce/advent-v-muzeu1",
-"slots": []
+"https://prague.eu/cs/akce/adventni-hudebni-vystoupeni-hudby-hradni-straze/": {
+"booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/adventni-hudebni-vystoupeni-13916",
+"description": "Adventní neděle na Pražském hradě rozezní vánoční koledy. Zastavte se každou adventní neděli ve 14 hodin u Zlaté brány katedrály sv. Víta na třetím nádvoří a užijte si půlhodinový koncert členů Hudby hradní stráže. Těšit se můžete na výběr oblíbených českých i světových koled, které navodí pravou sváteční atmosféru v jedinečném prostředí Pražského hradu.",
+"fetched": "2026-12-14",
+"link": "https://www.hrad.cz",
+"slots": [
+{
+"date": "2026-12-06",
+"time": "14:00"
 },
-"https://prague.eu/cs/akce/adventni-matine-pro-rodice-a-deti/": {
-"booking": "https://www.svandovodivadlo.cz/inscenace/868/adventni-matine-pro-rodice-a-deti/6361",
-"description": "Předvánoční čas přináší chvíle klidu, radosti a setkávání. Zpříjemněte si adventní dopoledne koncertem dětského smyčcového orchestru, na kterém vás mladí hudebníci provedou pestrým programem plným svěžesti, energie a sváteční atmosféry.",
-"fetched": "2026-12-06",
-"link": "https://www.svandovodivadlo.cz/inscenace/868/adventni-matine-pro-rodice-a-deti/6361",
-"slots": []
+{
+"date": "2026-12-13",
+"time": "14:00"
+},
+{
+"date": "2026-12-20",
+"time": "14:00"
+}
+]
+},
+"https://prague.eu/cs/akce/adventni-koncert-2/": {
+"booking": null,
+"description": "Tradiční adventní koncerty v historické budově Národního divadla každoročně patří do předvánoční kulturní sezóny v Praze. V podání Orchestru Národního divadla a Kühnova dětského sboru zazní oblíbená hudba vánoční doby v čele s Českou mší vánoční Jakuba Jana Ryby, která je neodmyslitelnou součástí českých Vánoc.",
+"fetched": "2026-12-14",
+"link": "https://www.sons.cz/vodicipsi",
+"slots": [
+{
+"date": "2026-12-13",
+"time": "11:00"
+},
+{
+"date": "2026-12-20",
+"time": "11:00"
+}
+]
 },
 "https://prague.eu/cs/akce/adventni-trhy-na-jiraku/": {
 "booking": null,
@@ -57,13 +79,9 @@
 "https://prague.eu/cs/akce/andelske-prochazky/": {
 "booking": null,
 "description": "O adventních nedělích můžete v historickém centru Prahy potkat anděly na chůdách. Divadelní artisté z uskupení Long Vehicle Circus zpříjemní podvečerní atmosféru svým osobitým humorem, poetikou a působivým vizuálním vystoupením. S anděly se setkáte na Starém Městě, v okolí Mariánského a Staroměstského náměstí i v Karlově ulici, kde potěší každého, kdo jim přijde do cesty.",
-"fetched": "2026-12-06",
-"link": "https://www.facebook.com/events/2636984416804688/2636984423471354",
+"fetched": "2026-12-14",
+"link": "https://www.facebook.com/events/2636984416804688/2636984420138021",
 "slots": [
-{
-"date": "2026-12-06",
-"time": "17:00"
-},
 {
 "date": "2026-12-13",
 "time": "17:00"
@@ -139,18 +157,11 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/brian-adams/": {
-"booking": "https://www.livenation.cz/event/bryan-adams-roll-with-the-punches-prague-tickets-edp1652657",
-"description": "Legenda světového rocku Bryan Adams se 13. prosince 2026 vrací do pražské O2 areny s turné Roll With The Punches. Kanadský hitmaker, ověnčený cenou GRAMMY a řadou dalších prestižních ocenění, nabídne strhující večer plný největších hitů i aktuálních skladeb, které potvrzují jeho nezaměnitelné místo mezi ikonami světové hudby. Nechte si ujít jedinečnou příležitost zažít energii živého vystoupení jednoho z nejvýraznějších rockerů posledních dekád.",
-"fetched": "2026-12-08",
-"link": "https://www.o2arena.cz/events/bryan-adams-roll-with-the-punches/",
-"slots": []
-},
-"https://prague.eu/cs/akce/ceska-mse-vanocni-4/": {
-"booking": "https://goout.net/cs/ceska-mse-vanocni/szwauny/",
-"description": "Vychutnejte si jeden z nejkrásnějších hudebních symbolů českých Vánoc – Českou mši vánoční Jakuba Jana Ryby v působivém prostředí kostela sv. Mikuláše na Staroměstském náměstí. Slavnostní koncert nabídne klasickou hudbu, tradiční české koledy a neopakovatelnou atmosféru barokního chrámu. Za doprovodu orchestru, pěveckého sboru, sólistů a varhan zazní také skladby Wolfganga Amadea Mozarta a Césara Francka. Nechte se unést hudbou a užijte si adventní Prahu v její sváteční podobě.",
-"fetched": "2026-12-08",
-"link": "https://www.svmikulas.cz",
+"https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre/": {
+"booking": null,
+"description": "V rámci kulturního programu na vánočních trzích na Staroměstském náměstí každoročně probíhá na Štědrý den koncert České mše vánoční „Hej mistře!“ od Jakuba Jana Ryby. Účinkují smíšený pěvecký sbor Vox Pragae, orchestr Praga Sinfonietta a sólisté.",
+"fetched": "2026-12-14",
+"link": null,
 "slots": []
 },
 "https://prague.eu/cs/akce/ceska-mse-vanocni-jakub-jan-ryba-2/": {
@@ -158,13 +169,6 @@
 "description": "Zažijete strhující atmosféru tradičního vánočního koncertu v podání souboru a sboru mladých a energických studentů z Gymnázia Evropská a SOŠ.",
 "fetched": "2026-12-11",
 "link": "https://www.piseckabrana.cz/",
-"slots": []
-},
-"https://prague.eu/cs/akce/ceska-mse-vanocni-jakuba-jana-ryby-ve-chvalske-stodole/": {
-"booking": "https://goout.net/cs/ceska-mse-vanocni-jakuba-jana-ryby-ve-chvalske-stodole/szmhuoy/",
-"description": "Do předvánoční atmosféry zve koncert slavné České mše vánoční Jakuba Jana Ryby, známé jako Rybovka. Ve Chvalské stodole ji uvede smíšený sbor Pražští pěvci za doprovodu orchestru. Tradiční dílo, neodmyslitelně spjaté s českými Vánocemi, zazní v podání souboru, který patří k respektovaným interpretům sborové hudby a pravidelně vystupuje na domácích i zahraničních festivalech.",
-"fetched": "2026-12-08",
-"link": "https://chvalskyzamek.cz/udalost/ceska-mse-vanocni-jakuba-jana-ryby-ve-chvalske-stodole/",
 "slots": []
 },
 "https://prague.eu/cs/akce/ceska-mse-vanocni-v-katedrale-sv-vita/": {
@@ -237,6 +241,13 @@
 "time": "18:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/charlie-slavik-revue/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/charlie-slavik-revue-15",
+"description": "Charlie Slavík už více než dvacet pět let úspěšně a s obrovským ohlasem představuje domácímu i evropskému publiku rock n roll a blues ve všech odstínech těchto uhrančivých žánrů. Jeho hudba je nekompromisně pulzující, živelná, hraná s nespoutanou energií. Zatím poslední autorské CD \"A Nice Reminder\" pořídil s renomovanými americkými hudebníky ve slavném studiu Sound Emporium v Nashville, TN. Na dalším chystaném CD se autorsky podílí také nový člen CHSR, kytarista a hudební producent Tomáš Frolík. Charlie Slavík je skladatel, textař, nejuznávanější hráč na foukací harmoniku v ČR. Jako jediný Čech v historii se v roce 2013 zúčastnil prestižní mezinárodní bluesové soutěže IBC v americkém Memphisu, TN, kde postoupil až do semifinále. Jeho schopnost použití nástroje napříč žánry dokládá množství hudebních nosičů, na kterých se jako sólista podílel. Vystupuje s celou řadou domácích i zahraničních kapel nejen v Evropě, ale i v USA. Na svém kontě má i řadu nahrávak filmové hudby.",
+"fetched": "2026-12-14",
+"link": "https://www.jazzdock.cz/cs/koncert/charlie-slavik-revue-15",
+"slots": []
 },
 "https://prague.eu/cs/akce/continuum/": {
 "booking": null,
@@ -340,20 +351,6 @@
 "description": "Série komorních výstav Dvojice tematizuje partnerské soužití dvou aktivních umělců. Pátá výstava tohoto cyklu přivádí do ateliéru Věry a Vladimíra Janouškových Karolínu Rossí a Janka Rouse. Vedle odkazu Janouškových se poprvé představuje umělecký pár, jehož práce stojí na zcela odlišných prostředcích. Karolína Rossí je vizuální umělkyně, která vytváří především obrazy, které občas přecházejí do objektů. Janek Rous se pohybuje na pomezí performance, videa a práce se zvukem. Právě tato rozdílnost možná vysvětluje, proč spolu vystavují teprve poprvé.",
 "fetched": "2026-12-10",
 "link": "https://www.nvvj.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/dyzajn-market-zima/": {
-"booking": null,
-"description": "Letošní sérii Dyzajn marketů zakončí v Holešovické tržnici vánoční trh. Dyzajn market je výběrový trh autorské tvorby, kde můžete nakupovat originální dárky a podpořit tak 200+ lokálních značek a dyzajnérů. U každého stánku se můžete potkat s autory naživo, víte tedy, od koho si výrobky kupujete. Prezentují se zde návrháři oblečení, šperkaři, drobní výrobci přírodní kosmetiky, tvůrci doplňků módních i bytových, produkty jako je porcelán, keramika, batohy, kabelky, hračky, svíčky, papírenské výrobky... Akce se účastní lokální tvůrci z České republiky, Slovenska, Maďarska, Rakouska, Ukrajiny a Itálie. Dyzajn market je nejen místem pro objevování a nákupy, ale i pro setkávání a inspiraci. Součástí akce je také pestrý food festival s výběrovou kávou, street foodem i sladkými a slanými specialitami pro vegetariány, vegany i milovníky masa.",
-"fetched": "2026-12-07",
-"link": "https://www.holesovickatrznice.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/emauzsky-sbor-eso-a-quintetto-sempre/": {
-"booking": "https://goout.net/cs/emauzsky-sbor-eso-a-quintetto-sempre/szoovoy/",
-"description": "V neděli 13. prosince 2026 se v kostele Českobratrské církve evangelické na Vinohradech uskuteční adventní koncert Emauzského sboru ESO a dechového kvinteta Quintetto Sempre. Koncert nabídne pestrý program propojující francouzskou komorní hudbu 20. století, tradiční adventní zpěvy a českou duchovní sborovou tvorbu. Vedle Emauzského sboru ESO pod vedením sbormistryně Marie Matějkové vystoupí Quintetto Sempre, mladý komorní soubor složený ze studentů a absolventů Pražské konzervatoře.",
-"fetched": "2026-12-10",
-"link": "https://vinohrady.evangnet.cz/",
 "slots": []
 },
 "https://prague.eu/cs/akce/extraliga-ledniho-hokeje-zapasy-hc-sparta-praha-v-o2-arene/": {
@@ -763,13 +760,6 @@
 "link": "https://www.signalfestival.com/aktuality/signal-x-ghmp-zveme-na-prosincovy-festival-svetla-sv-lucie-2026",
 "slots": []
 },
-"https://prague.eu/cs/akce/filmasia/": {
-"booking": null,
-"description": "Festival asijských filmů FILMASIA se koná tradičně na začátku prosince a do Prahy každoročně přiváží snímky, které výrazně zaujaly na světových filmových festivalech i v kinech po celém světě. Letošní 22. ročník s podtitulem Nit osudu propojí příběhy z Hongkongu, Jižní Koreje, Japonska, Tchaj-wanu a Vietnamu. Vedle oceňovaných filmů nabídne také setkání s filmaři a filmařkami a představí nové talenty současné asijské kinematografie.",
-"fetched": "2026-12-10",
-"link": "https://filmasia.cz/2026/",
-"slots": []
-},
 "https://prague.eu/cs/akce/fousaty-pripad-valeriana-draka/": {
 "booking": "https://www.orfeus.cz/divadlo-pro-deti.php",
 "description": "V detektivní pohádce se věhlasný detektiv Valerián Drak vydává po stopě strašlivého lupiče Šestiprsťáka.",
@@ -968,6 +958,13 @@
 "link": "https://atriumzizkov.cz/predstaveni/hudba/zizkovska-filharmonie-j-j-ryba-ceska-mse-vanocni/19-12-26-v-18-00/?_gl=1*109lf54*_up*MQ..*_ga*MTA0ODgyMDgwNC4xNzkzOTY1Nzcz*_ga_54EEZR8JJ5*czE3OTM5NjU3NzEkbzEkZzEkdDE3OTM5NjU4MjAkajExJGwwJGgw",
 "slots": []
 },
+"https://prague.eu/cs/akce/jan-jakub-ryba-ceska-mse-vanocni-2/": {
+"booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szeunpy/",
+"description": "Oblíbená Česká mše vánoční Jakuba Jana Ryby zazní v podání studentů Katedry zpěvu a operní režie HAMU za doprovodu orchestru v komorním prostředí Sálu Martinů. Mladí umělci představí jedno z nejvýznamnějších děl české vánoční hudební tradice.",
+"fetched": "2026-12-14",
+"link": "https://www.hamu.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/josef-capek-o-pejskovi-a-kocicce/": {
 "booking": "https://orfeus.cz/divadlo-pro-deti.php",
 "description": "To bylo tenkrát, když pejsek a kočička spolu hospodařili a chtěli všechno dělat tak, jak to dělají velcí lidé. Ale oni to vždycky tak neuměli …",
@@ -1015,6 +1012,22 @@
 "link": "https://www.zoopraha.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/komentovana-prohlidka-vystavy-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik/": {
+"booking": "https://www.nm.cz/navstivte-nas/program/akce/komentovana-prohlidka-vystavy-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik",
+"description": "Komentovaná prohlídka výstavy Umění z vosku vám představí ceroplastiku — pozoruhodnou umělecko-řemeslnou techniku, jejíž tradice sahá až do 16. století. Prohlídka vás zavede také do zákulisí odborné péče o vosková díla. Nahlédnete do výsledků výzkumu voskových materiálů a poznáte náročnou práci konzervátorů a restaurátorů, kteří hledají způsoby, jak tyto citlivé a jedinečné předměty uchovat pro budoucí generace. Součástí programu bude také jedinečná příležitost nechat si odborně posoudit vlastní voskový předmět. Objevte vosk jako neobyčejný výtvarný materiál.",
+"fetched": "2026-12-14",
+"link": "https://www.nm.cz/navstivte-nas/program/akce/komentovana-prohlidka-vystavy-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik1",
+"slots": [
+{
+"date": "2026-12-06",
+"time": "10:30"
+},
+{
+"date": "2027-02-07",
+"time": "14:30"
+}
+]
+},
 "https://prague.eu/cs/akce/konec-rudeho-cloveka/": {
 "booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/doba-z-druhe-ruky-konec-rudeho-cloveka/",
 "description": "„Otázka na rádio Jerevan: Co bylo dřív: vejce, nebo slepice? Odpověď: Dřív? Dřív bylo všechno – vejce, slepice, maso, cukr…“",
@@ -1024,6 +1037,33 @@
 {
 "date": "2026-12-15",
 "time": "19:00"
+}
+]
+},
+"https://prague.eu/cs/akce/kostelni-slavnosti-ceska-mse-vanocni/": {
+"booking": null,
+"description": "Oslavu nádherné hudby i krásy našich kostelů nabízí jedinečný kulturní projekt s názvem Kostelní slavnosti, který připravuje vynikající pěvkyně Markéta Fassati ve spolupráci s Prahou 1. Prostřednictvím volného cyklu koncertů nahlédnou milovníci hudby každý měsíc do sakrálních staveb Prahy 1, kde budou představeny skladby české i světové klasické hudby. Další z koncertů se tentokrát uskuteční v kostele sv. Jindřicha a sv. Kunhuty v Jindřiské ulici.",
+"fetched": "2026-12-14",
+"link": "https://kostelnislavnosti.cz",
+"slots": []
+},
+"https://prague.eu/cs/akce/kouzelna-rybovka-v-obecnim-dome/": {
+"booking": "https://fok.cz/rybovka-2026",
+"description": "Česká mše vánoční Jakuba Jana Ryby neodmyslitelně patří k českým vánočním svátkům. V režii Matěje Formana však ožívá úplně jinak. Vedle orchestru, sboru a sólistů se rozhýbe kouzelný svět loutek, který vás přenese v čase, abyste mohli vyprávění Rybovy mše prožít na vlastní oči. Obklopeni věrným vyobrazením klasického českého betléma můžeme sledovat příběh zrození Ježíše Krista a následné putování pastýřů do Betléma. Toto poetické představení s pestrobarevnými kulisami, dřevěnými loutkami, kostýmovanými pěvci a zářící hvězdnou oblohou zazní ve Smetanově síni Obecního domu.",
+"fetched": "2026-12-14",
+"link": "https://fok.cz/rybovka-2026",
+"slots": [
+{
+"date": "2026-12-22",
+"time": "16:00"
+},
+{
+"date": "2026-12-22",
+"time": "19:30"
+},
+{
+"date": "2026-12-23",
+"time": "10:00"
 }
 ]
 },
@@ -1050,18 +1090,18 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/kristalova-zahrada-3/": {
+"booking": null,
+"description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
+"fetched": "2026-12-14",
+"link": "https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace",
+"slots": []
+},
 "https://prague.eu/cs/akce/ladovy-vanoce-na-marianskem/": {
 "booking": null,
 "description": "Vánoční atmosféra se po roce vrací na Mariánské náměstí před Novou radnici. Dobročinné vánoční trhy nabídnou výrobky příspěvkových a neziskových organizací i chráněných dílen, které potěší originálními dárky, dekoracemi a řemeslnými výrobky. Letošní ročník se ponese v duchu oblíbených postaviček českých večerníčků a přinese návštěvníkům program pro malé i velké.",
 "fetched": "2026-12-08",
 "link": null,
-"slots": []
-},
-"https://prague.eu/cs/akce/lemarket-vanoce/": {
-"booking": null,
-"description": "Galerie Mánes bude hostit Vánoční Lemarket 2026, tradiční přehlídku českého designu a lokálních značek. Třídenní akce představí tvorbu nezávislých designérů, řemeslníků, umělců i začínajících tvůrců a nabídne inspiraci pro předvánoční nákupy. Návštěvníci zde najdou originální dárky, módní doplňky, šperky, autorskou tvorbu i aktuální designové trendy. Lemarket zároveň poskytne prostor domácím značkám a vytvoří příjemnou adventní atmosféru v prostředí galerie na břehu Vltavy.",
-"fetched": "2026-12-06",
-"link": "https://www.lemarket.cz/",
 "slots": []
 },
 "https://prague.eu/cs/akce/lidova-zdobnost-v-betlemske-kapli-2026/": {
@@ -1074,7 +1114,7 @@
 "https://prague.eu/cs/akce/louskacek-vanocni-pribeh-ve-statni-opere/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ",
 "description": "Bez Čajkovského Louskáčka nejsou Vánoce.",
-"fetched": "2026-12-06",
+"fetched": "2026-12-14",
 "link": "https://www.narodni-divadlo.cz/cs/predstaveni/louskacek-vanocni-pribeh-ve-statni-opere-dBLdTbgYRwOl2oGOPuBJOQ",
 "slots": [
 {
@@ -1202,7 +1242,7 @@
 "https://prague.eu/cs/akce/martin-eder-saints-no-heaven-in-the-sky/": {
 "booking": null,
 "description": "Martin Eder: SAINTS – NO HEAVEN IN THE SKY představuje novou samostatnou výstavu německého umělce Martina Edera v DSC Gallery. Výstava otevírá téma víry, spirituality a současného vztahu člověka k představě nebe a posvátna. Prostřednictvím malby, symboliky a výrazné vizuální estetiky Eder vytváří napětí mezi sakrálním a profánním, krásou a znepokojením, duchovním ideálem a lidskou zkušeností.  Výstava zve návštěvníky k zamyšlení nad tím, zda jsme nepřestali věřit v nebe právě proto, že jsme si ho začali budovat sami.",
-"fetched": "2026-12-06",
+"fetched": "2026-12-14",
 "link": "https://www.dscgallery.com",
 "slots": []
 },
@@ -1236,22 +1276,6 @@
 "link": "https://brevnovskyklaster.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/musica-bohemica/": {
-"booking": "https://eshop.muzeumprahy.cz/ticket/detail/15650",
-"description": "Dopřejte si adventní zastavení v kouzelném prostředí Zámeckého areálu Ctěnice. Soubor Musica Bohemica pod vedením svého zakladatele Jaroslava Krčka nabídne výběr adventních písní z barokních kancionálů, lidových vánočních písní a koled z Česka i ze zahraničí, doplněný o barokní duchovní skladby. Nechte se v předvánočním čase unést sváteční atmosférou a hudbou, která k adventu neodmyslitelně patří.",
-"fetched": "2026-12-06",
-"link": "https://eshop.muzeumprahy.cz/ticket/detail/15651",
-"slots": [
-{
-"date": "2026-12-12",
-"time": "15:00"
-},
-{
-"date": "2026-12-12",
-"time": "18:00"
-}
-]
-},
 "https://prague.eu/cs/akce/my-dear-ada/": {
 "booking": null,
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
@@ -1271,13 +1295,6 @@
 "description": "Dne 5. února 2026 uplynulo 230 let od založení Společnosti vlasteneckých přátel umění, soukromé společnosti, jejímž hlavním záměrem bylo otevření veřejně přístupné obrazárny a posléze i vytvoření umělecké sbírky. Umělecká díla získaná Společností vlasteneckých přátel umění jsou dodnes základními kameny sbírkového fondu NGP a řada z nich je vystavena v expozici 1796—1918: Umění dlouhého století, která se již svým názvem k tomuto spolku vztahuje. V rámci této expozice bude u příležitosti výročí otevřena komorní výstava, jež stručně nastíní 230 let vývoje, který vyústil v dnešní podobu NGP, jež byla zřízena zákonem v roce 1949, a tedy i existenci druhé předchůdkyně NGP, kterou byla Moderní galerie, založená roku 1902 císařem Františkem Josefem I.",
 "fetched": "2026-12-08",
 "link": "https://www.ngprague.cz/udalost/4659/ngp-230-let",
-"slots": []
-},
-"https://prague.eu/cs/akce/novomestsky-advent/": {
-"booking": "https://www.nrpraha.cz/program/1595/novomestsky-advent-2026/",
-"description": "Novoměstský advent v Novoměstské radnici nabídne v neděli 13. prosince 2026 den plný sváteční atmosféry, vánočních nákupů, kreativních dílen a kulturního programu pro celou rodinu. Historické prostory radnice na Karlově náměstí ožijí adventním jarmarkem, hudebními a divadelními vystoupeními i možností zpomalit a užít si předvánoční čas v klidné a přátelské atmosféře.",
-"fetched": "2026-12-09",
-"link": "https://www.nrpraha.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/o-zlate-rybce/": {
@@ -1304,11 +1321,11 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/originalni-prazsky-synkopicky-orchestr-2/": {
-"booking": "https://www.mestskadivadlaprazska.cz/inscenace/2480/originalni-prazsky-synkopicky-orchestr/",
-"description": "Nestárnoucí legenda v novém a omlazeném obsazení! Nejautentičtější jazz ve městě.",
-"fetched": "2026-12-08",
-"link": "https://www.mestskadivadlaprazska.cz/inscenace/2480/originalni-prazsky-synkopicky-orchestr/",
+"https://prague.eu/cs/akce/onlyclarinets/": {
+"booking": null,
+"description": "Klarinetové kvarteto OnlyClarinets zve posluchače na neformální vánoční koncert v Salmovské literární kavárně v Praze 2 nedaleko Karlova náměstí. Na programu zazní známé vánoční swingové hity, klezmer a melodie z vánočních filmů v úpravách pro tři klarinety a basklarinet. Soubor tvoří čtyři profesionální klarinetisté z orchestru Městského divadla v Ústí nad Labem. Koncert nabízí příležitost strávit pohodové adventní odpoledne s přáteli či rodinou a naladit se na vánoční atmosféru.",
+"fetched": "2026-12-14",
+"link": "https://www.salmovska.cz/index.php",
 "slots": []
 },
 "https://prague.eu/cs/akce/plavby-do-betlema/": {
@@ -1418,6 +1435,13 @@
 "time": "19:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/rybovka-na-hlavaku/": {
+"booking": null,
+"description": "23. prosince ve 13 hodin se vstupní hala hlavního nádraží opět promění v neobvyklou koncertní scénu. Tradiční Rybovka na hlaváku nabídne již 26. ročník společného provedení České mše vánoční Jakuba Jana Ryby, do něhož se může zapojit každý bez ohledu na hudební zkušenosti. Vítáni jsou zpěváci, instrumentalisté i posluchači, kteří si chtějí vychutnat jedinečnou atmosféru jednoho z nejoblíbenějších českých vánočních hudebních děl. Setkání se uskuteční v severní části vstupní haly hlavního nádraží. Známé melodie zazní v netradičním prostředí dopravního uzlu a připomenou, že vánoční čas je především obdobím sdílení, setkávání a společné radosti z hudby.",
+"fetched": "2026-12-14",
+"link": "https://www.cd.cz/stanice/5457076",
+"slots": []
 },
 "https://prague.eu/cs/akce/sestra-basniku/": {
 "booking": "https://www.svandovodivadlo.cz/inscenace/1104/sestra-basniku/6659",
@@ -1867,6 +1891,13 @@
 "link": "https://www.svatyantonin.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/vanocni-koncert-v-kostele-sv-salvatora-corelli-a-rybova-ceska-mse-vanocni/": {
+"booking": "https://www.viamusica.cz/cs/akce-detail/j-j-ryba-ceska-mse-vanocni-s-welcome-drinkem/2026-12-23-15-00",
+"description": "Česká mše vánoční Jakuba Jana Ryby zazní v kostele U Salvátora na Starém Městě v podání komorního orchestru Benedictus, komorního sboru Adalbert a sólistů. Sváteční program doplní Corelliho Vánoční koncert, Rybova Pastorela Slavíček, koleda Narodil se Kristus Pán a vánoční griotka na uvítanou.",
+"fetched": "2026-12-14",
+"link": "https://www.kostelusalvatora.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/vanocni-koncert-ve-stavovskem-divadle/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/vanocni-koncert-a7F9_LlJRy-Rjltm4cpe4g?t=2026-12-19-11-00",
 "description": "Nalaďte se do předvánoční atmosféry slavnostním koncertem, který nabídne české vánoční skladby od barokních autorů až po současnou tvorbu v podání orchestru a sboru Národního divadla.",
@@ -1899,13 +1930,6 @@
 "description": "Vydejte se s námi do Betléma a prožijte známý příběh o narození Ježíška v podání tradičního loutkového divadla. Potkáte pastýře, anděla, Josefa s Marií, krále Heroda i Tři krále. Laskavá adventní pohádka pro celou rodinu, která přináší poselství Vánoc a kouzlo starých lidových tradic.",
 "fetched": "2026-12-07",
 "link": "https://praha-vysehrad.cz/cs/program/vanocni-pribeh:327/",
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-prohlidka-ctenickeho-zamku/": {
-"booking": null,
-"description": "Tři adventní soboty ve Ctěnicích přiblíží návštěvníkům kouzlo staročeských Vánoc i proměny vánočních tradic v průběhu staletí. Speciální kostýmované prohlídky zámku provedou malé i velké a nabídnou poutavé vyprávění o historii Vánoc, lidových zvycích, štědrovečerních obyčejích i tradicích, které se dochovaly dodnes. V autentické atmosféře zámeckého areálu Ctěnice ožijí příběhy českých Vánoc, vůně svátečního času i dávno zapomenuté obyčeje. Akce je vhodná pro rodiny s dětmi, které se zábavnou formou seznámí s vánočními tradicemi našich předků.",
-"fetched": "2026-12-10",
-"link": "https://www.muzeumprahy.cz/vystavy-a-akce/",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-putovani-prazskym-hradem/": {
@@ -1981,13 +2005,6 @@
 "link": "https://www.bz-uk.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/vanocni-zpivani-s-choreou/": {
-"booking": "https://goout.net/cs/vanocni-koncert-chorea-bohemica/szqhwny/",
-"description": "Vánoce se blíží a s nimi i čas tradičních koled a společného muzicírování. Adventní atmosféru do Atria Žižkov přinese hudebně-taneční soubor Chorea Bohemica, který návštěvníky potěší českými vánočními písněmi a koledami. Přijďte si užít večer plný folklorní hudby, humoru a poezie, zapojit se do společného zpívání a naladit se na svátky. A nezapomeňte si s sebou přibalit zvoneček!",
-"fetched": "2026-12-08",
-"link": "https://atriumzizkov.cz/predstaveni/hudba/vanocni-koncert-chorea-bohemica-2/12-12-26-v-18-00/?_gl=1*2bc7ad*_up*MQ..*_ga*MTA0ODgyMDgwNC4xNzkzOTY1Nzcz*_ga_54EEZR8JJ5*czE3OTM5NjU3NzEkbzEkZzEkdDE3OTM5NjU3OTIkajM5JGwwJGgw",
-"slots": []
-},
 "https://prague.eu/cs/akce/veggie-vanoce/": {
 "booking": null,
 "description": "Veggie Vánoce 2026 přinesou do Galerie Mánes inspiraci pro sváteční období spojené s rostlinnou gastronomií, udržitelnějším životním stylem a ohleduplným přístupem ke zvířatům i životnímu prostředí. Návštěvníci si budou moci projít veganský vánoční trh s nabídkou občerstvení, dárků a lokálních produktů, zúčastnit se přednášek, diskusí a kulinářských ukázek nebo navštívit konferenci Plant-based 2026, která představí aktuální trendy a poznatky z oblasti rostlinné stravy.",
@@ -1995,11 +2012,11 @@
 "link": "https://www.veggievanoce.cz/",
 "slots": []
 },
-"https://prague.eu/cs/akce/voices-of-prague-for-beznot-vanocni-beneficni-koncert/": {
+"https://prague.eu/cs/akce/vystava-betlemu-2026/": {
 "booking": null,
-"description": "Sbor pomáhá sboru: Voices of Prague rozezní centrum Prahy vánočními hity a podpoří dětský pěvecký sbor Beznot. Adventní večer v historickém kostele nabídne atmosféru připomínající ikonickou scénu z filmu Sám doma 2, v níž Kevin naslouchá zpěvu sboru v newyorském kostele.",
-"fetched": "2026-12-04",
-"link": "http://www.beznot.com/",
+"description": "Vánoce jsou jedním z nejvýznamnějších křesťanských svátků. Se slavením Vánoc a s dobou adventní, která jim předchází, je spojeno množství místních či národních zvyklostí. Muzeum Karlova mostu tradičně a každoročně představuje vánoční tematickou výstavu.",
+"fetched": "2026-12-14",
+"link": "https://www.muzeumkarlovamostu.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/vzkriseni/": {
