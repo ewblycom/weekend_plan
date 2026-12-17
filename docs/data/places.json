@@ -213,7 +213,8 @@
    "url": "https://letnany.jumppark.cz/",
    "map": "JumpPark Letňany, Veselská 699, Praha",
    "site": "https://letnany.jumppark.cz/",
-   "manual": true
+   "manual": true,
+   "hours": "10:00–17:00"
   },
   {
    "name": "Jump Family Zličín",

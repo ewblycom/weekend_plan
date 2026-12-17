@@ -302,13 +302,6 @@
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
 },
-"https://prague.eu/cs/akce/do-it-better-festival/": {
-"booking": null,
-"description": "Od 10. do 16. prosince 2026 ožije pražská Galerie Mánes sedmidenním Do It Better Festivalem (DIB), který propojí současný design, umění, kreativitu, wellbeing a inspirativní setkávání. Pod jednou střechou se představí několik různých konceptů, mezi nimi tradiční vánoční Lemarket, Wellbeing Fest a výstava současné české malířky Lucie Jindrák Skřivánkové. Návštěvníci se mohou těšit na originální vánoční nákupy u lokálních značek a nezávislých designérů, umělecké instalace, kreativní workshopy, pohybové lekce, inspirativní diskuze, gastronomii i nové zážitky.",
-"fetched": "2026-12-16",
-"link": "https://www.dibfestival.cz/",
-"slots": []
-},
 "https://prague.eu/cs/akce/dobre-rano-s-findou/": {
 "booking": "https://zdjc.cz/cs/program/dobre-rano-s-findou/",
 "description": "Nekorektní komedie o hyperkorektnosti, v níž autor a režisér Jan Svěrák trefně komentuje témata dnešní společnosti a přitom otvírá dilemata, která rozčeří názory diváků.",
@@ -1013,13 +1006,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/kristalova-zahrada-3/": {
-"booking": null,
-"description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
-"fetched": "2026-12-16",
-"link": "https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace",
-"slots": []
-},
 "https://prague.eu/cs/akce/ladovy-vanoce-na-marianskem/": {
 "booking": null,
 "description": "Vánoční atmosféra se po roce vrací na Mariánské náměstí před Novou radnici. Dobročinné vánoční trhy nabídnou výrobky příspěvkových a neziskových organizací i chráněných dílen, které potěší originálními dárky, dekoracemi a řemeslnými výrobky. Letošní ročník se ponese v duchu oblíbených postaviček českých večerníčků a přinese návštěvníkům program pro malé i velké.",
@@ -1195,6 +1181,13 @@
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
 "fetched": "2026-12-10",
 "link": "https://www.meetfactory.cz",
+"slots": []
+},
+"https://prague.eu/cs/akce/nadilka-u-zvirat/": {
+"booking": null,
+"description": "Od 28. do 30. prosince se mohou návštěvníci těšit na netradiční podívanou, při které zvířata dostanou desítky neprodaných vánočních stromečků. Smrky a jedle jim poslouží jako chutné zpestření jídelníčku, zajímavá hračka nebo podnět k objevování a zábavě. Přijďte se podívat, jak si obyvatelé zoo s vánoční nadílkou poradí!",
+"fetched": "2026-12-17",
+"link": "https://www.zoopraha.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/nam-nam-narodil-se/": {
@@ -1533,6 +1526,13 @@
 "description": "Prožijte druhý svátek vánoční v atmosféře baziliky sv. Jakuba. Tradiční koncert Svatojakubské Vánoce nabídne výběr českých i evropských vánočních skladeb, pastorel a koled, které rozezní jeden z nejkrásnějších pražských chrámových prostor. Vedle sopránu, houslí a flétny zazní také majestátní zvuk největších pražských varhan v podání Ireny Chřibkové. Na programu jsou díla, která vytvoří slavnostní hudební mozaiku vrcholícího vánočního času.",
 "fetched": "2026-12-17",
 "link": "https://auditeorganum.cz/koncerty/svatojakubske-vanoce-26-12-2026-v-16-00-hodin/",
+"slots": []
+},
+"https://prague.eu/cs/akce/swing-into-the-new-year/": {
+"booking": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
+"description": "Nový rok v rytmu swingu! Jazzová zpěvačka Elena Sonenshine vás v pražském klubu Reduta Jazz Club provede večerem plným nestárnoucích swingových melodií a jazzových klasik. Společně se svým kvartetem nabídne výběr toho nejlepšího ze swingového repertoáru a jedinečnou hudební atmosféru.",
+"fetched": "2026-12-17",
+"link": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
 "slots": []
 },
 "https://prague.eu/cs/akce/terra-incognita/": {
