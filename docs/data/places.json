@@ -625,7 +625,8 @@
    "map": "Saunia, OC Westfield Chodov, Roztylská 2321/19, Praha 4",
    "site": "https://www.saunia.cz/westfield-chodov-praha/",
    "manual": true,
-   "hours": "09:00–23:00"
+   "hours": "09:00–23:00",
+   "image": "https://www.saunia.cz/og.png"
   },
   {
    "name": "Chillin — приватный wellness",
