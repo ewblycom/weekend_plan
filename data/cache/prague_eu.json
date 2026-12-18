@@ -893,13 +893,6 @@
 "link": "https://www.divadlopuk.cz/o-pejskovi-a-kocicce/",
 "slots": []
 },
-"https://prague.eu/cs/akce/justin-lavash/": {
-"booking": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
-"description": "V Čechách žijící britský fingerstyle kytarista — kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku. Album je bohatou směsí jemného šansonu a chytlavých rytmů, inspirované rozmanitou směsicí vlivů, jako jsou funk, hip hop, folk a francouzský šanson. Koncerty Lavashe jsou fascinující cestou napříč hudebními žánry a styly, dokonale provedené s vnímavými texty, procítěným hlasem a mistrovskou hrou na kytaru. Kromě skladeb z nového alba se můžeme těšit také na klasické písně z Lavashova repertoáru.",
-"fetched": "2026-12-18",
-"link": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
-"slots": []
-},
 "https://prague.eu/cs/akce/kabinet-zivota-vystava-soukrome-sbirky-oldricha-uttendorfskeho/": {
 "booking": null,
 "description": "Dějiny sběratelství v sobě skrývají řadu pokladů, zcela výjimečné místo v nich ale zaujímají takzvané kabinety kuriozit. Rozmanité sbírky nejen umění, ale i dalších cenností, historických i etnografických artefaktů nebo přírodnin budovali od renesance především zástupci šlechty, panovníci nebo zcestovalí a dobře situovaní měšťané. A právě kabinety kuriozit nevyhnutelně vytanou na mysli při setkání s obdivuhodnou sbírkou Oldřicha Uttendorfského. Mimořádná šíře témat, oborů, geografického původu i období vzniku může na první pohled budit zdání nahodilosti. Ve skutečnosti je ale odrazem hlubokého zájmu o lidský život. A skutečně, jakkoliv rozmanitá sbírka Oldřicha Uttendorfského je, jedno téma se neodbytně vrací: koloběh života. Jako bývalý porodník má majitel sbírky vcelku přirozeně zvláštní cit pro motivy odkazující ke zrození, ale i samotnému životu a jeho konečnosti. Návštěvníky výstavy proto zveme: vstupte do tohoto dechberoucího kabinetu života, odložte svá očekávání i zažité představy o umění a nechte se vést zvědavostí.",
@@ -1880,6 +1873,13 @@
 "link": "https://www.peskovka.cz/inscenace/898/vanocni-jarmark/7074",
 "slots": []
 },
+"https://prague.eu/cs/akce/vanocni-koncert-consortium-pragense-orchestra/": {
+"booking": "https://vstupenkaonline.cz/praha-20261225-vanocni-koncert/?fbclid=IwY2xjawWSAItleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9sJJoksJL7fbcYRyFsTlGyMgAxfWtIO9XciQUw5m8csGjovNp41zLGdt2jUQ_aem_t7h-gU2olYveB0sF_pUsVA",
+"description": "Nechte se unést kouzlem Vánoc v prostředí pražského Kostela U Salvátora! V pátek 25. prosince 2026 od 17:00 vás Consortium Pragense Orchestra společně se sopranistkou Štěpánkou Heřmánkovou a trumpetistou Miroslavem Laštovkou pozve na sváteční hudební cestu od barokních mistrů přes slavné světové melodie až po tradiční vánoční koledy.",
+"fetched": "2026-12-18",
+"link": "https://www.kostelusalvatora.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/vanocni-koncert-j-j-ryba-ceska-mse-vanocni-2/": {
 "booking": "https://goout.net/cs/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/szouuoy/",
 "description": "Rybova Česká mše vánoční patří k neodmyslitelným symbolům českých Vánoc. Ve vánočním čase zazní v Dvořákově síni Rudolfina v podání předních sólistů, Komorního sboru EN ARCHÉ, Smíšeného pěveckého sboru Česká píseň a Komorního orchestru Vladimíra Sommera pod taktovkou Vojtěcha Jouzy. Slavnostní program doplní také moravské vánoční pastorely, které společně s oblíbenou „Rybovkou“ navodí výjimečnou atmosféru adventního období.",
@@ -1899,6 +1899,13 @@
 "description": "Kostel U Salvátora rozezní vánoční a klasické melodie v podání členů Bohemian Symphony Orchestra Prague. Komorní koncert nabídne svátečně laděný, a přesto dokonale pestrý hudební mix. Nebudou v něm chybět tradiční vánoční skladby jako O Holy Night Adopha Adama nebo Gruberova Silent Night, kterou všichni znají pod názvem Tichá noc. Na své si přijdou také milovníci těch největších mistrů světové klasiky. Vivaldiho Čtvero ročních dob či Pachelbelův Kánon patří mezi nejznámější díla klasické hudby vůbec.",
 "fetched": "2026-12-17",
 "link": "https://www.kostelusalvatora.cz",
+"slots": []
+},
+"https://prague.eu/cs/akce/vanocni-koncert-s-ceskou-msi-vanocni-j-j-ryby/": {
+"booking": "https://goout.net/cs/listky/vanocni-koncert-s-ceskou-msi-vanocni-j-j-ryby/wimpb/",
+"description": "Vánoční atmosféra, slavnostní hudba a společné muzicírování – to vše nabídne tradiční vánoční koncert vokální skupiny VOSK, který se uskuteční 21. prosince 2026 v kostele U Salvátora v Praze. Hlavním bodem večera bude slavná Česká mše vánoční Jakuba Jana Ryby. Vedle mužské vokální skupiny VOSK vystoupí také dívčí komorní sbor Vokalion, Piccola orchestra pod vedením Marka Valáška a čtveřice sólistů. Program doplní výběr známých klasických skladeb i oblíbených vánočních melodií.",
+"fetched": "2026-12-18",
+"link": "https://www.vosk.or",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-koncert-v-kostele-sv-mikulase/": {
@@ -1930,38 +1937,6 @@
 "fetched": "2026-12-11",
 "link": "https://www.narodni-divadlo.cz/cs/predstaveni/vanocni-koncert-a7F9_LlJRy-Rjltm4cpe4g?t=2026-12-19-11-00",
 "slots": []
-},
-"https://prague.eu/cs/akce/vanocni-koncerty-ve-kostele-sv-martina-ve-zdi/": {
-"booking": null,
-"description": "Adventní a vánoční čas v kostele u Martina ve zdi tradičně rozezní cyklus svátečních koncertů. Přijďte se zastavit uprostřed předvánočního shonu a zaposlouchat se do hudby, která přináší ztišení, radost i atmosféru Vánoc v prostoru historického pražského chrámu.",
-"fetched": "2026-12-18",
-"link": "https://martinvezdi.e-cirkev.cz/koncerty-a-akce/koncerty/vanocni-koncerty-2026/",
-"slots": [
-{
-"date": "2026-12-12",
-"time": "17:00"
-},
-{
-"date": "2026-12-13",
-"time": "17:00"
-},
-{
-"date": "2026-12-19",
-"time": "17:00"
-},
-{
-"date": "2026-12-20",
-"time": "17:00"
-},
-{
-"date": "2026-12-25",
-"time": "17:00"
-},
-{
-"date": "2026-12-26",
-"time": "17:00"
-}
-]
 },
 "https://prague.eu/cs/akce/vanocni-pohadky-ve-vodarenske-vezi-letna/": {
 "booking": "https://vodarenskavezletna.cz/program/",
