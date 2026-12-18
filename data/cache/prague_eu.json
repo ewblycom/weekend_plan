@@ -68,7 +68,7 @@
 "https://prague.eu/cs/akce/alena-kotzmannova-magnetic-trip/": {
 "booking": null,
 "description": "Výstavní projekt Magnetic Trip Aleny Kotzmannové, který vzniká ve spolupráci s kurátorem Pavlem Kubesou přímo pro prostor Galerie NoD, přináší autorskou uměleckou sondu do magnetického dění uvnitř Země.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.nod.roxy.cz",
 "slots": []
 },
@@ -118,7 +118,7 @@
 "https://prague.eu/cs/akce/betlemske-svetlo/": {
 "booking": null,
 "description": "Plamínek Betlémského světla je již desítky let vnímán jako symbol Vánoc, vzájemné solidarity, přátelství, klidu a míru. Do České republiky putuje z Betléma přes Rakousko a jeho tradiční distribuci zajišťují skauti, kteří jej následně rozvážejí do stovek měst a obcí po celé zemi. Letos se o šíření Betlémského světla postarají již 37. rokem. Pražané si budou moci odnést plamínek domů z vybraných kostelů, veřejných institucí i dalších míst ve městě, kde jej budou rozdávat skauti a dobrovolníci.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.betlemskesvetlo.cz/rozvoz-a-mistni-akce/",
 "slots": []
 },
@@ -178,13 +178,6 @@
 "description": "V rámci kulturního programu na vánočních trzích na Staroměstském náměstí každoročně probíhá na Štědrý den koncert České mše vánoční „Hej mistře!“ od Jakuba Jana Ryby. Účinkují smíšený pěvecký sbor Vox Pragae, orchestr Praga Sinfonietta a sólisté.",
 "fetched": "2026-12-14",
 "link": null,
-"slots": []
-},
-"https://prague.eu/cs/akce/ceska-mse-vanocni-v-katedrale-sv-vita/": {
-"booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/ceska-mse-vanocni-jakuba-jana-ryby-13925",
-"description": "Tradiční koncertní provedení České mše vánoční od Jakuba Jana Ryby zazní ve svatovítské katedrále.",
-"fetched": "2026-12-10",
-"link": "https://www.hrad.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/chance-liga-zapasy-ac-sparta-praha/": {
@@ -298,7 +291,7 @@
 "https://prague.eu/cs/akce/design-pro-vaclava-havla/": {
 "booking": null,
 "description": "Jakou roli může hrát design v životě prezidenta, nebo dokonce v životě celé země? Výstava Design pro Václava Havla, která vznikla u příležitosti nedožitých 90. narozenin prezidenta Václava Havla, představuje první polistopadovou hlavu státu prostřednictvím předmětů, kterými se obklopoval a které vznikaly pro Pražský hrad během jeho prezidentství.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
 },
@@ -325,14 +318,14 @@
 "https://prague.eu/cs/akce/duhovy-silvestr-disco-royale/": {
 "booking": null,
 "description": "Přivítejte rok 2027 ve stylu Studia 54 — čeká vás noc plná flitrů, divokého tance, zlaté éry disca, nespoutané zabavy a queer safe space. Přeneste se na jednu noc do konce 70. let v New Yorku. Do místa, kde se potkávaly legendy, šampaňské teklo proudem a noc nikdy nekončila. Legendární Studio 54 ožívá v luxusních prostorách sálu Empire Hall v srdci Slovanského domu — tentokrát v ještě zářivější a duhové edici Disco Royale.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.praguepride.com/silvestr/",
 "slots": []
 },
 "https://prague.eu/cs/akce/dvojice-karolina-rossi-a-janek-rous/": {
 "booking": null,
 "description": "Série komorních výstav Dvojice tematizuje partnerské soužití dvou aktivních umělců. Pátá výstava tohoto cyklu přivádí do ateliéru Věry a Vladimíra Janouškových Karolínu Rossí a Janka Rouse. Vedle odkazu Janouškových se poprvé představuje umělecký pár, jehož práce stojí na zcela odlišných prostředcích. Karolína Rossí je vizuální umělkyně, která vytváří především obrazy, které občas přecházejí do objektů. Janek Rous se pohybuje na pomezí performance, videa a práce se zvukem. Právě tato rozdílnost možná vysvětluje, proč spolu vystavují teprve poprvé.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.nvvj.cz",
 "slots": []
 },
@@ -769,7 +762,7 @@
 "https://prague.eu/cs/akce/hej-mistre-autenticka-ceska-mse-vanocni/": {
 "booking": "https://www.smsticket.cz/nakup/krok-1-vyber/77907-hej-mistre-autenticka-ceska-mse-vanocni-kostel-panny-marie-snezne-praha",
 "description": "Jak zněla nejslavnější česká vánoční mše v době svého vzniku? Přijďte si vyslechnout Českou mši vánoční „Hej, mistře“ Jakuba Jana Ryby v autentickém provedení na dobové nástroje v nádherném prostředí kostela Panny Marie Sněžné v srdci adventní Prahy.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.ebcz.eu/",
 "slots": []
 },
@@ -806,7 +799,7 @@
 "https://prague.eu/cs/akce/hospodyne-umelkyne-milenka-tridy-superlux/": {
 "booking": null,
 "description": "Výstava se prostřednictvím historického materiálu zaměřuje na představy o roli žen v rodině, práci i společnosti. Ukazuje proměnu takových představ v závislosti na dobových společenských normách a kulturních očekáváních a zároveň otevírá otázku, nakolik tyto stereotypy ovlivňují naše dnešní životy.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.vipergallery.org/cs",
 "slots": []
 },
@@ -815,13 +808,6 @@
 "description": "Podle Lucretia se podoby věcí mohou potkat ve vzduchu. Z povrchů těles se uvolňují jemné obrazy, putují prostorem a někdy se spojují do forem, které jako celek nemají předlohu ve skutečnosti. Výstava How It Feels to Take Shape rozvíjí právě tuto představu podob, které nejsou pevně připoutané ke svým zdrojům, ale mohou vstupovat do nových spojení. Obrys těla se prolíná s krajinou, organická forma připomíná architekturu a známé fragmenty se skládají do útvarů, které nelze jednoznačně pojmenovat.",
 "fetched": "2026-12-11",
 "link": "https://www.galerieubetlemskekaple.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/hruba-hudba/": {
-"booking": "https://kultura.mlp.cz/mkp/standard/Hall/Index/12948/IYiF_plu_Tw2SV4_rov__xcodex_AGA1gFbU4whJ6rMSagIoI1AZyyT3pDPx4FUsvQ__?",
-"description": "Hrubá Hudba přináší hudební setkání moravského folkloru s elektronikou, nu-jazzem, hip hopem i rockovou energií. Na pódiu se potkávají Jiří Hradil, Horňácká muzika Petra Mičky a Lesní zvěř, kteří vytvářejí originální zvukový dialog mezi tradicí a současností. Čeká vás výjimečný koncertní zážitek, který boří žánrové hranice a nabízí jedinečnou atmosféru, jaká na české hudební scéně nemá obdoby.",
-"fetched": "2026-12-10",
-"link": "https://www.mlp.cz/cz/akce/hruba-hudba/11881",
 "slots": []
 },
 "https://prague.eu/cs/akce/infinite-frontiers/": {
@@ -869,7 +855,7 @@
 "https://prague.eu/cs/akce/jakub-jan-ryba-ceska-mse-vanocni/": {
 "booking": "https://goout.net/cs/zizkovska-filharmonie-j-j-ryba-ceska-mse-vanocni/szyixny/",
 "description": "Oblíbená Rybovka v provedení pěveckých sborů Post Scriptum a del Coro. Nástrojů se ujme Žižkovská filharmonie pod vedením Václava Kerbera.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://atriumzizkov.cz/predstaveni/hudba/zizkovska-filharmonie-j-j-ryba-ceska-mse-vanocni/19-12-26-v-18-00/?_gl=1*109lf54*_up*MQ..*_ga*MTA0ODgyMDgwNC4xNzkzOTY1Nzcz*_ga_54EEZR8JJ5*czE3OTM5NjU3NzEkbzEkZzEkdDE3OTM5NjU4MjAkajExJGwwJGgw",
 "slots": []
 },
@@ -905,6 +891,13 @@
 "description": "To bylo tenkrát, když pejsek a kočička spolu hospodařili a chtěli všechno dělat tak, jak to dělají velcí lidé. Ale oni to vždycky tak neuměli …",
 "fetched": "2026-12-17",
 "link": "https://www.divadlopuk.cz/o-pejskovi-a-kocicce/",
+"slots": []
+},
+"https://prague.eu/cs/akce/justin-lavash/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
+"description": "V Čechách žijící britský fingerstyle kytarista — kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku. Album je bohatou směsí jemného šansonu a chytlavých rytmů, inspirované rozmanitou směsicí vlivů, jako jsou funk, hip hop, folk a francouzský šanson. Koncerty Lavashe jsou fascinující cestou napříč hudebními žánry a styly, dokonale provedené s vnímavými texty, procítěným hlasem a mistrovskou hrou na kytaru. Kromě skladeb z nového alba se můžeme těšit také na klasické písně z Lavashova repertoáru.",
+"fetched": "2026-12-18",
+"link": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
 "slots": []
 },
 "https://prague.eu/cs/akce/kabinet-zivota-vystava-soukrome-sbirky-oldricha-uttendorfskeho/": {
@@ -943,7 +936,7 @@
 "https://prague.eu/cs/akce/komentovana-krmeni/": {
 "booking": "https://www.zoopraha.cz/navsteva/program/komentovana-krmeni-cviceni",
 "description": "Nahlédněte do zákulisí chovu zvířat a zjistěte, jak probíhá jejich krmení a trénink. Během komentovaných krmení a cvičení se od chovatelů dozvíte zajímavosti o chování zvířat, jejich potravě i péči, kterou jim Zoo Praha věnuje. Ideální příležitost zažít zvířata zblízka a odnést si spoustu nových poznatků.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.zoopraha.cz",
 "slots": []
 },
@@ -1179,7 +1172,7 @@
 "https://prague.eu/cs/akce/my-dear-ada/": {
 "booking": null,
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.meetfactory.cz",
 "slots": []
 },
@@ -1270,7 +1263,7 @@
 "https://prague.eu/cs/akce/plavby-do-betlema/": {
 "booking": "https://www.plavbydobetlema.com/event-details/plavby-do-betlema-3",
 "description": "Vydejte se na netradiční adventní plavbu po Čertovce a nechte se vtáhnout do kouzelné atmosféry vánočního příběhu o cestě do Betléma. Během třicetiminutové večerní plavby lodí vás čeká hrané ztvárnění biblického příběhu s andělem, pastýři, Třemi králi i Svatou rodinou. Součástí programu je také návštěva výstavy betlémů v Muzeu Karlova mostu, díky které si vánoční atmosféru užijí malí i velcí návštěvníci. Lodě vyplouvají z podzemního přístaviště Judita na Křižovnickém náměstí v Praze 1 dne 21. prosince od 17 hodin. ​",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.plavbydobetlema.com/",
 "slots": []
 },
@@ -1421,14 +1414,14 @@
 "https://prague.eu/cs/akce/silvestr-na-staromestskem-namesti/": {
 "booking": null,
 "description": "Návštěvníky Staroměstského náměstí čeká oslava konce roku v rytmu různých hudebních žánrů. Sedmihodinová show začne odpolední oslavou konce roku pro nejmenší a následovat bude hudební maraton ve velkém stylu.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": null,
 "slots": []
 },
 "https://prague.eu/cs/akce/silvestrovske-derby/": {
 "booking": "https://www.ticketportal.cz/event/40-SILVESTROVSKE-DERBY-INTERNACIONALU",
 "description": "Silvestrovské derby pražských „S“ uzavírá tradičně fotbalový rok v Česku. Na stadionu se 31. prosince od 11 hodin nejprve utkají veteráni v již 23. vzájemném derby, na které naváže jubilejní 40. zápas internacionálů. V obou duelech nastoupí bývalí hráči dvou nejslavnějších českých klubů, SK Slavia Praha a AC Sparta Praha. Tradice Silvestrovského derby sahá až do roku 1986 a každoročně přináší setkání fotbalových legend, které symbolicky uzavírá sportovní dění uplynulého roku.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.silvestrovskederby.cz/vstupenky",
 "slots": []
 },
@@ -1554,25 +1547,12 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/tomas-netopil-jean-rondeau/": {
-"booking": "https://fok.cz/netopil-rondeau",
-"description": "Večer ve znamení barokní elegance, cembalové virtuozity a adventní atmosféry. Šéfdirigent Pražských symfoniků zve do Smetanovy síně na program, který vzdává hold hudbě inspirované barokem. Sólistou večera bude charismatický francouzský cembalista Jean Rondeau, jeden z nejvýraznějších hudebníků své generace. Adventní koncert rozezní andělský hlahol chórů i očekávání blížících se Vánoc.",
-"fetched": "2026-12-10",
-"link": "https://fok.cz/netopil-rondeau",
-"slots": [
-{
-"date": "2026-12-16",
-"time": "10:00"
-},
-{
-"date": "2026-12-16",
-"time": "19:30"
-},
-{
-"date": "2026-12-17",
-"time": "19:30"
-}
-]
+"https://prague.eu/cs/akce/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa/": {
+"booking": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
+"description": "Pan L. A. Davison, původem z Oklahomy, kde získal hudební vzdělání je nejen skvělý zpěvák, ale též omračující showman. Do Reduty tentokrát přijde se svým zbrusu novým projektem, na kterém se podílí celá řada nejlepších českých hudebníků. Uslyšíte legendy soulu a jazzu, od Raye Charlese po Jamese Browna, v neotřelých aranžích a skvělém provedení.",
+"fetched": "2026-12-18",
+"link": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
+"slots": []
 },
 "https://prague.eu/cs/akce/trhy-na-jiraku/": {
 "booking": null,
@@ -1719,7 +1699,7 @@
 "https://prague.eu/cs/akce/vanoce-na-vinici/": {
 "booking": null,
 "description": "Akce Vánoce na vinici zve o víkendech do vyhřívaného stanu na sklenku svařeného vína či punče, k procházkám mezi vinicemi i k obdivování výhledů na adventně rozzářenou Prahu.",
-"fetched": "2026-12-10",
+"fetched": "2026-12-18",
 "link": "https://www.villarichter.cz/silvestr-na-vinici/",
 "slots": []
 },
@@ -1950,6 +1930,38 @@
 "fetched": "2026-12-11",
 "link": "https://www.narodni-divadlo.cz/cs/predstaveni/vanocni-koncert-a7F9_LlJRy-Rjltm4cpe4g?t=2026-12-19-11-00",
 "slots": []
+},
+"https://prague.eu/cs/akce/vanocni-koncerty-ve-kostele-sv-martina-ve-zdi/": {
+"booking": null,
+"description": "Adventní a vánoční čas v kostele u Martina ve zdi tradičně rozezní cyklus svátečních koncertů. Přijďte se zastavit uprostřed předvánočního shonu a zaposlouchat se do hudby, která přináší ztišení, radost i atmosféru Vánoc v prostoru historického pražského chrámu.",
+"fetched": "2026-12-18",
+"link": "https://martinvezdi.e-cirkev.cz/koncerty-a-akce/koncerty/vanocni-koncerty-2026/",
+"slots": [
+{
+"date": "2026-12-12",
+"time": "17:00"
+},
+{
+"date": "2026-12-13",
+"time": "17:00"
+},
+{
+"date": "2026-12-19",
+"time": "17:00"
+},
+{
+"date": "2026-12-20",
+"time": "17:00"
+},
+{
+"date": "2026-12-25",
+"time": "17:00"
+},
+{
+"date": "2026-12-26",
+"time": "17:00"
+}
+]
 },
 "https://prague.eu/cs/akce/vanocni-pohadky-ve-vodarenske-vezi-letna/": {
 "booking": "https://vodarenskavezletna.cz/program/",
