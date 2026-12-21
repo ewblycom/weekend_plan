@@ -15,13 +15,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/621503/": {
-"booking": null,
-"description": "Dcery povodně jsou vizuálně i tematicky vrstevnatým filmovým dílem, které propojuje intimní rodinný příběh s mytologií a ekologicko-politickým komentářem.    V centru vyprávění stojí tři generace žen – dcera, matka a babička – jejichž dialogy a vzpomínky se prolínají s polofiktivními televizními reportážemi o povodních, archivními záběry divoké vody a animovanými sekvencemi o vodních bytostech.",
-"fetched": "2026-12-16",
-"link": "https://www.fotografgallery.cz",
-"slots": []
-},
 "https://prague.eu/cs/akce/adventni-trhy-na-jiraku/": {
 "booking": null,
 "description": "Vánoční trhy před kostelem Nejsvětějšího Srdce Páně nabídnou tradiční adventní stánky s dárky, řemeslnými výrobky, vánočními dekoracemi, horkými nápoji a svátečními specialitami. Sváteční atmosféru vytvoří slavnostně rozsvícený vánoční strom, oblíbená Srdíčková lípa a bohatý kulturní program plný koncertů, pohádek, vystoupení dětí i dalších adventních překvapení.",
@@ -642,13 +635,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/historia-naturalis/": {
-"booking": null,
-"description": "Jak se v průběhu staletí proměňoval pohled člověka na svět rostlin a zvířat? Výstava Historia naturalis v Galerii Klementinum vás provede staletími přírodovědného poznání prostřednictvím vzácných rukopisů, inkunábulí a starých tisků z 15.–18. století, které uchovává Národní knihovna ČR. Výstava je rozdělena do tematických celků, které sledují jednotlivé oblasti přírodovědného poznání – botaniku, zoologii, mykologii, entomologii či pomologii – a zároveň ukazuje, jak se jejich vnímání a popis v průběhu času proměňovaly.",
-"fetched": "2026-12-08",
-"link": "https://www.nkp.cz",
-"slots": []
-},
 "https://prague.eu/cs/akce/hnusny-ceskoslovensky-brutalismus-1960-1989/": {
 "booking": null,
 "description": "Brutalistická architektura a design od 60. do 80. let 20. století zanechaly v pražských ulicích nesmazatelnou stopu. Mnoho z těchto stop však v posledních letech nenávratně mizí. Výstava v Design Museu Prague tyto fragmenty zachraňuje a vypráví jejich příběh dříve, než se promění v prach.  Součástí výstavy je například Fantom Transgasu, vzácný dekorativní prvek ze schodiště legendárního komplexu Transgasu, který byl zbourán v roce 2019. Dnes je to jeden z mála dochovaných fragmentů budovy, která definovala pražský brutalismus. K vidění bude i unikátní betonové křeslo navržené Olbramem Zoubkem z 70. let 20. století pro dnes již neexistující kavárnu U Zlatého hada.",
@@ -992,6 +978,13 @@
 "link": "https://www.otuzilci-praha.cz/cz/",
 "slots": []
 },
+"https://prague.eu/cs/akce/mikulas-medek-jan-koblasa-zakazu-navzdory/": {
+"booking": null,
+"description": "Výstava Zákazu navzdory přibližuje prostřednictvím snímků Jiřího Hampla a děl Mikuláše Medka a Jana Koblasy z let 1959–1963 jejich legendární expozici uskutečněnou v srpnu roku 1963 v Teplicích – v zámecké jízdárně, v tehdejší výstavní síni Klementa Gottwalda. Ve vývoji československého moderního umění poválečné doby představovala mimořádnou a zlomovou událost. Nebývalou už proto, že se přes předchozí zákazy nečekaně konala, a to díky štěstěně tzv. milostivého léta, které zásluhou Čestmíra Císaře, tajemníka ÚV KSČ s odpovědností za oblast masmédií, školství, kultury i mezinárodních vztahů, rozvolnilo od dubna do poloviny září 1963 ideologická nařízení státu. Poprvé se tak umělcům podařilo představit široké veřejnosti existenciálně zaměřené abstraktní práce stíhané výhrůžkami komunistického režimu. Velkolepou, myšlenkově koncentrovanou instalací obrazů a soch s odvahou ťali spolu s kurátory Věrou Linhartovou a Františkem Šmejkalem do opatrnosti a licoměrnosti zdejších uměleckých poměrů; málokdo si ji proto nechal ujít.",
+"fetched": "2026-12-21",
+"link": "https://www.museumkampa.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/milan-kunc-pop-renaissance/": {
 "booking": null,
 "description": "Milan Kunc patří k výrazným osobnostem umění druhé půlky dvacátého století, jehož dílo je zastoupeno v řadě významných veřejných i soukromých sbírek po celém světě. Již od sedmdesátých let rozvíjí osobitý vizuální jazyk, v němž se prolíná popkulturní estetika, ironie, surrealistická imaginace i citlivá reflexe společenských proměn.  Malba, socha, instalace i performance se v jeho tvorbě stávají prostředkem k pozorování světa, ve kterém se každodennost setkává s absurditou, humor s kritikou a osobní zkušenost s kolektivní pamětí. Kunc propojuje symboly Východu i Západu, vysoké i populární kultury, aniž by je hierarchizoval. Právě tato schopnost spojovat zdánlivě neslučitelné světy činí jeho dílo mimořádně aktuálním i v dnešním geopolitickém a společenském kontextu.",
@@ -1193,6 +1186,13 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/radka-a-vlastimil-vodakovi-mishmash/": {
+"booking": null,
+"description": "Galerie U lávky zve na výstavu Mishmash, výběr z různorodé tvorby dvojice textilních výtvarníků.  Hlavní slovo zde mají unikátní autorské techniky: vazebné tapiserie, šité obrazy, hračky i prostorová socha Na hraně, tkaná z hliníkových drátů a barevné drátěné paličkované krajky. Důstojným doplňkem výstavy jsou fotografie dalších autorských hliníkových tkanin a padesát společných PF linorytových grafik.  Radka Vodáková-Šrotová a Vlastimil Vodák výrazně obohatili české textilní výtvarnictví díky svým originálním autorským technikám a odvaze posouvat hranice tradičního řemesla.",
+"fetched": "2026-12-21",
+"link": "https://www.mctroja.cz/galerie-u-lavky/",
+"slots": []
+},
 "https://prague.eu/cs/akce/rozlevani-stedrovecerni-rybi-polevky/": {
 "booking": null,
 "description": "Štědrý den na Staroměstském náměstí se ponese ve znamení tradičních vánočních chutí a sváteční atmosféry. Pražský primátor se svým týmem zde od 11 hodin nabídne návštěvníkům oblíbenou rybí polévku, připravenou podle originálního receptu s kapkou koňaku a karamelem. Pro potřebné, kolemjdoucí i návštěvníky vánočních trhů bude připraveno 2 000 porcí. Přijďte si vychutnat jednu z oblíbených pražských štědrodenních tradic!",
@@ -1322,13 +1322,6 @@
 "time": "16:30"
 }
 ]
-},
-"https://prague.eu/cs/akce/stana-francu-rytmus-stani/": {
-"booking": null,
-"description": "Cyklus obrazů otevírá prostor mezi pohybem a zastavením, mezi soustředěním na okolní svět a návratem k sobě. Vrstvené kresby na průsvitném plátně zachycují zkušenost setrvání, proměny a hledání nového rytmu v době neustálého pohybu.     Výstavu můžete navštívit během otevírací doby kulturního centra. Děje se toho ale u nás spousta, včetně akcí soukromého rázu. Pokud tedy chcete mít jistotu, že bude výstava přístupná v čase, kdy k nám plánujete vyrazit, napište nám na instagramu, e-mailem nebo rovnou zavolejte.",
-"fetched": "2026-12-16",
-"link": null,
-"slots": []
 },
 "https://prague.eu/cs/akce/stedry-den-v-zoo/": {
 "booking": null,
@@ -1808,6 +1801,13 @@
 "description": "V adventních týdnech a o vánočních svátcích proběhne v Botanické zahradě Přírodovědecké fakulty UK Vánoční výstava. Ocitnete se ve světě našich předků. Okouzlí vás stovky ozdob vycházejících z lidových tradic. Oživíte staré zvyky nerozlučně spjaté s vánočními svátky. Uvidíte ozdoby z rozličných materiálů, nápadité dekorace, betlémy v různém provedení, figurky s vánoční a mikulášskou tematikou, pohádkové postavičky a spoustu dalších krásných a rozmanitých výtvarných počinů. Nebude chybět ani bohatý doprovodný program, v němž si přijdou na své děti i hraví a tvořiví dospělí.",
 "fetched": "2026-12-20",
 "link": "https://www.bz-uk.cz",
+"slots": []
+},
+"https://prague.eu/cs/akce/vojtech-pisarik-magika-tvare/": {
+"booking": null,
+"description": "Laterna magika, světově proslulý český divadelní vynález, představuje pro fotografa technickou i estetickou výzvu: jak zachytit na políčko kinofilmu světelné kontrasty a prolínání filmové projekce s baletní a divadelní akcí?",
+"fetched": "2026-12-21",
+"link": "https://www.lgp.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/vystava-betlemu-2026/": {
