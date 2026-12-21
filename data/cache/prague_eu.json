@@ -22,42 +22,6 @@
 "link": "https://www.fotografgallery.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/adventni-hudebni-vystoupeni-hudby-hradni-straze/": {
-"booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/adventni-hudebni-vystoupeni-13916",
-"description": "Adventní neděle na Pražském hradě rozezní vánoční koledy. Zastavte se každou adventní neděli ve 14 hodin u Zlaté brány katedrály sv. Víta na třetím nádvoří a užijte si půlhodinový koncert členů Hudby hradní stráže. Těšit se můžete na výběr oblíbených českých i světových koled, které navodí pravou sváteční atmosféru v jedinečném prostředí Pražského hradu.",
-"fetched": "2026-12-14",
-"link": "https://www.hrad.cz",
-"slots": [
-{
-"date": "2026-12-06",
-"time": "14:00"
-},
-{
-"date": "2026-12-13",
-"time": "14:00"
-},
-{
-"date": "2026-12-20",
-"time": "14:00"
-}
-]
-},
-"https://prague.eu/cs/akce/adventni-koncert-2/": {
-"booking": null,
-"description": "Tradiční adventní koncerty v historické budově Národního divadla každoročně patří do předvánoční kulturní sezóny v Praze. V podání Orchestru Národního divadla a Kühnova dětského sboru zazní oblíbená hudba vánoční doby v čele s Českou mší vánoční Jakuba Jana Ryby, která je neodmyslitelnou součástí českých Vánoc.",
-"fetched": "2026-12-14",
-"link": "https://www.sons.cz/vodicipsi",
-"slots": [
-{
-"date": "2026-12-13",
-"time": "11:00"
-},
-{
-"date": "2026-12-20",
-"time": "11:00"
-}
-]
-},
 "https://prague.eu/cs/akce/adventni-trhy-na-jiraku/": {
 "booking": null,
 "description": "Vánoční trhy před kostelem Nejsvětějšího Srdce Páně nabídnou tradiční adventní stánky s dárky, řemeslnými výrobky, vánočními dekoracemi, horkými nápoji a svátečními specialitami. Sváteční atmosféru vytvoří slavnostně rozsvícený vánoční strom, oblíbená Srdíčková lípa a bohatý kulturní program plný koncertů, pohádek, vystoupení dětí i dalších adventních překvapení.",
@@ -114,6 +78,38 @@
 "fetched": "2026-12-17",
 "link": "https://etcgalerie.cz",
 "slots": []
+},
+"https://prague.eu/cs/akce/basic-quartet/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Jazz Republic zve na večer s The Basic Quartet, jazzovým uskupením vedeným basovým virtuosem Filipem Spáleným, které patří k výrazným formacím české jazzové scény. Kapela složená z vynikajících profesionálních hudebníků nabídne publiku večer plný živé energie a jazzových standardů.",
+"fetched": "2026-12-21",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-11-07",
+"time": "20:00"
+},
+{
+"date": "2026-11-18",
+"time": "20:00"
+},
+{
+"date": "2026-11-25",
+"time": "20:00"
+},
+{
+"date": "2026-12-11",
+"time": "20:00"
+},
+{
+"date": "2026-12-13",
+"time": "20:00"
+},
+{
+"date": "2026-12-30",
+"time": "20:00"
+}
+]
 },
 "https://prague.eu/cs/akce/betlemske-svetlo/": {
 "booking": null,
@@ -234,6 +230,50 @@
 "fetched": "2026-12-14",
 "link": "https://www.jazzdock.cz/cs/koncert/charlie-slavik-revue-15",
 "slots": []
+},
+"https://prague.eu/cs/akce/come-together-in-jazz-a-beatles-tribute/": {
+"booking": "https://www.redutajazzclub.cz/artists-cs/the-beatles-groove-a-jazz-tribute",
+"description": "Večer plný jazzového podání oblíbených klasických skladeb Beatles.",
+"fetched": "2026-12-21",
+"link": "https://www.redutajazzclub.cz/artists-cs/the-beatles-groove-a-jazz-tribute",
+"slots": [
+{
+"date": "2026-07-18",
+"time": "21:15"
+},
+{
+"date": "2026-07-25",
+"time": "21:15"
+},
+{
+"date": "2026-09-05",
+"time": "21:15"
+},
+{
+"date": "2026-10-17",
+"time": "21:15"
+},
+{
+"date": "2026-10-31",
+"time": "21:15"
+},
+{
+"date": "2026-11-06",
+"time": "21:15"
+},
+{
+"date": "2026-11-27",
+"time": "21:15"
+},
+{
+"date": "2026-12-22",
+"time": "21:15"
+},
+{
+"date": "2026-12-27",
+"time": "21:15"
+}
+]
 },
 "https://prague.eu/cs/akce/continuum/": {
 "booking": null,
@@ -413,186 +453,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/farmarske-trhy-na-kulataku/": {
-"booking": null,
-"description": "Farmářský trh Kulaťák patří k největším pravidelným trhům v Praze a dlouhodobě nabízí kvalitní produkty od českých farmářů a výrobců. Od začátku března vždy v sobotu proměňuje Vítězné náměstí v příjemné místo plné sezónních chutí a sousedské atmosféry. Každý týden zde pořídíte čerstvé ovoce a zeleninu, pečivo, maso, ryby, sýry, květiny i další produkty s jasným původem, doplněné o pestrý street food a vybrané zahraniční delikatesy.",
-"fetched": "2026-12-16",
-"link": "https://www.farmarske-trhy.cz",
-"slots": [
-{
-"date": "2026-09-05",
-"time": "08:00"
-},
-{
-"date": "2026-09-12",
-"time": "08:00"
-},
-{
-"date": "2026-09-19",
-"time": "08:00"
-},
-{
-"date": "2026-09-26",
-"time": "08:00"
-},
-{
-"date": "2026-10-03",
-"time": "08:00"
-},
-{
-"date": "2026-10-10",
-"time": "08:00"
-},
-{
-"date": "2026-10-17",
-"time": "08:00"
-},
-{
-"date": "2026-10-24",
-"time": "08:00"
-},
-{
-"date": "2026-10-31",
-"time": "08:00"
-},
-{
-"date": "2026-11-03",
-"time": "08:00"
-},
-{
-"date": "2026-11-14",
-"time": "08:00"
-},
-{
-"date": "2026-11-21",
-"time": "08:00"
-},
-{
-"date": "2026-11-28",
-"time": "08:00"
-},
-{
-"date": "2026-12-05",
-"time": "08:00"
-},
-{
-"date": "2026-12-12",
-"time": "08:00"
-},
-{
-"date": "2026-12-19",
-"time": "08:00"
-}
-]
-},
-"https://prague.eu/cs/akce/farmarske-trhy-naplavka/": {
-"booking": null,
-"description": "Každou sobotu ožívá náplavka na břehu Vltavy jedním z největších farmářských trhů v republice, kde více než devadesát stánků nabízí čerstvé produkty od prověřených pěstitelů, chovatelů a výrobců. K pohodové sobotě patří bohatá gastronomie, kvalitní káva a živá hudba, které spolu s výhledem na Pražský hrad vytvářejí jedinečnou tržní atmosféru.",
-"fetched": "2026-12-16",
-"link": "https://www.farmarsketrziste.cz",
-"slots": [
-{
-"date": "2026-07-04",
-"time": "08:00"
-},
-{
-"date": "2026-07-11",
-"time": "08:00"
-},
-{
-"date": "2026-07-18",
-"time": "08:00"
-},
-{
-"date": "2026-07-25",
-"time": "08:00"
-},
-{
-"date": "2026-08-01",
-"time": "08:00"
-},
-{
-"date": "2026-08-08",
-"time": "00:00"
-},
-{
-"date": "2026-08-15",
-"time": "08:00"
-},
-{
-"date": "2026-08-22",
-"time": "08:00"
-},
-{
-"date": "2026-08-29",
-"time": "08:00"
-},
-{
-"date": "2026-09-05",
-"time": "08:00"
-},
-{
-"date": "2026-09-12",
-"time": "08:00"
-},
-{
-"date": "2026-09-19",
-"time": "08:00"
-},
-{
-"date": "2026-09-26",
-"time": "08:00"
-},
-{
-"date": "2026-10-03",
-"time": "08:00"
-},
-{
-"date": "2026-10-10",
-"time": "08:00"
-},
-{
-"date": "2026-10-17",
-"time": "08:00"
-},
-{
-"date": "2026-10-24",
-"time": "08:00"
-},
-{
-"date": "2026-10-31",
-"time": "08:00"
-},
-{
-"date": "2026-11-07",
-"time": "08:00"
-},
-{
-"date": "2026-11-14",
-"time": "08:00"
-},
-{
-"date": "2026-11-21",
-"time": "08:00"
-},
-{
-"date": "2026-11-28",
-"time": "08:00"
-},
-{
-"date": "2026-12-05",
-"time": "08:00"
-},
-{
-"date": "2026-12-12",
-"time": "08:00"
-},
-{
-"date": "2026-12-19",
-"time": "08:00"
-}
-]
-},
 "https://prague.eu/cs/akce/farmarsky-trh-hermanak/": {
 "booking": null,
 "description": "Na trhu na Řezáčově náměstí můžete nakupovat udržitelně do proutěných košíků a po zvážení odnášet v papírových nebo vlastních obalech. Nakoupíte zde kvalitní a čerstvé potraviny podle sezóny přímo od farmářů, v bio i ne-bio kvalitě, řezané byliny, houby, koření, cukrovinky, mošty, med, oleje, pečivo a chléb, domácí vajíčka od slepic s výběhem, nakládanou zeleninu, květiny, víno, pivo, různé lahůdky. Můžete se tu najíst, napít a dát si dát kávu. Sympatické je umístění trhu pod stromy, které i v letních měsících dávají příjemný stín.",
@@ -752,18 +612,18 @@
 "link": "https://www.ethera.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/frank-sinatra-friends-live-show/": {
+"booking": "https://www.ticketportal.cz/event/FRANK-SINATRA-FRIENDS",
+"description": "Dopřejte si návrat do zlaté éry Las Vegas. Frank Sinatra & Friends Live Show přiváží 29. prosince do pražského O2 universa večer plný nestárnoucích hitů, noblesy a šarmu legendárního Rat Packu. V podání světově oceňovaného tria Stephena Triffitta, Marka Adamse a George Daniela Longa zazní skladby, které změnily historii populární hudby.",
+"fetched": "2026-12-21",
+"link": "https://www.o2universum.cz/events/frank-sinatra-friends-live-show-from-las-vegas/?lang=cs",
+"slots": []
+},
 "https://prague.eu/cs/akce/havel-alive/": {
 "booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/havel-alive-13823#from-list",
 "description": "Havel ALIVE! je multižánrový festival pořádaný Pražským hradem u příležitosti nedožitých 90. narozenin Václava Havla. Od října 2026 do ledna 2027 připomene osobnost bývalého prezidenta, dramatika a myslitele prostřednictvím koncertů, filmových projekcí, debat, výstav, komentovaných vycházek i dalších kulturních a společenských setkání. Program nahlíží na Havlův odkaz jako na stále aktuální inspiraci pro současnost a zve k zamyšlení nad hodnotami svobody, občanské odpovědnosti a otevřeného dialogu. Festival se uskuteční v prostorách Pražského hradu i na zámku v Lánech.",
 "fetched": "2026-12-16",
 "link": "https://www.hrad.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/hej-mistre-autenticka-ceska-mse-vanocni/": {
-"booking": "https://www.smsticket.cz/nakup/krok-1-vyber/77907-hej-mistre-autenticka-ceska-mse-vanocni-kostel-panny-marie-snezne-praha",
-"description": "Jak zněla nejslavnější česká vánoční mše v době svého vzniku? Přijďte si vyslechnout Českou mši vánoční „Hej, mistře“ Jakuba Jana Ryby v autentickém provedení na dobové nástroje v nádherném prostředí kostela Panny Marie Sněžné v srdci adventní Prahy.",
-"fetched": "2026-12-18",
-"link": "https://www.ebcz.eu/",
 "slots": []
 },
 "https://prague.eu/cs/akce/hej-mistre/": {
@@ -852,13 +712,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/jakub-jan-ryba-ceska-mse-vanocni/": {
-"booking": "https://goout.net/cs/zizkovska-filharmonie-j-j-ryba-ceska-mse-vanocni/szyixny/",
-"description": "Oblíbená Rybovka v provedení pěveckých sborů Post Scriptum a del Coro. Nástrojů se ujme Žižkovská filharmonie pod vedením Václava Kerbera.",
-"fetched": "2026-12-18",
-"link": "https://atriumzizkov.cz/predstaveni/hudba/zizkovska-filharmonie-j-j-ryba-ceska-mse-vanocni/19-12-26-v-18-00/?_gl=1*109lf54*_up*MQ..*_ga*MTA0ODgyMDgwNC4xNzkzOTY1Nzcz*_ga_54EEZR8JJ5*czE3OTM5NjU3NzEkbzEkZzEkdDE3OTM5NjU4MjAkajExJGwwJGgw",
-"slots": []
-},
 "https://prague.eu/cs/akce/jan-jakub-ryba-ceska-mse-vanocni-2/": {
 "booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szeunpy/",
 "description": "Oblíbená Česká mše vánoční Jakuba Jana Ryby zazní v podání studentů Katedry zpěvu a operní režie HAMU za doprovodu orchestru v komorním prostředí Sálu Martinů. Mladí umělci představí jedno z nejvýznamnějších děl české vánoční hudební tradice.",
@@ -893,6 +746,13 @@
 "link": "https://www.divadlopuk.cz/o-pejskovi-a-kocicce/",
 "slots": []
 },
+"https://prague.eu/cs/akce/justin-lavash/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
+"description": "V Čechách žijící britský fingerstyle kytarista — kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku. Album je bohatou směsí jemného šansonu a chytlavých rytmů, inspirované rozmanitou směsicí vlivů, jako jsou funk, hip hop, folk a francouzský šanson. Koncerty Lavashe jsou fascinující cestou napříč hudebními žánry a styly, dokonale provedené s vnímavými texty, procítěným hlasem a mistrovskou hrou na kytaru. Kromě skladeb z nového alba se můžeme těšit také na klasické písně z Lavashova repertoáru.",
+"fetched": "2026-12-21",
+"link": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
+"slots": []
+},
 "https://prague.eu/cs/akce/kabinet-zivota-vystava-soukrome-sbirky-oldricha-uttendorfskeho/": {
 "booking": null,
 "description": "Dějiny sběratelství v sobě skrývají řadu pokladů, zcela výjimečné místo v nich ale zaujímají takzvané kabinety kuriozit. Rozmanité sbírky nejen umění, ale i dalších cenností, historických i etnografických artefaktů nebo přírodnin budovali od renesance především zástupci šlechty, panovníci nebo zcestovalí a dobře situovaní měšťané. A právě kabinety kuriozit nevyhnutelně vytanou na mysli při setkání s obdivuhodnou sbírkou Oldřicha Uttendorfského. Mimořádná šíře témat, oborů, geografického původu i období vzniku může na první pohled budit zdání nahodilosti. Ve skutečnosti je ale odrazem hlubokého zájmu o lidský život. A skutečně, jakkoliv rozmanitá sbírka Oldřicha Uttendorfského je, jedno téma se neodbytně vrací: koloběh života. Jako bývalý porodník má majitel sbírky vcelku přirozeně zvláštní cit pro motivy odkazující ke zrození, ale i samotnému životu a jeho konečnosti. Návštěvníky výstavy proto zveme: vstupte do tohoto dechberoucího kabinetu života, odložte svá očekávání i zažité představy o umění a nechte se vést zvědavostí.",
@@ -919,20 +779,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/knihex/": {
-"booking": "https://www.knihex.cz/program",
-"description": "Knihex je místo, kde můžete strávit klidně celý den. Kromě samotných knih tu na vás čeká bohatý doprovodný program: workshopy, autorská čtení, křty knih, představení pro děti i příjemná zóna k odpočinku. Jarmark Knihex je prostor, kde se v přátelské a uvolněné atmosféře potkávají čtenáři s nakladateli. Nabízí pestrý výběr knih od kvalitních menších nakladatelství, která zde osobně představují jejich vydavatelé a vydavatelky a rádi se pouštějí do živých rozhovorů se svými čtenáři.",
-"fetched": "2026-12-17",
-"link": "https://www.holesovickatrznice.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/komentovana-krmeni/": {
-"booking": "https://www.zoopraha.cz/navsteva/program/komentovana-krmeni-cviceni",
-"description": "Nahlédněte do zákulisí chovu zvířat a zjistěte, jak probíhá jejich krmení a trénink. Během komentovaných krmení a cvičení se od chovatelů dozvíte zajímavosti o chování zvířat, jejich potravě i péči, kterou jim Zoo Praha věnuje. Ideální příležitost zažít zvířata zblízka a odnést si spoustu nových poznatků.",
-"fetched": "2026-12-18",
-"link": "https://www.zoopraha.cz",
-"slots": []
-},
 "https://prague.eu/cs/akce/komentovana-prohlidka-vystavy-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik/": {
 "booking": "https://www.nm.cz/navstivte-nas/program/akce/komentovana-prohlidka-vystavy-umeni-z-vosku-s-naslednym-urcovanim-ceroplastik",
 "description": "Komentovaná prohlídka výstavy Umění z vosku vám představí ceroplastiku — pozoruhodnou umělecko-řemeslnou techniku, jejíž tradice sahá až do 16. století. Prohlídka vás zavede také do zákulisí odborné péče o vosková díla. Nahlédnete do výsledků výzkumu voskových materiálů a poznáte náročnou práci konzervátorů a restaurátorů, kteří hledají způsoby, jak tyto citlivé a jedinečné předměty uchovat pro budoucí generace. Součástí programu bude také jedinečná příležitost nechat si odborně posoudit vlastní voskový předmět. Objevte vosk jako neobyčejný výtvarný materiál.",
@@ -946,6 +792,26 @@
 {
 "date": "2027-02-07",
 "time": "14:30"
+}
+]
+},
+"https://prague.eu/cs/akce/koncert-v-rudolfinu-mistri-klasicke-hudby/": {
+"booking": "https://www.rudolfinum.cz/event/33197--mistri-klasicke-hudby/",
+"description": "Hodinové koncerty Parnas Ensemble v Sukově síni Rudolfina.",
+"fetched": "2026-12-21",
+"link": "https://www.rudolfinum.cz/event/33197--mistri-klasicke-hudby/",
+"slots": [
+{
+"date": "2026-12-01",
+"time": "19:00"
+},
+{
+"date": "2026-12-26",
+"time": "19:00"
+},
+{
+"date": "2026-12-28",
+"time": "19:00"
 }
 ]
 },
@@ -989,6 +855,34 @@
 {
 "date": "2026-12-23",
 "time": "10:00"
+}
+]
+},
+"https://prague.eu/cs/akce/laco-deczi/": {
+"booking": "https://www.jazzdock.cz/cs/hledat/deczi",
+"description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock. Od svého vstupu na profesionální hudební scénu před více než padesáti lety byl Laco Deczi jejím enfant terrible a punc výjimečnosti mu zůstal dodnes.",
+"fetched": "2026-12-21",
+"link": "https://www.jazzdock.cz/cs/hledat/laco",
+"slots": [
+{
+"date": "2026-10-16",
+"time": "22:00"
+},
+{
+"date": "2026-10-30",
+"time": "22:00"
+},
+{
+"date": "2026-12-25",
+"time": "22:00"
+},
+{
+"date": "2026-12-26",
+"time": "22:00"
+},
+{
+"date": "2026-12-27",
+"time": "20:00"
 }
 ]
 },
@@ -1065,70 +959,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/malostranske-trhy/": {
-"booking": null,
-"description": "Každé úterý a čtvrtek se na malebném Malostranském náměstí konají oblíbené trhy, kde můžete objevovat pestrou nabídku výrobků od českých pěstitelů a chovatelů, od zeleniny a ovoce až po mléčné a masné produkty či vejce. Doplňují je stánky místních kaváren a restaurací s občerstvením a nápoji a řemeslné zboží. Trhy nabízejí nejen kvalitní potraviny, ale také jedinečnou atmosféru historické Malé Strany, kde se místní i návštěvníci potkávají, ochutnávají a užívají si přátelské prostředí.",
-"fetched": "2026-12-16",
-"link": "https://www.malafronta.cz",
-"slots": [
-{
-"date": "2026-11-03",
-"time": "08:00"
-},
-{
-"date": "2026-11-05",
-"time": "08:00"
-},
-{
-"date": "2026-11-10",
-"time": "08:00"
-},
-{
-"date": "2026-11-12",
-"time": "08:00"
-},
-{
-"date": "2026-11-17",
-"time": "08:00"
-},
-{
-"date": "2026-11-19",
-"time": "08:00"
-},
-{
-"date": "2026-11-24",
-"time": "08:00"
-},
-{
-"date": "2026-11-26",
-"time": "08:00"
-},
-{
-"date": "2026-12-01",
-"time": "08:00"
-},
-{
-"date": "2026-12-03",
-"time": "08:00"
-},
-{
-"date": "2026-12-08",
-"time": "08:00"
-},
-{
-"date": "2026-12-10",
-"time": "00:00"
-},
-{
-"date": "2026-12-15",
-"time": "08:00"
-},
-{
-"date": "2026-12-17",
-"time": "08:00"
-}
-]
-},
 "https://prague.eu/cs/akce/mami-uz-tam-budem/": {
 "booking": "https://www.minor.cz/repertoar/mami-uz-tam-budem",
 "description": "Pro velké autisty i malé nemotory. Převeze maminka děti svými pohádkami o patníku, stěračích a volantu, aby vydrželi cestu až do cíle?",
@@ -1148,10 +978,17 @@
 "link": "https://www.dscgallery.com",
 "slots": []
 },
+"https://prague.eu/cs/akce/marz/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/marz-9",
+"description": "Nezávislá jazz-popová kapela jménem MarZ — hudební vesmír zpěvačky, kytaristky a písničkářky Markéty Zdeňkové. Její písně se pohybují na orbitě témat od upřímných zpovědí přes žertovné hříčky až po šamanský rituál. Píše převážně v češtině a má schopnost vytvořit nápadité melodie a zároveň zachovat přirozenost svého mateřského jazyka. Díky tomu nachází stále se rozrůstající publikum napříč žánry i generacemi.",
+"fetched": "2026-12-21",
+"link": "https://www.jazzdock.cz/cs/koncert/marz-9",
+"slots": []
+},
 "https://prague.eu/cs/akce/memorial-alfreda-nikodema/": {
 "booking": null,
 "description": "Ledová Vltava, desítky odvážných plavců a tradice stará osm desetiletí. Memoriál Alfreda Nikodéma, nejstarší otužilecký závod v České republice, se i letos vrací do centra Prahy. Jubilejní 80. ročník se uskuteční u Národního divadla mezi Slovanským a Střeleckým ostrovem, kde se na tratích 100, 300 a 750 metrů utkají zkušení otužilci i noví nadšenci. Akce nese jméno pražského zlatníka a průkopníka otužování Alfreda Nikodéma, který zde v roce 1923 společně s několika odvážnými plavci založil tradici zimního plavání ve Vltavě. Přijďte zažít jedinečnou atmosféru zimní Prahy a povzbudit účastníky jednoho z nejstarších otužileckých závodů v Evropě.",
-"fetched": "2026-12-13",
+"fetched": "2026-12-21",
 "link": "https://www.otuzilci-praha.cz/cz/",
 "slots": []
 },
@@ -1225,13 +1062,6 @@
 "link": "https://www.ngprague.cz/udalost/4659/ngp-230-let",
 "slots": []
 },
-"https://prague.eu/cs/akce/onlyclarinets/": {
-"booking": null,
-"description": "Klarinetové kvarteto OnlyClarinets zve posluchače na neformální vánoční koncert v Salmovské literární kavárně v Praze 2 nedaleko Karlova náměstí. Na programu zazní známé vánoční swingové hity, klezmer a melodie z vánočních filmů v úpravách pro tři klarinety a basklarinet. Soubor tvoří čtyři profesionální klarinetisté z orchestru Městského divadla v Ústí nad Labem. Koncert nabízí příležitost strávit pohodové adventní odpoledne s přáteli či rodinou a naladit se na vánoční atmosféru.",
-"fetched": "2026-12-14",
-"link": "https://www.salmovska.cz/index.php",
-"slots": []
-},
 "https://prague.eu/cs/akce/perpetuum-havel/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/perpetuum-havel-UmymnrWnRvC2a_KyhqKeWQ?t=2026-09-10-19-30",
 "description": "Na motivy díla Václava Havla Perpetuum mobile.",
@@ -1265,13 +1095,6 @@
 "description": "Vydejte se na netradiční adventní plavbu po Čertovce a nechte se vtáhnout do kouzelné atmosféry vánočního příběhu o cestě do Betléma. Během třicetiminutové večerní plavby lodí vás čeká hrané ztvárnění biblického příběhu s andělem, pastýři, Třemi králi i Svatou rodinou. Součástí programu je také návštěva výstavy betlémů v Muzeu Karlova mostu, díky které si vánoční atmosféru užijí malí i velcí návštěvníci. Lodě vyplouvají z podzemního přístaviště Judita na Křižovnickém náměstí v Praze 1 dne 21. prosince od 17 hodin. ​",
 "fetched": "2026-12-18",
 "link": "https://www.plavbydobetlema.com/",
-"slots": []
-},
-"https://prague.eu/cs/akce/pragason-la-musica-cubana-en-praga/": {
-"booking": "https://www.jazzdock.cz/cs/koncert/pragason-la-musica-cubana-en-praga-1-3",
-"description": "Pražská hudební skupina Pragasón je zaměřená na autentickou prezentaci tradiční kubánské hudby v České republice. Inspirací pro založení skupiny byl kubánský projekt „Buena Vista Social Club“, který byl koncem minulého století velmi populární po celém světě. Kapelník a zpěvák Jorge Concepcion dál dohromady septet hudebníků z Kuby, Peru, Argentiny a Venezuely, který vás zavede na Kubu 20. století, do doby tanečních sálů, kabaretů, doby vzniku sonu, mamba a cha-cha-chá. Zaměřují se zejména na tradiční kubánský son a v repertoáru zazní i autorské skladby od kubánského zpěváka, hudebníka, skladatele a producenta, žijícího v Praze, José Angela Samiñona.",
-"fetched": "2026-12-19",
-"link": "https://www.jazzdock.cz/cs/koncert/pragason-la-musica-cubana-en-praga-1-3",
 "slots": []
 },
 "https://prague.eu/cs/akce/pribeh-orloje/": {
@@ -1635,34 +1458,6 @@
 "link": "https://prahasportovni.cz/tyden-sportu-zdarma/",
 "slots": []
 },
-"https://prague.eu/cs/akce/ukaz-co-umis-design-market-na-jiraku/": {
-"booking": null,
-"description": "Každou adventní neděli bude na Trzích na Jiřáku probíhat design market s nabídkou tipů na vánoční dárky od lokální prodejců. Dárky, které dávají smysl a udělají radost. Dárky od srdce, vůně svařáku, zvuk koled a zimní atmosféra pod širým nebem — to všechno přímo u kostela Nejsvětějšího Srdce Páně, v samém srdci Vinohrad. Nebudou chybět ani prodejci s cukrovím, stromky, dobrotami a dalšími věcmi, které k Vánocům patří.",
-"fetched": "2026-12-20",
-"link": "https://www.facebook.com/events/1642020014082107/1642020017415440",
-"slots": [
-{
-"date": "2026-11-29",
-"time": "10:00"
-},
-{
-"date": "2026-12-06",
-"time": "10:00"
-},
-{
-"date": "2026-12-13",
-"time": "10:00"
-},
-{
-"date": "2026-12-20",
-"time": "10:00"
-},
-{
-"date": "2026-12-23",
-"time": "10:00"
-}
-]
-},
 "https://prague.eu/cs/akce/uvnitr-bananu/": {
 "booking": "https://www.nazabradli.cz/repertoar/uvnitr-bananu/",
 "description": "Fascinující svět podivínů, jejichž osudy baví i dojímají. Inscenace kmenového režiséra Jana Mikuláška vzdává hold těmto pábitelům, kteří kráčeli nevyšlapanými cestami a přistupovali hravě a netradičně k hudbě i k životu.",
@@ -1689,13 +1484,6 @@
 "link": "https://www.meetfactory.cz/cs",
 "slots": []
 },
-"https://prague.eu/cs/akce/vanoce-na-cechaci/": {
-"booking": null,
-"description": "Vánoce na Čecháči nabídnou deset dní adventní atmosféry v srdci Vršovic. Náměstí Svatopluka Čecha oživí koncerty školních sborů, místních hudebníků a kapel, rukodělné dílny, lokální občerstvení i stánky s drobnými vánočními dárky. Vedle tradičních adventních lákadel nabídne program na Čechově náměstí i kulturní zastavení a osobitou podobu předvánočního setkávání. Součástí programu bude již podruhé nejmenší betlém v České republice vytvořený pomocí 3D tisku a audiovizuální instalace v kostele sv. Václava, která připomene jedinečné Gočárovy varhany a snahu o jejich obnovu.",
-"fetched": "2026-12-17",
-"link": "https://mapy.com/cs/turisticka?x=14.4583968&y=50.0688507&z=17.748",
-"slots": []
-},
 "https://prague.eu/cs/akce/vanoce-na-vinici/": {
 "booking": null,
 "description": "Akce Vánoce na vinici zve o víkendech do vyhřívaného stanu na sklenku svařeného vína či punče, k procházkám mezi vinicemi i k obdivování výhledů na adventně rozzářenou Prahu.",
@@ -1715,34 +1503,6 @@
 },
 {
 "date": "2026-12-23",
-"time": "19:00"
-}
-]
-},
-"https://prague.eu/cs/akce/vanoce-s-choreou/": {
-"booking": "https://www.ticketmaster.cz/search?keyword=V%C3%A1noce%20s%20Choreou&f_showBarcodeNumberInTicketStub=true&f_smartHelp=true&f_exceptionHelp=true&f_orderReceiptPage=true&f_accountDetails=true&f_profileDetails=true&f_podSeatingMessaging=true",
-"description": "Vraťte se ke kouzlu tradičních českých Vánoc s jedinečným představením souboru Chorea Bohemica. Hudba, zpěv, tanec a lidové divadlo se propojují v poetickém pásmu vánočních koled, legend a starobylých obyčejů, které oživují svět českých betlémů a lidových tradic. Nechte se unést atmosférou barokních kancionálů, pastýřských pastorel i vánočních obchůzek a objevte krásu českého folklóru v osobitém a hravém jevištním zpracování. Vánoční setkání plné poezie, humoru a radosti potěší malé i velké diváky.",
-"fetched": "2026-12-19",
-"link": "https://www.choreabohemica.cz/term%C3%ADnyvstupenky",
-"slots": [
-{
-"date": "2026-12-19",
-"time": "15:00"
-},
-{
-"date": "2026-12-19",
-"time": "19:00"
-},
-{
-"date": "2026-12-20",
-"time": "11:00"
-},
-{
-"date": "2026-12-20",
-"time": "15:00"
-},
-{
-"date": "2026-12-20",
 "time": "19:00"
 }
 ]
@@ -1786,13 +1546,6 @@
 "time": "15:00"
 }
 ]
-},
-"https://prague.eu/cs/akce/vanoce-vanoce-ozdoby-se-trpyti/": {
-"booking": null,
-"description": "Přijďte si užít poslední adventní sobotu do Muzea Prahy a nalaďte se na Vánoce při společném tvoření. V adventní dílně si děti vyrobí třpytivé vánoční ozdoby z korálků, které mohou ozdobit stromeček nebo posloužit jako vlastnoručně vyrobený dárek.",
-"fetched": "2026-12-16",
-"link": "https://www.muzeumprahy.cz/vystavy-a-akce/vanoce-vanoce-ozdoby-se-trpyti",
-"slots": []
 },
 "https://prague.eu/cs/akce/vanoce/": {
 "booking": "https://www.minor.cz/repertoar/vanoce",
@@ -1866,20 +1619,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/vanocni-jarmark-ve-skodove-palaci/": {
-"booking": null,
-"description": "Vánoční jarmark ve Škodově paláci zve na příjemné adventní zastavení. Ve vestibulu budovy Magistrátu hl. m. Prahy opět najdete pestrou nabídku vánočního zboží. Přijďte si vychutnat předvánoční atmosféru, načerpat inspiraci na sváteční dárky a zpestřit si adventní čas návštěvou tradičního jarmarku.",
-"fetched": "2026-12-10",
-"link": null,
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-jarmark/": {
-"booking": null,
-"description": "Tradiční Vánoční jarmark Švandova divadla se vrací do Peškovky!",
-"fetched": "2026-12-16",
-"link": "https://www.peskovka.cz/inscenace/898/vanocni-jarmark/7074",
-"slots": []
-},
 "https://prague.eu/cs/akce/vanocni-koncert-consortium-pragense-orchestra/": {
 "booking": "https://vstupenkaonline.cz/praha-20261225-vanocni-koncert/?fbclid=IwY2xjawWSAItleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9sJJoksJL7fbcYRyFsTlGyMgAxfWtIO9XciQUw5m8csGjovNp41zLGdt2jUQ_aem_t7h-gU2olYveB0sF_pUsVA",
 "description": "Nechte se unést kouzlem Vánoc v prostředí pražského Kostela U Salvátora! V pátek 25. prosince 2026 od 17:00 vás Consortium Pragense Orchestra společně se sopranistkou Štěpánkou Heřmánkovou a trumpetistou Miroslavem Laštovkou pozve na sváteční hudební cestu od barokních mistrů přes slavné světové melodie až po tradiční vánoční koledy.",
@@ -1938,12 +1677,37 @@
 "link": "https://www.kostelusalvatora.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/vanocni-koncert-ve-stavovskem-divadle/": {
-"booking": "https://www.narodni-divadlo.cz/cs/predstaveni/vanocni-koncert-a7F9_LlJRy-Rjltm4cpe4g?t=2026-12-19-11-00",
-"description": "Nalaďte se do předvánoční atmosféry slavnostním koncertem, který nabídne české vánoční skladby od barokních autorů až po současnou tvorbu v podání orchestru a sboru Národního divadla.",
-"fetched": "2026-12-19",
-"link": "https://www.narodni-divadlo.cz/cs/predstaveni/vanocni-koncert-a7F9_LlJRy-Rjltm4cpe4g?t=2026-12-19-11-00",
-"slots": []
+"https://prague.eu/cs/akce/vanocni-koncerty-ve-kostele-sv-martina-ve-zdi/": {
+"booking": null,
+"description": "Adventní a vánoční čas v kostele u Martina ve zdi tradičně rozezní cyklus svátečních koncertů. Přijďte se zastavit uprostřed předvánočního shonu a zaposlouchat se do hudby, která přináší ztišení, radost i atmosféru Vánoc v prostoru historického pražského chrámu.",
+"fetched": "2026-12-21",
+"link": "https://martinvezdi.e-cirkev.cz/koncerty-a-akce/koncerty/vanocni-koncerty-2026/",
+"slots": [
+{
+"date": "2026-12-12",
+"time": "17:00"
+},
+{
+"date": "2026-12-13",
+"time": "17:00"
+},
+{
+"date": "2026-12-19",
+"time": "17:00"
+},
+{
+"date": "2026-12-20",
+"time": "17:00"
+},
+{
+"date": "2026-12-25",
+"time": "17:00"
+},
+{
+"date": "2026-12-26",
+"time": "17:00"
+}
+]
 },
 "https://prague.eu/cs/akce/vanocni-pohadky-ve-vodarenske-vezi-letna/": {
 "booking": "https://vodarenskavezletna.cz/program/",
@@ -2046,13 +1810,6 @@
 "link": "https://www.bz-uk.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/veggie-vanoce/": {
-"booking": null,
-"description": "Veggie Vánoce 2026 přinesou do Galerie Mánes inspiraci pro sváteční období spojené s rostlinnou gastronomií, udržitelnějším životním stylem a ohleduplným přístupem ke zvířatům i životnímu prostředí. Návštěvníci si budou moci projít veganský vánoční trh s nabídkou občerstvení, dárků a lokálních produktů, zúčastnit se přednášek, diskusí a kulinářských ukázek nebo navštívit konferenci Plant-based 2026, která představí aktuální trendy a poznatky z oblasti rostlinné stravy.",
-"fetched": "2026-12-17",
-"link": "https://www.veggievanoce.cz/",
-"slots": []
-},
 "https://prague.eu/cs/akce/vystava-betlemu-2026/": {
 "booking": null,
 "description": "Vánoce jsou jedním z nejvýznamnějších křesťanských svátků. Se slavením Vánoc a s dobou adventní, která jim předchází, je spojeno množství místních či národních zvyklostí. Muzeum Karlova mostu tradičně a každoročně představuje vánoční tematickou výstavu.",
@@ -2086,7 +1843,7 @@
 "https://prague.eu/cs/akce/zeleninovy-trh-v-holesovicke-trznici/": {
 "booking": null,
 "description": "V hale 22 můžete po celý rok, kromě nedělí, nakupovat nepřeberné množství čerstvých produktů. Čeká vás ovoce a zelenina, pečivo, vejce, mléko, sýry, bylinky, ryby i maso, ale také med, houby, květiny či asijské speciality — vše od lokálních i zahraničních prodejců, často v bio kvalitě. V sezóně navíc najdete některé stánky i venku před halou.",
-"fetched": "2026-12-13",
+"fetched": "2026-12-21",
 "link": "https://www.holesovickatrznice.cz/hala-22",
 "slots": [
 {
