@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:52:27+00:00",
+ "generated_at": "2026-12-22T21:35:49+00:00",
  "weekend": {
   "from": "2026-12-25",
   "to": "2026-12-27"
@@ -9,38 +9,39 @@
   "prague.eu": 121,
   "kudyznudy": 23,
   "luma": 2,
-  "goout": 10
+  "goout": 9
  },
  "errors": {
   "tickettailor": "0 событий — возможно, изменилась вёрстка сайта",
-  "vinegret": "RuntimeError: ссылок 11, загружено 11, рубрика «Афиша» 11, с датой в Праге 0"
+  "vinegret": "RuntimeError: ссылок 17, загружено 17, рубрика «Афиша» 17, с датой в Праге 0"
  },
  "events": [
   {
-   "source": "telegram:pozor_brno",
-   "url": "https://t.me/pozor_brno/45546",
-   "title": "В Чехии покажут новый фильм «Джуманджи: Великий побег» на украинском языке",
+   "source": "telegram:the_cesko",
+   "url": "https://t.me/the_cesko/37767",
+   "title": "В Cinema City покажут украинский фильм \"Родинне свято\" (Rodinné svátky).",
    "start": "2026-12-25",
    "end": "2026-12-25",
    "time": null,
    "venue": null,
    "city": null,
-   "category": "theater",
-   "description": "🎬 В Чехии покажут новый фильм «Джуманджи: Великий побег» на украинском языке\n\nПоказы состоятся в кинотеатрах сети Cinema City в Праге, Брно, Пльзене, Остраве и Пардубице.\n\nВ главных ролях - Дуэйн Джонсон, Джек Блэк, Кевин Харт и Карен Гиллан.\n\nОфициальная премьера состоится 25 декабря, однако в отдельных кинотеатрах показы начнутся уже 24 декабря.\n\n🎟 Расписание сеансов и билеты доступны на сайте Cinema City⁠.\n___\n\nPozor!® - новости и жизнь в Чехии 🐊",
-   "image": "data/img/ed15317e629c38.jpg",
+   "category": "other",
+   "description": "🎬 В Cinema City покажут украинский фильм \"Родинне свято\" (Rodinné svátky).\n\nС 25 декабря показы будут проходить в следующих филиалах:\n\n- Прага (Chodov, Nový Smíchov, Zličín, Slovanský dům)\n- Пльзень\n- Брно (Velký Špalíček)\n- Острава\n- Пардубице\n\nЯзык показа: украинский 🇺🇦\n\nБилеты можно приобрести на сайте cinemacity.cz\n\n•••\n@the_cesko — о жизни в Чехии\n⠀",
+   "image": "data/img/3006812ca6a868.jpg",
    "lang": "ru",
    "free": null,
    "price_from": null,
    "link": null,
-   "booking": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2?",
+   "booking": "https://www.cinemacity.cz/films/rodinne-svatky/0828d2sx1",
    "slots": [],
    "date_uncertain": false,
-   "score": 6.29,
+   "score": 5.15,
    "tags": [
     "на русском",
+    "рядом с домом",
     "только сейчас"
    ],
-   "id": "fe2886fd6c4f"
+   "id": "b690df3b4217"
   },
   {
    "source": "prague.eu",
@@ -313,56 +314,29 @@
    "id": "dda8d132154f"
   },
   {
-   "source": "telegram:the_cesko",
-   "url": "https://t.me/the_cesko/37752",
-   "title": "В эти дни в пражском ТЦ Westfield Chodov можно встретиться с Санта-Клаусом.",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "12:00—18:00",
-   "venue": "Westfield Chodov",
-   "city": null,
-   "category": "other",
-   "description": "🎅 В эти дни в пражском ТЦ Westfield Chodov можно встретиться с Санта-Клаусом.\n\nВсе желающие (и дети, и взрослые) смогут сделать с ним совместное фото на память.\n\nДата: 21-23 декабря\nВремя: 12:00–18:00\nМесто: Westfield Chodov, рождественская деревня рядом с Sephora\n\n•••\n@the_cesko — о жизни в Чехии\n⠀",
-   "image": "data/img/dc216017bb4f2d.jpg",
-   "lang": "ru",
-   "free": null,
-   "price_from": null,
-   "link": null,
-   "booking": null,
-   "slots": [],
-   "date_uncertain": false,
-   "score": 4.14,
-   "tags": [
-    "на русском",
-    "рядом с домом"
-   ],
-   "id": "fe07afd9f496"
-  },
-  {
-   "source": "telegram:the_cesko",
-   "url": "https://t.me/the_cesko/37750",
-   "title": "В Cinema City в Чехии покажут фильм \"Джуманджи: Великий побег\" в украинском дубляже.",
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45567",
+   "title": "Завтра - последний полноценный день работы продуктовых магазинов",
    "start": "2026-12-24",
    "end": "2026-12-24",
-   "time": null,
+   "time": "12:00",
    "venue": null,
    "city": null,
-   "category": "other",
-   "description": "🎬 В Cinema City в Чехии покажут фильм \"Джуманджи: Великий побег\" в украинском дубляже.\n\nС 24 декабря показы будут проходить в следующих филиалах:\n\n- Прага (Chodov, Nový Smíchov, Zličín, Slovanský dům)\n- Пльзень\n- Брно (Olympia)\n- Острава\n- Пардубице\n\nБилеты можно приобрести на сайте: cinemacity.cz\n\n•••\n@the_cesko — о жизни в Чехии\n⠀",
-   "image": "data/img/dbf80ebcb2ddf0.jpg",
+   "category": "market",
+   "description": "🛒Завтра - последний полноценный день работы продуктовых магазинов\n\n24 декабря многие супермаркеты закроются на 15 минут раньше предусмотренного законом времени, а Penny не будет работать с самого утра. Зато 23.12 многие продлили работу на час.\n\nНапомним, согласно чешскому законодательству, магазины площадью более 200 квадратных метров 24 декабря могут работать до 12:00, а 25 и 26 декабря должны быть закрыты. Для оптовых магазинов (Makro) действуют исключения.\n\nГрафик на картинке.\n___\n\nPozor!® - новости и жизнь в Чехии 🐊",
+   "image": "data/img/9efd6fd94f1af2.jpg",
    "lang": "ru",
    "free": null,
    "price_from": null,
    "link": null,
-   "booking": "https://www.cinemacity.cz/films/jumanji-velky-utek-ukr/2366s3sx2#/",
+   "booking": "https://tn.nova.cz/zpravodajstvi/clanek/663182-retezce-meni-oteviraci-dobu-stovky-obchodu-zavrou-drive-nez-musi",
    "slots": [],
    "date_uncertain": false,
-   "score": 4.14,
+   "score": 4.58,
    "tags": [
-    "на русском",
-    "рядом с домом"
+    "на русском"
    ],
-   "id": "29c9ad773d6c"
+   "id": "9ded42ab9f97"
   },
   {
    "source": "prague.eu",
@@ -399,6 +373,31 @@
    "id": "d890ce769669"
   },
   {
+   "source": "telegram:pozor_brno",
+   "url": "https://t.me/pozor_brno/45566",
+   "title": "В Пражский зоопарк на рождественских каникулах можно будет сходить всего за 100 крон",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "time": "9:00",
+   "venue": null,
+   "city": null,
+   "category": "other",
+   "description": "🦛 В Пражский зоопарк на рождественских каникулах можно будет сходить всего за 100 крон\n\nС 23 декабря по 3 января включительно Zoo Praha снижает стоимость входных билетов для всех посетителей. Для сравнения: в обычные дни взрослый билет в кассе стоит 330 крон, а детский - 250 крон.\n\n🎄 24 декабря будет действовать дополнительная акция - дети до 15 лет смогут посетить зоопарк за символическую 1 крону.\n\nЗоопарк будет открыт ежедневно с 9:00 до 16:00, однако в канун Рождества павильоны и рестораны закроются уже в 14:00.\n\n❗️ Билеты по сниженной цене будут доступны только в кассах зоопарка. Приобрест",
+   "image": "data/img/d1f602fbf4a82f.jpg",
+   "lang": "ru",
+   "free": null,
+   "price_from": 100,
+   "link": null,
+   "booking": null,
+   "slots": [],
+   "date_uncertain": false,
+   "score": 3.65,
+   "tags": [
+    "на русском"
+   ],
+   "id": "929738453c64"
+  },
+  {
    "source": "telegram:the_cesko",
    "url": "https://t.me/the_cesko/37765",
    "title": "Вход в Пражский зоопарк вновь будет стоить всего 100 крон.",
@@ -417,7 +416,7 @@
    "booking": "https://the-cesko.cz/events/1391-rozhdestvenskaja-prgoramma-v-prazhskom-zooparke",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.64,
+   "score": 3.65,
    "tags": [
     "на русском"
    ],
@@ -442,7 +441,7 @@
    "booking": "http://Vinegret.cz/",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.64,
+   "score": 3.65,
    "tags": [
     "на русском"
    ],
@@ -459,7 +458,7 @@
    "city": null,
    "category": "other",
    "description": "💰EET 2.0 в Чехии: кого касается, как зарегистрироваться и кто может отказаться.\n\nС 1 января 2027 года в Чехии снова вводится электронная регистрация продаж. Новый закон № 180/2026 Sb. называют EET 2.0. Он проще старой EET, которая действовала в 2016-2022 годах, но охватывает больше видов оплаты. Теперь важно не то, чем платит клиент, а то, где и как он платит.\n\n→ Вместе с бухгалтерами Inteza Accounting разбираем, что нужно сделать живностникам и компаниям: the-cesko.cz/finance/7tPH4kCIhyhsmuNdstJO\n\n•••\n@the_cesko — о жизни в Чехии\n⠀",
-   "image": "data/img/4225abb363de82.jpg",
+   "image": "data/img/580d05a7a73030.jpg",
    "lang": "ru",
    "free": null,
    "price_from": null,
@@ -467,7 +466,7 @@
    "booking": "https://inteza-accounting.cz/ru?utm_source=thecesko&amp;utm_medium=article&amp;utm_campaign=eet",
    "slots": [],
    "date_uncertain": false,
-   "score": 3.64,
+   "score": 3.65,
    "tags": [
     "на русском"
    ],
@@ -920,6 +919,36 @@
   },
   {
    "source": "kudyznudy",
+   "url": "https://www.kudyznudy.cz/akce/prvni-ceska-dulni-via-ferrata",
+   "title": "Adrenalin v Jílovém u Prahy – prohlídka důlní via ferraty nad štolou Václav",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "time": "10:00",
+   "venue": "Montanika z.s., Luka pod Medníkem č. ev. 1032, Jílové u Prahy",
+   "city": null,
+   "category": "sport",
+   "description": "Kromě obrovských dobývek z doby Karla IV i 20. století, uvidíte fluorescenční krápníky kalcitu, zlato přímo v žíle a také přehled toho nejlepšího ze štoly Václav. Zážitková prohlídka zlatého dolu s jízdou důlním vláčkem a výstupem pomocí via ferraty do největších vydobytých prostor dolu Pepř.",
+   "image": "https://cdn.kudyznudy.cz/files/8e/8e706b18-ae39-43b6-97b6-9bbc582e4b97.jpg?v=20261128130444",
+   "lang": "cs",
+   "free": null,
+   "price_from": null,
+   "link": "https://www.jilovskezlatedoly.cz",
+   "booking": null,
+   "slots": [
+    {
+     "date": "2026-12-26",
+     "time": "10:00"
+    }
+   ],
+   "date_uncertain": false,
+   "score": 2.84,
+   "tags": [
+    "только сейчас"
+   ],
+   "id": "f353cc498eab"
+  },
+  {
+   "source": "kudyznudy",
    "url": "https://www.kudyznudy.cz/akce/betlemy-kostel-sv-petra-na-slivici",
    "title": "Betlémy 2026 – kostel sv. Petra na Slivici",
    "start": "2026-12-25",
@@ -1342,34 +1371,29 @@
    "id": "54b154ae5d22"
   },
   {
-   "source": "kudyznudy",
-   "url": "https://www.kudyznudy.cz/akce/vanocni-vystava-betlemu-na-zamku-trebesice-u-divis",
-   "title": "Vánoční výstava betlémů a sáněk na zámku Třebešice u Divišova",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "time": "13:00",
-   "venue": "Divišov, Třebešice 1, Třebešice",
+   "source": "prague.eu",
+   "url": "https://prague.eu/cs/akce/swing-into-the-new-year/",
+   "title": "Swing Into the New Year",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "time": "21:15",
+   "venue": "Reduta Jazz Club",
    "city": null,
-   "category": "exhibition",
-   "description": "Přijďte se podívat na výstavu betlémů v prostorách zámeckého areálu Třebešice u Divišova. Nenechte si ujít výstavu betlémů a sáněk na kouzelném renesančním zámku Třebešice u Divišova.  19. prosince v 16 hodin vystoupí v rámci výstavy skupina Agnatha z Benešova.",
-   "image": "https://cdn.kudyznudy.cz/files/b4/b477e575-817c-4128-abc4-44cc4ae43de4.jpg?v=20261215000029",
+   "category": "other",
+   "description": "Nový rok v rytmu swingu! Jazzová zpěvačka Elena Sonenshine vás v pražském klubu Reduta Jazz Club provede večerem plným nestárnoucích swingových melodií a jazzových klasik. Společně se svým kvartetem nabídne výběr toho nejlepšího ze swingového repertoáru a jedinečnou hudební atmosféru.",
+   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/07/31114337/elen.jpg",
    "lang": "cs",
    "free": null,
-   "price_from": 50,
-   "link": "https://www.zamektrebesice.cz/vanocni-vystava-betlemu-a-sanek-2026/",
-   "booking": null,
-   "slots": [
-    {
-     "date": "2026-12-26",
-     "time": "13:00"
-    }
-   ],
+   "price_from": null,
+   "link": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
+   "booking": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
+   "slots": [],
    "date_uncertain": false,
    "score": 2.15,
    "tags": [
-    "только сейчас"
+    "для двоих"
    ],
-   "id": "d3233e9288df"
+   "id": "8837dd0297b6"
   },
   {
    "source": "kudyznudy",
@@ -1395,31 +1419,6 @@
     "бесплатно"
    ],
    "id": "17ac47c82f7d"
-  },
-  {
-   "source": "prague.eu",
-   "url": "https://prague.eu/cs/akce/swing-into-the-new-year/",
-   "title": "Swing Into the New Year",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "time": "21:15",
-   "venue": "Reduta Jazz Club",
-   "city": null,
-   "category": "other",
-   "description": "Nový rok v rytmu swingu! Jazzová zpěvačka Elena Sonenshine vás v pražském klubu Reduta Jazz Club provede večerem plným nestárnoucích swingových melodií a jazzových klasik. Společně se svým kvartetem nabídne výběr toho nejlepšího ze swingového repertoáru a jedinečnou hudební atmosféru.",
-   "image": "https://imgproxy.cdn.praguecitytourism.city/insecure/rt:fit/w:727/q:90/plain/https://pct-wp-prod.storage.googleapis.com/2024/07/31114337/elen.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": null,
-   "link": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
-   "booking": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
-   "slots": [],
-   "date_uncertain": false,
-   "score": 2.14,
-   "tags": [
-    "для двоих"
-   ],
-   "id": "8837dd0297b6"
   },
   {
    "source": "prague.eu",
@@ -1651,7 +1650,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 1.94,
+   "score": 1.95,
    "tags": [
     "бесплатно",
     "только сейчас"
@@ -2743,7 +2742,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [
     "для двоих",
     "идёт долго"
@@ -2814,7 +2813,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [],
    "id": "053b3bf5341b"
   },
@@ -2832,12 +2831,12 @@
    "image": "https://goout.net/i/141/1410860-383.jpg",
    "lang": "cs",
    "free": null,
-   "price_from": 1190,
+   "price_from": 1500,
    "link": "https://www.gabrielloci.com",
    "booking": "https://goout.net/cs/listky/komiks-nye-rave--4-rooms--ex-monastery-gabriel-loci-/tjopb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [],
    "id": "1f20aaf693ac"
   },
@@ -2860,9 +2859,32 @@
    "booking": "https://goout.net/cs/listky/new-years-eve-2026-gold-rush/pqwpb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [],
    "id": "43e8de16cb14"
+  },
+  {
+   "source": "goout",
+   "url": "https://goout.net/cs/silvestrovska-pop-80s-and-90s-videoparty-dj-jirka-neumann/sznxsny/",
+   "title": "Silvestrovská Pop 80s & 90s videoparty DJ Jirka Neumann",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "time": null,
+   "venue": "Lucerna Music Bar, Vodičkova 36, Praha",
+   "city": null,
+   "category": "other",
+   "description": null,
+   "image": "https://goout.net/i/140/1408342-383.jpg",
+   "lang": "cs",
+   "free": null,
+   "price_from": 590,
+   "link": "http://www.musicbar.cz/",
+   "booking": "https://goout.net/cs/listky/silvestrovska-pop-80s-and-90s-videoparty-dj-jirka-neumann/ldqob/",
+   "slots": [],
+   "date_uncertain": false,
+   "score": 0.65,
+   "tags": [],
+   "id": "01a8c37f7ba8"
   },
   {
    "source": "luma",
@@ -2888,7 +2910,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [],
    "id": "ffb88c088a51"
   },
@@ -2911,7 +2933,7 @@
    "booking": "https://goout.net/cs/listky/ceske-zneni-marvel/knarb/",
    "slots": [],
    "date_uncertain": false,
-   "score": 0.64,
+   "score": 0.65,
    "tags": [],
    "id": "7a4d8f8bd669"
   },
@@ -3413,31 +3435,6 @@
    "id": "d1d204ad87e8"
   },
   {
-   "source": "goout",
-   "url": "https://goout.net/cs/the-twelfth-kolektivni-vystava/sznjymy/",
-   "title": "The Twelfth – Kolektivní výstava",
-   "start": "2026-09-25",
-   "end": "2027-02-28",
-   "time": null,
-   "venue": "Art Palace Prague, Na Příkopě 858/20, Praha",
-   "city": null,
-   "category": "exhibition",
-   "description": null,
-   "image": "https://goout.net/i/140/1406271-383.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": 300,
-   "link": "https://artpalaceprague.com/expozice/the-twelfth-exhibition",
-   "booking": "https://goout.net/cs/listky/the-twelfth-kolektivni-vystava/skaob/",
-   "slots": [],
-   "date_uncertain": false,
-   "score": -0.35,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "6e5e35e682a0"
-  },
-  {
    "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/terra-incognita/",
    "title": "Terra Incognita",
@@ -3838,31 +3835,6 @@
    "id": "e910489e60b1"
   },
   {
-   "source": "goout",
-   "url": "https://goout.net/cs/signal-universe-2027-signal-space--signal-festival/szyfhny/",
-   "title": "Signal Universe 2027: Signal Space × Signal Festival",
-   "start": "2026-12-07",
-   "end": "2027-10-17",
-   "time": null,
-   "venue": "Praha – různá místa, Praha",
-   "city": null,
-   "category": "exhibition",
-   "description": null,
-   "image": "https://goout.net/i/141/1414201-383.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": 740,
-   "link": "https://www.cocuma.cz/company/plg/",
-   "booking": "https://goout.net/cs/listky/signal-universe-2027-signal-space--signal-festival/kggob/",
-   "slots": [],
-   "date_uncertain": false,
-   "score": -0.35,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "43c91b5ba02d"
-  },
-  {
    "source": "prague.eu",
    "url": "https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre/",
    "title": "Česká mše vánoční „Hej mistře!“ na Staroměstském náměstí",
@@ -3916,31 +3888,6 @@
   },
   {
    "source": "goout",
-   "url": "https://goout.net/cs/darkovy-poukaz-kino-dlabacov/szwltdr/",
-   "title": "Dárkový poukaz Kino Dlabačov",
-   "start": "2021-01-01",
-   "end": "2026-12-31",
-   "time": null,
-   "venue": "Kino Dlabačov, Bělohorská 125/24, Praha",
-   "city": null,
-   "category": "other",
-   "description": null,
-   "image": "https://goout.net/i/092/928658-383.jpg",
-   "lang": "cs",
-   "free": null,
-   "price_from": 800,
-   "link": "http://www.dlabacov.cz/",
-   "booking": "https://goout.net/cs/listky/darkovy-poukaz-kino-dlabacov/hawh/",
-   "slots": [],
-   "date_uncertain": false,
-   "score": -0.86,
-   "tags": [
-    "идёт долго"
-   ],
-   "id": "a2481bd93dae"
-  },
-  {
-   "source": "goout",
    "url": "https://goout.net/cs/sifrovaci-hra-mraz-na-strahove/szflspw/",
    "title": "Šifrovací hra Mráz na Strahově",
    "start": "2023-10-05",
@@ -3958,7 +3905,7 @@
    "booking": "https://goout.net/cs/listky/sifrovaci-hra-mraz-na-strahove/oafv/",
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -3983,7 +3930,7 @@
    "booking": "https://goout.net/cs/listky/prohlidka-lobkowiczkeho-palace/hujkb/",
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4008,7 +3955,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4033,7 +3980,7 @@
    "booking": "https://goout.net/cs/listky/anna-jagellonska-1503-1547-kralovna-na-prahu-nove-doby/bqumb/",
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4058,7 +4005,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4083,7 +4030,7 @@
    "booking": null,
    "slots": [],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4113,7 +4060,7 @@
     }
    ],
    "date_uncertain": false,
-   "score": -0.86,
+   "score": -0.85,
    "tags": [
     "идёт долго"
    ],
@@ -4593,6 +4540,31 @@
     "идёт долго"
    ],
    "id": "a58ea08f453c"
+  },
+  {
+   "source": "goout",
+   "url": "https://goout.net/cs/cirk-la-putyka-akademie-20262027-ctvrtek/szqbljy/",
+   "title": "Cirk La Putyka Akademie – 2026/2027 čtvrtek",
+   "start": "2026-10-08",
+   "end": "2027-06-17",
+   "time": null,
+   "venue": "Střídačka, Výstaviště 67, Praha",
+   "city": null,
+   "category": "kids",
+   "description": null,
+   "image": "https://goout.net/i/134/1348834-383.jpg",
+   "lang": "cs",
+   "free": null,
+   "price_from": 4000,
+   "link": "https://navystavisti.cz/udalosti/cirk-la-putyka-akademie-4-6-let_ctvrtek/?termin=256&program=181",
+   "booking": "https://goout.net/cs/listky/cirk-la-putyka-akademie-20262027-ctvrtek/cuplb/",
+   "slots": [],
+   "date_uncertain": false,
+   "score": -5.23,
+   "tags": [
+    "идёт долго"
+   ],
+   "id": "fd40e4de15ca"
   },
   {
    "source": "prague.eu",
