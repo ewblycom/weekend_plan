@@ -582,22 +582,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/farmarsky-trh-kuban/": {
-"booking": null,
-"description": "Farmářský trh Kubáň je místem, kde se už od roku 2010 potkává poctivé jídlo, lokální farmáři a příjemná sousedská atmosféra. Trh, který založil a dodnes provozuje spolek Archetyp, najdete na Kubánském náměstí každé úterý, čtvrtek a sobotu. Přibližně 35 stánků nabízí sezónní sortiment převážně z farem z Polabí a Povltaví — od čerstvé zeleniny a ovoce přes maso, uzeniny a mléčné výrobky až po domácí pečivo, koláče, kávu nebo piva z malých pivovarů. Trh se koná uprostřed parku s posezením u kašny, takže je ideálním místem nejen pro nákup, ale i pro pohodové zastavení s rodinou a dětmi.",
-"fetched": "2026-12-22",
-"link": "https://www.farmarsketrziste.cz",
-"slots": [
-{
-"date": "2026-12-22",
-"time": "08:00"
-},
-{
-"date": "2027-12-18",
-"time": "09:00"
-}
-]
-},
 "https://prague.eu/cs/akce/franck-alasseur-reveles/": {
 "booking": null,
 "description": "Nové malby nabízí hluboký vhled do samotného procesu tvorby Francka Alasseura. Odhalují logiku svého vzniku – pigment, tlak nástroje a doba schnutí se zde prolínají v jedinečné harmonii.    Kurátor: Jakub Grosz",
@@ -971,6 +955,13 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/kam-na-rybovu-ceskou-msi-vanocni/": {
+"booking": null,
+"description": "V době vánoční rozeznívá prostory kostelů, koncertních sálů i náměstí nejznámější skladba českých Vánoc — Česká mše vánoční Jakuba Jana Ryby, pastorální mše z roku 1796 o zvěstování Kristova narození a příchodu pastýřů k jesličkám.",
+"fetched": "2026-12-23",
+"link": null,
+"slots": []
+},
 "https://prague.eu/cs/akce/kluziste-na-letne/": {
 "booking": null,
 "description": "Zimní bruslení s jedinečným výhledem na Pražský hrad si užijete na kluzišti na Letné. Velká ledová plocha na Letenské pláni nabízí zázemí v podobě vyhřívaného stanu pro převlékání i odpočinek a nechybí ani venkovní posezení. Vyrazte za aktivním zimním zážitkem na největší venkovní kluziště v Praze.",
@@ -1077,13 +1068,6 @@
 "time": "10:00"
 }
 ]
-},
-"https://prague.eu/cs/akce/kristalova-zahrada-3/": {
-"booking": null,
-"description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
-"fetched": "2026-12-22",
-"link": "https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace",
-"slots": []
 },
 "https://prague.eu/cs/akce/laco-deczi/": {
 "booking": "https://www.jazzdock.cz/cs/hledat/deczi",
@@ -1537,6 +1521,13 @@
 "link": "https://www.cd.cz/stanice/5457076",
 "slots": []
 },
+"https://prague.eu/cs/akce/scandi/": {
+"booking": null,
+"description": "Objevte současnou severskou kulturu prostřednictvím oceňovaných filmů z pěti severských zemí. V lednu 2027 se do Prahy vrací přehlídka současné severské kinematografie. Nabídne pestrý výběr filmových žánrů i příběhů, které odrážejí témata rezonující v dnešní severské společnosti. Součástí programu budou také setkání s filmovými tvůrci a diskuse. Filmy se budou promítat nejen v pražských kinech, ale i v dalších městech České republiky.",
+"fetched": "2026-12-23",
+"link": "https://scandifest.cz/kina",
+"slots": []
+},
 "https://prague.eu/cs/akce/sherlock-holmes-the-exhibition/": {
 "booking": null,
 "description": "Tato jedinečná expozice, pořádaná ve spolupráci s Muzeem Policie České republiky, poutavou a moderní formou přibližuje mladým lidem nejen svět nejslavnějšího detektiva všech dob, ale také mimořádnou osobnost jeho stvořitele, sira Arthura Conana Doyla. Sir Arthur Conan Doyle byl nejen významným spisovatelem, ale také lékařem, intelektuálem a pozorovatelem lidské povahy. Ve své tvorbě dokázal propojit logiku, vědecké myšlení, dedukci i hluboký smysl pro detail tak, jako jeho hrdina soukromý detektiv Sherlock Holmes. Výstava nabízí jedinečný interaktivní zážitek, během něhož se studenti stávají součástí vyšetřování a prostřednictvím autentických scén, dobových rekvizit, multimediálních stanovišť i vizuálně působivého prostředí objevují atmosféru viktoriánského Londýna i samotný proces vyšetřování. Projekt zároveň otevírá zajímavý přesah do oblasti literatury, historie, kriminalistiky, psychologie, ale také biologie, chemie i matematiky. Připraven je soubor pracovních listů inspirovaných výstavou a také zábavný kvíz. Na výstavě se spolu se svými studenty stanete součástí vyšetřování zločinu a přímo pod vedením a s nápovědami samotného Sherlocka Holmese případ vyřešíte. Hned u vstupu všichni obdrží speciální vyšetřovatelský zápisník, do kterého si zapisují svoje závěry a děrují možnosti. Na konci výstavy právě pomocí vyplněného zápisníku rozluští šifru a odhalí zločin. Mnoho interaktivních prvků a úkolů zaujme starší i mladší studenty a žáky a podpoří je v jejich soustředění a zájmu o vyšetřování. Historické kulisy a rekvizity navodí jedinečnou atmosféru starého Londýna v době 2. průmyslové revoluce.",
@@ -1695,6 +1686,13 @@
 "time": "08:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/tri-kralove-v-zoo/": {
+"booking": null,
+"description": "Tři králové Kašpar, Melichar a Baltazar jsou v pražské zoo každoročně vítanými hosty. S drobnými dárečky a požehnáním se budou také 6. ledna 2027 toulat areálem.",
+"fetched": "2026-12-23",
+"link": "https://www.zoopraha.cz",
+"slots": []
 },
 "https://prague.eu/cs/akce/trikralove-otuzilecke-plavani/": {
 "booking": null,
