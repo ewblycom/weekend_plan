@@ -2,7 +2,7 @@
 "https://prague.eu/cs/akce/352342/": {
 "booking": "https://www.minor.cz/repertoar/libozvuky",
 "description": "Interaktivní hudební inscenace pro celou rodinu.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.minor.cz/repertoar/libozvuky/",
 "slots": [
 {
@@ -101,7 +101,7 @@
 "https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre-2/": {
 "booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szlnhiy/",
 "description": "Vánoční koncert Bach-Collegia Praha je tradiční hudební akce, která se koná každoročně vždy na Boží hod vánoční 25. prosince v kostele sv. Václava na Smíchově v Praze 5. Koncert je vždy obsazen předními českými sólisty a hudebníky, kteří jsou zárukou vysoce hodnotného uměleckého zážitku. Vrcholem koncertu je společný zpěv účinkujících i diváků vánoční písně Narodil se Kristus Pán a varhanní dohra na velké varhany kostela sv. Václava.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.colosseumticket.cz/cs/akce/EtfHj98WRtqDSfjKEq6ZOw-jakub-jan-ryba-ceska-mse-vanocni-hej-mistre",
 "slots": []
 },
@@ -115,7 +115,7 @@
 "https://prague.eu/cs/akce/chance-liga-zapasy-ac-sparta-praha/": {
 "booking": "https://sparta.cz/cs/vstupenky",
 "description": "Profesionální fotbalový klub, který sídlí na pražské Letné je nejúspěšnějším českým fotbalovým týmem. Sparta Praha získala 38 titulů z československé a české ligy a několikrát účinkovala v Lize mistrů UEFA. Domácí zápasy AC Sparta Praha jsou víc než jen sportovní událostí — jsou tradicí, vášní a nezapomenutelným zážitkem. Na stadionu epet Arena vás čeká elektrizující atmosféra, nadšení fanoušků i špičkový český fotbal.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://sparta.cz/cs/vstupenky",
 "slots": [
 {
@@ -135,7 +135,7 @@
 "https://prague.eu/cs/akce/chance-liga-zapasy-sk-slavia-praha/": {
 "booking": "https://www.slavia.cz/vstupenky",
 "description": "SK Slavia Praha je nejstarší fotbalový klub v České republice a patří mezi nejoblíbenější a nejvýraznější týmy. Klub získal 23 ligových titulů, naposledy v sezóně 2025/2026 a je tedy úřadujícím mistrem ligy. Přijďte podpořit sešívané, užít si elektrizující atmosféru Fortuna Areny a stát se součástí momentů, které utvářejí příběh jednoho z nejúspěšnějších českých klubů.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.slavia.cz/vstupenky-a-tym",
 "slots": [
 {
@@ -278,14 +278,14 @@
 "https://prague.eu/cs/akce/crested-macistan-tanya-lukin-linklater-and-duane-linklater/": {
 "booking": null,
 "description": "První společná výstava v Evropě dvojice předních umělců z řad severoamerických Prvních národů zkoumá, co nám předměty ve sbírkách prozrazují o institucích, které je uchovávají. Kdo rozhoduje o tom, co se zachová a jaké příběhy kolují mezi lidmi, objekty a místy?",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.galerierudolfinum.cz/cs/vystavy/pripravujeme/crested-macistan-tanya-lukin-linklater-and-duane-linklater/",
 "slots": []
 },
 "https://prague.eu/cs/akce/dary-pro-prezidenta-z-daleka-i-blizka-ii/": {
 "booking": null,
 "description": "Výstava \"Dary pro prezidenta z daleka i blízka II.\" nabízí jedinečný pohled na roli darů ve světě diplomacie i místních tradic. Vybrané exponáty jsou výběrem z protokolárních i osobních darů, které prezident Petr Pavel obdržel od zahraničních státníků, představitelů regionů i občanů v roce 2025. Součástí výběru jsou také některé dary věnované první dámě Evě Pavlové.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.hrad.cz",
 "slots": []
 },
@@ -365,7 +365,7 @@
 "https://prague.eu/cs/akce/extraliga-ledniho-hokeje-zapasy-hc-sparta-praha-v-o2-arene/": {
 "booking": "https://www.hcsparta.cz/vstupenky.asp",
 "description": "Tipsport extraliga patří mezi nejsledovanější sportovní soutěže v České republice a Prahu v ní tradičně reprezentuje HC Sparta Praha. V sezóně 2026/2027 čekají fanoušky v O2 areně atraktivní souboje, známá jména i jedinečná atmosféra domácích zápasů. Buďte u toho a podpořte Spartu na její cestě za nejvyššími příčkami.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.hcsparta.cz/zapasy.asp?sezona=2027",
 "slots": [
 {
@@ -585,7 +585,7 @@
 "https://prague.eu/cs/akce/franck-alasseur-reveles/": {
 "booking": null,
 "description": "Nové malby nabízí hluboký vhled do samotného procesu tvorby Francka Alasseura. Odhalují logiku svého vzniku – pigment, tlak nástroje a doba schnutí se zde prolínají v jedinečné harmonii.    Kurátor: Jakub Grosz",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.ethera.cz",
 "slots": []
 },
@@ -599,14 +599,14 @@
 "https://prague.eu/cs/akce/havel-alive/": {
 "booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/havel-alive-13823#from-list",
 "description": "Havel ALIVE! je multižánrový festival pořádaný Pražským hradem u příležitosti nedožitých 90. narozenin Václava Havla. Od října 2026 do ledna 2027 připomene osobnost bývalého prezidenta, dramatika a myslitele prostřednictvím koncertů, filmových projekcí, debat, výstav, komentovaných vycházek i dalších kulturních a společenských setkání. Program nahlíží na Havlův odkaz jako na stále aktuální inspiraci pro současnost a zve k zamyšlení nad hodnotami svobody, občanské odpovědnosti a otevřeného dialogu. Festival se uskuteční v prostorách Pražského hradu i na zámku v Lánech.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.hrad.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/hnusny-ceskoslovensky-brutalismus-1960-1989/": {
 "booking": null,
 "description": "Brutalistická architektura a design od 60. do 80. let 20. století zanechaly v pražských ulicích nesmazatelnou stopu. Mnoho z těchto stop však v posledních letech nenávratně mizí. Výstava v Design Museu Prague tyto fragmenty zachraňuje a vypráví jejich příběh dříve, než se promění v prach.  Součástí výstavy je například Fantom Transgasu, vzácný dekorativní prvek ze schodiště legendárního komplexu Transgasu, který byl zbourán v roce 2019. Dnes je to jeden z mála dochovaných fragmentů budovy, která definovala pražský brutalismus. K vidění bude i unikátní betonové křeslo navržené Olbramem Zoubkem z 70. let 20. století pro dnes již neexistující kavárnu U Zlatého hada.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.designmuseumprague.com",
 "slots": []
 },
@@ -812,17 +812,9 @@
 "https://prague.eu/cs/akce/jakub-jan-ryba-ceska-mse-vanocni-4/": {
 "booking": "https://www.hybernia.eu/predstaveni/jakub-jan-ryba-ceska-mse-vanocni/",
 "description": "Jaké by to byly Vánoce bez tradiční „Rybovky“, tedy České mše vánoční od Jakuba Jana Ryby? Vždy v předvánoční čas se jako zázrakem Divadlo Hybernia promění na kostel, kde diváci zažijí kouzelné chvíle, které připomenou původní poselství Vánoc, které je o rodinné pohodě a především naději. Neopakovatelná vánoční podívaná s živým orchestrem, zpěváky, divadelním představením a velkolepými projekcemi v jednom.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.hybernia.eu/predstaveni/jakub-jan-ryba-ceska-mse-vanocni/",
 "slots": [
-{
-"date": "2026-12-13",
-"time": "14:00"
-},
-{
-"date": "2026-12-13",
-"time": "17:00"
-},
 {
 "date": "2026-12-23",
 "time": "14:00"
@@ -935,7 +927,7 @@
 "https://prague.eu/cs/akce/kabinet-zivota-vystava-soukrome-sbirky-oldricha-uttendorfskeho/": {
 "booking": null,
 "description": "Dějiny sběratelství v sobě skrývají řadu pokladů, zcela výjimečné místo v nich ale zaujímají takzvané kabinety kuriozit. Rozmanité sbírky nejen umění, ale i dalších cenností, historických i etnografických artefaktů nebo přírodnin budovali od renesance především zástupci šlechty, panovníci nebo zcestovalí a dobře situovaní měšťané. A právě kabinety kuriozit nevyhnutelně vytanou na mysli při setkání s obdivuhodnou sbírkou Oldřicha Uttendorfského. Mimořádná šíře témat, oborů, geografického původu i období vzniku může na první pohled budit zdání nahodilosti. Ve skutečnosti je ale odrazem hlubokého zájmu o lidský život. A skutečně, jakkoliv rozmanitá sbírka Oldřicha Uttendorfského je, jedno téma se neodbytně vrací: koloběh života. Jako bývalý porodník má majitel sbírky vcelku přirozeně zvláštní cit pro motivy odkazující ke zrození, ale i samotnému životu a jeho konečnosti. Návštěvníky výstavy proto zveme: vstupte do tohoto dechberoucího kabinetu života, odložte svá očekávání i zažité představy o umění a nechte se vést zvědavostí.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.galeriemagnusart.cz",
 "slots": []
 },
@@ -965,7 +957,7 @@
 "https://prague.eu/cs/akce/kluziste-na-letne/": {
 "booking": null,
 "description": "Zimní bruslení s jedinečným výhledem na Pražský hrad si užijete na kluzišti na Letné. Velká ledová plocha na Letenské pláni nabízí zázemí v podobě vyhřívaného stanu pro převlékání i odpočinek a nechybí ani venkovní posezení. Vyrazte za aktivním zimním zážitkem na největší venkovní kluziště v Praze.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.ice-tec.cz/praha-letna.php",
 "slots": []
 },
@@ -1036,7 +1028,7 @@
 "https://prague.eu/cs/akce/kouzelna-rybovka-mateje-formana/": {
 "booking": "https://fok.cz/kouzelna-rybovka-2026",
 "description": "Tradiční české Vánoce v neobyčejné divadelní podobě přináší Kouzelná Rybovka v nastudování Matěje Formana. Oblíbená Česká mše vánoční od Jakub Jan Ryba ožívá v poetickém scénickém zpracování plném loutek, barevných kulis a hravé imaginace, která oslovuje děti i dospělé. Pod taktovkou Zdeňka Klaudy a v podání Symfonický orchestr hl. m. Prahy FOK vzniká kouzelný vánoční příběh, jenž spojuje hudbu, divadlo i emoce a vrací publikum do světa dětské fantazie.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://fok.cz/kouzelna-rybovka-mateje-formana-https://fok.cz/kouzelna-rybovka-2026",
 "slots": [
 {
@@ -1100,7 +1092,7 @@
 "https://prague.eu/cs/akce/ladovy-vanoce-na-marianskem/": {
 "booking": null,
 "description": "Vánoční atmosféra se po roce vrací na Mariánské náměstí před Novou radnici. Dobročinné vánoční trhy nabídnou výrobky příspěvkových a neziskových organizací i chráněných dílen, které potěší originálními dárky, dekoracemi a řemeslnými výrobky. Letošní ročník se ponese v duchu oblíbených postaviček českých večerníčků a přinese návštěvníkům program pro malé i velké.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": null,
 "slots": []
 },
@@ -1114,7 +1106,7 @@
 "https://prague.eu/cs/akce/lidova-zdobnost-v-betlemske-kapli-2026/": {
 "booking": "https://www.vanocnivystava.cz/events/",
 "description": "Letošní tradiční vánoční výstava v podzemních prostorách Betlémské kaple představuje předměty nesoucí rozmanité stopy lidové zdobnosti, především ty spojené s adventem a Vánocemi. Atmosféru doplňují betlémy, ozdobené vánoční stromečky i nejrůznější zvykoslovné artefakty. Výstava zároveň odhaluje, s jakým citem dokázali naši předkové zkrášlovat předměty každodenní potřeby prostou, nevyumělkovanou krásou.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "http://www.vanocnivystava.cz/",
 "slots": []
 },
@@ -1261,14 +1253,14 @@
 "https://prague.eu/cs/akce/milan-kunc-pop-renaissance/": {
 "booking": null,
 "description": "Milan Kunc patří k výrazným osobnostem umění druhé půlky dvacátého století, jehož dílo je zastoupeno v řadě významných veřejných i soukromých sbírek po celém světě. Již od sedmdesátých let rozvíjí osobitý vizuální jazyk, v němž se prolíná popkulturní estetika, ironie, surrealistická imaginace i citlivá reflexe společenských proměn.  Malba, socha, instalace i performance se v jeho tvorbě stávají prostředkem k pozorování světa, ve kterém se každodennost setkává s absurditou, humor s kritikou a osobní zkušenost s kolektivní pamětí. Kunc propojuje symboly Východu i Západu, vysoké i populární kultury, aniž by je hierarchizoval. Právě tato schopnost spojovat zdánlivě neslučitelné světy činí jeho dílo mimořádně aktuálním i v dnešním geopolitickém a společenském kontextu.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.museumkampa.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/milujeme-betlemy/": {
 "booking": null,
 "description": "'Světlo a pohyb' jsou hlavní téma letošní výstavy. Uvidíte tedy zatím největší množství mechanických betlémů, které jsme kdy vystavovali. A i světel a světýlek si také užijete více, než kdy jindy. Vystavujeme především práce současných betlemářů. Betlémy pečlivě vybíráme z celé ČR tak, abychom Vám představili využití různých materiálů a pestrost technologií. Vedle nových betlémů vystavujeme i renovace starších betlémů.  Tvorba betlémů v Čechách byla a je velmi oblíbená. Je tedy z čeho vybírat. Těšíme se, že vás naše expozice bude inspirovat k vlastní tvorbě betlémů, případně i ke společnému vystavování.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://brevnovskyklaster.cz",
 "slots": []
 },
@@ -1309,7 +1301,7 @@
 "https://prague.eu/cs/akce/nam-nam-narodil-se/": {
 "booking": "https://www.riseloutek.cz/program-2/",
 "description": "Josef s Marií marně hledají nocleh v Betlémě, a tak se nakonec Ježíšek narodí ve chlévě. Andělé tu novinu oznámí pastýřům, obyvatelům Betléma i třem králům, všichni pospíchají k jesličkám pozdravit narozené děťátko.Představení rodinného typu o narození Ježíše Krista doprovází instrumentální trio a dívčí pěvecké kvarteto. Zazní i některé známé koledy, které si na závěr můžete s účinkujícími zazpívat.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.riseloutek.cz/repertoar/nam-nam-narodil-se/",
 "slots": [
 {
@@ -1337,14 +1329,14 @@
 "https://prague.eu/cs/akce/neruda-field-neumann/": {
 "booking": null,
 "description": "J. Neruda, S. K. Neumann, T. R. Field – Třikrát nově v Muzeu literatury. Na hraně zítřka, Bílovice nad Svitavou 1915 a Špatně jsem dopad jsou názvy nových sálů, které se otevírají v rámci stále expozice Muzea literatury PNP.   Tři pozoruhodní autoři: Jan Neruda coby novinář, který v lehkém duchu nového žurnalistického útvaru – fejetonu – předjímá mnoho ze současných technických nástrojů každodennosti. Speciálně pro tento sál byl natočen krátký film na motivy Nerudovy sci-fi povídky. Stanislav Kostka Neumann jako básník zahradník, snící tulák a zároveň burácející hlas znějící svého času z moravských Bílovic. A v posledku nezařaditelný T. R. Field, bůh outsiderů a zpěvák nonsensových rýmů. To vše zasazeno v originální architektuře stálé expozice „Rozečtený svět“.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.muzeumliteratury.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/ngp-230-let/": {
 "booking": null,
 "description": "Dne 5. února 2026 uplynulo 230 let od založení Společnosti vlasteneckých přátel umění, soukromé společnosti, jejímž hlavním záměrem bylo otevření veřejně přístupné obrazárny a posléze i vytvoření umělecké sbírky. Umělecká díla získaná Společností vlasteneckých přátel umění jsou dodnes základními kameny sbírkového fondu NGP a řada z nich je vystavena v expozici 1796—1918: Umění dlouhého století, která se již svým názvem k tomuto spolku vztahuje. V rámci této expozice bude u příležitosti výročí otevřena komorní výstava, jež stručně nastíní 230 let vývoje, který vyústil v dnešní podobu NGP, jež byla zřízena zákonem v roce 1949, a tedy i existenci druhé předchůdkyně NGP, kterou byla Moderní galerie, založená roku 1902 císařem Františkem Josefem I.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.ngprague.cz/udalost/4659/ngp-230-let",
 "slots": []
 },
@@ -1403,7 +1395,7 @@
 "https://prague.eu/cs/akce/pribeh-orloje/": {
 "booking": "https://goout.net/cs/pribeh-orloje/szeddly/",
 "description": "Zažijte magickou Prahu plnou tajemství v prostorách, kde téměř 100 let ožívá odvěké kouzlo loutkářství a kde se realita prolíná s fantazií i legendami. Originální mechanické loutkové představení propojuje dva unikáty — Pražský orloj a legendární Divadlo Říše loutek.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://colosseumticket.cz/cs/akce/OHbM6qdlQoye66V8BMqAQQ-pribeh-orloje",
 "slots": [
 {
@@ -1471,7 +1463,7 @@
 "https://prague.eu/cs/akce/princ-a-vecernice/": {
 "booking": "https://divadlopohadek.cz/porad/2035-princ-a-vecernice/",
 "description": "Stačila jediná noc, aby se mladému princi Velenovi změnil celý svět. V okamžiku, kdy mu starý otec svěřil péči o království, učinil Velen rozhodnutí, které nešlo vzít zpět — provdal své tři sestry za tajemné a mocné vládce slunce, měsíce a větru. Sám přitom zahořel láskou ke krásné Večernici, sestře svých nových švagrů.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://divadlopohadek.cz/porad/2035-princ-a-vecernice/",
 "slots": [
 {
@@ -1510,7 +1502,7 @@
 "https://prague.eu/cs/akce/rozlevani-stedrovecerni-rybi-polevky/": {
 "booking": null,
 "description": "Štědrý den na Staroměstském náměstí se ponese ve znamení tradičních vánočních chutí a sváteční atmosféry. Pražský primátor se svým týmem zde od 11 hodin nabídne návštěvníkům oblíbenou rybí polévku, připravenou podle originálního receptu s kapkou koňaku a karamelem. Pro potřebné, kolemjdoucí i návštěvníky vánočních trhů bude připraveno 2 000 porcí. Přijďte si vychutnat jednu z oblíbených pražských štědrodenních tradic!",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": null,
 "slots": []
 },
@@ -1531,7 +1523,7 @@
 "https://prague.eu/cs/akce/sherlock-holmes-the-exhibition/": {
 "booking": null,
 "description": "Tato jedinečná expozice, pořádaná ve spolupráci s Muzeem Policie České republiky, poutavou a moderní formou přibližuje mladým lidem nejen svět nejslavnějšího detektiva všech dob, ale také mimořádnou osobnost jeho stvořitele, sira Arthura Conana Doyla. Sir Arthur Conan Doyle byl nejen významným spisovatelem, ale také lékařem, intelektuálem a pozorovatelem lidské povahy. Ve své tvorbě dokázal propojit logiku, vědecké myšlení, dedukci i hluboký smysl pro detail tak, jako jeho hrdina soukromý detektiv Sherlock Holmes. Výstava nabízí jedinečný interaktivní zážitek, během něhož se studenti stávají součástí vyšetřování a prostřednictvím autentických scén, dobových rekvizit, multimediálních stanovišť i vizuálně působivého prostředí objevují atmosféru viktoriánského Londýna i samotný proces vyšetřování. Projekt zároveň otevírá zajímavý přesah do oblasti literatury, historie, kriminalistiky, psychologie, ale také biologie, chemie i matematiky. Připraven je soubor pracovních listů inspirovaných výstavou a také zábavný kvíz. Na výstavě se spolu se svými studenty stanete součástí vyšetřování zločinu a přímo pod vedením a s nápovědami samotného Sherlocka Holmese případ vyřešíte. Hned u vstupu všichni obdrží speciální vyšetřovatelský zápisník, do kterého si zapisují svoje závěry a děrují možnosti. Na konci výstavy právě pomocí vyplněného zápisníku rozluští šifru a odhalí zločin. Mnoho interaktivních prvků a úkolů zaujme starší i mladší studenty a žáky a podpoří je v jejich soustředění a zájmu o vyšetřování. Historické kulisy a rekvizity navodí jedinečnou atmosféru starého Londýna v době 2. průmyslové revoluce.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.sherlockholmespraha.cz",
 "slots": []
 },
@@ -1559,14 +1551,14 @@
 "https://prague.eu/cs/akce/slavnostni-vanocni-koncert-2/": {
 "booking": "https://online.colosseumticket.cz/ct/standard/Hall/Index/4192158/O1_plu_cbYtTaf62evoi2h_plu_Gfw_rov__rov__xcodex_AGA1gFbU4wiWQi1FQlJ7El5hIcv16rn3xZYikg__?",
 "description": "Slavnostní vánoční koncert v Rudolfinu se v roce 2026 uskuteční na Boží hod vánoční, tedy v pátek 25. prosince 2026 od 20:00 hodin ve Dvořákově síni. Pod taktovkou dirigenta Jana Šrámka vystoupí Orchestr symfoniků z Prahy. Diváci se mohou těšit na slavné skladby klasické hudby od Bedřicha Smetany, Wolfganga Amadea Mozarta či Georgese Bizeta, přičemž vrcholem večera bude Dvořákova Novosvětská symfonie.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://online.colosseumticket.cz/ct/standard/Hall/Index/4192158/O1_plu_cbYtTaf62evoi2h_plu_Gfw_rov__rov__xcodex_AGA1gFbU4wiWQi1FQlJ7El5hIcv16rn3xZYikg__?",
 "slots": []
 },
 "https://prague.eu/cs/akce/spunt/": {
 "booking": "https://www.minor.cz/repertoar/spunt",
 "description": "Rodiče jsou taky děti.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.minor.cz/repertoar/spunt",
 "slots": [
 {
@@ -1623,7 +1615,7 @@
 "https://prague.eu/cs/akce/terra-incognita/": {
 "booking": null,
 "description": "Jak mediální a měřící technologie ovlivňují naše vnímání světa a vztah k němu?  Výstava Terra Incognita se na tuto otázku pokusí odpovědět pomocí filmových esejí a galerijních instalací. Zdůrazní při tom procesy, které v dlouhodobé perspektivě propojují zobrazování Země s jejím chápáním jako zdroje určeného k těžbě a přeměně v kapitál. Současně poukáže na to, že samotné mediální a měřící přístroje jsou na těžbě surovin závislé, protože obsahují různé minerály a drahé kovy. Kurátor: Martin Netočný",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.ghmp.cz",
 "slots": []
 },
@@ -1704,28 +1696,28 @@
 "https://prague.eu/cs/akce/trikralove-otuzilecke-plavani/": {
 "booking": null,
 "description": "Otužilci z České otužilecké unie se vnoří na Tři krále do Vltavy. Děje se tak každoročně 6. ledna, v pravé poledne, pod Karlovým mostem v místech, kde byl shozen do vody Jan Nepomucký. Otužilci se do Vltavy ponoří z paluby lodi Vodouch u pátého mostního pilíře Karlova mostu (počítáno ze staroměstské strany). Poplavou asi dvě stě metrů směrem k Muzeu Karlova mostu do přístaviště pod posledním dochovaným obloukem Juditina mostu. Zváni jsou nejen příznivci otužování, ale i všichni ti, kteří chtějí otužilce podpořit. Celou akci můžete sledovat z Karlova mostu a Křižovnického náměstí.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.prazskebenatky.cz/cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/trikralovy-pruvod/": {
 "booking": null,
 "description": "Historickým centrem Prahy projde ve středu 6. ledna 2027 tradiční průvod v čele se třemi králi na velbloudech. Slavnostní podívaná s doprovodem bubeníků a trubačů povede z Malostranského náměstí přes Karlův most na Staroměstské náměstí, kde program vyvrcholí koncertem a symbolickým předáním darů Ježíškovi v betlémě. Akce připomíná svátek Tří králů, který uzavírá vánoční období, a zároveň vyjadřuje podporu Tříkrálové sbírce pomáhající lidem v nouzi. Návštěvníci všech generací se mohou těšit na jedinečnou atmosféru jedné z tradičních zimních akcí v Praze.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://praha.charita.cz/akce/pruvod/",
 "slots": []
 },
 "https://prague.eu/cs/akce/tyden-sportu-zdarma/": {
 "booking": null,
 "description": "Každoročně v posledním týdnu roku otevírá řada pražských sportovišť své dveře veřejnosti zdarma. V rámci akce Týden sportu zdarma si tak Pražané mohou vybrat z tradiční sportovní nabídky, nebo naopak vyzkoušet aktivity, ke kterým se dosud nedostali, a poznat nové sporty na vlastní kůži.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://prahasportovni.cz/tyden-sportu-zdarma/",
 "slots": []
 },
 "https://prague.eu/cs/akce/vaclavske-vanoce/": {
 "booking": null,
 "description": "Václavské Vánoce 2026 se vzhledem k probíhající revitalizaci horní části Václavského náměstí uskuteční v parku za radnicí na Staroměstském náměstí. Místo je však to jediné, co se mění. Nezaměnitelná atmosféra 17. ročníku Václavských Vánoc zůstává, stejně tak jako podpora neziskových organizací, a tedy stánky s dárky z jejich chráněných dílen, široká nabídka občerstvení, fajn kapely, dětské sbory, Mikuláš, Betlémské světlo i Štědrovečerní bohoslužba pod širým nebem.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://centrumprahy.cz",
 "slots": []
 },
@@ -1782,7 +1774,7 @@
 "https://prague.eu/cs/akce/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/": {
 "booking": "https://www.mestskadivadlaprazska.cz/inscenace/2071/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/",
 "description": "Rodinné vánoční představení o tom, jak to asi mohlo vypadat na Vánoce u slavného spisovatele pana Karla Čapka a oslňující herečky paní Olgy Scheinpflugové.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.mestskadivadlaprazska.cz/inscenace/2071/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/",
 "slots": [
 {
@@ -1822,7 +1814,7 @@
 "https://prague.eu/cs/akce/vanoce/": {
 "booking": "https://www.minor.cz/repertoar/vanoce",
 "description": "Příběh o narození Ježíška se nemění, protože jak to tehdy bylo, stojí už jednou provždy psáno. Mění se ale doba a tím pádem i lidé, kteří si tenhle příběh vyprávějí. Cukroví, kapr a bramborový salát, koledy, svíčky, ozdoby, pohádky — jenže kdo byl vlastně Ježíšek a proč se narodil? Inscenace vytváří prostřednictvím scénických obrazů snovou, tajuplnou atmosféru Vánoc; dávná biblická historie se tu odvíjí z obyčejného příběhu Josefa a Marie, světy nadpřirozené a všední se prolnou, aby na okamžik zachytily naději, utrpení, zlobu i radost.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.minor.cz/repertoar/vanoce",
 "slots": [
 {
@@ -1917,7 +1909,7 @@
 "https://prague.eu/cs/akce/vanocni-koncert-j-j-ryba-ceska-mse-vanocni-2/": {
 "booking": "https://goout.net/cs/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/szouuoy/",
 "description": "Rybova Česká mše vánoční patří k neodmyslitelným symbolům českých Vánoc. Ve vánočním čase zazní v Dvořákově síni Rudolfina v podání předních sólistů, Komorního sboru EN ARCHÉ, Smíšeného pěveckého sboru Česká píseň a Komorního orchestru Vladimíra Sommera pod taktovkou Vojtěcha Jouzy. Slavnostní program doplní také moravské vánoční pastorely, které společně s oblíbenou „Rybovkou“ navodí výjimečnou atmosféru adventního období.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.rudolfinum.cz/event/38877-vanocni-koncert-j-j-ryba-ceska-mse-vanocni/",
 "slots": []
 },
@@ -2021,40 +2013,35 @@
 "https://prague.eu/cs/akce/vanocni-putovani-prazskym-hradem/": {
 "booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/vanocni-putovani-prazskym-hradem-2-13893#from-list",
 "description": "Advent a Vánoce na Pražském hradě opět doplní oblíbené Vánoční putování Pražským hradem, které zve na procházku slavnostně vyzdobeným hradním areálem. Od konce listopadu až do začátku ledna čeká návštěvníky cesta plná vánoční atmosféry, při níž mohou objevovat zákoutí Hradu v zimním hávu a zavítat také do vánočního labyrintu v Císařské konírně, který pro Pražský hrad připravilo Divadlo bratří Formanů a jejich přátelé. Akce je určena rodinám s dětmi, přátelům i všem, kdo si chtějí zpříjemnit předvánoční čas a užít si jedinečné prostředí jedné z nejvýznamnějších pražských památek.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://www.hrad.cz",
-"slots": [
-{
-"date": "2026-12-20",
-"time": "14:00"
-}
-]
+"slots": []
 },
 "https://prague.eu/cs/akce/vanocni-trhy-na-andelu/": {
 "booking": null,
 "description": "Na pěší zóně u stanice metra Anděl na vás čekají krásně nazdobené stánky s klasickým vánočním zbožím, originálními dárky a voňavé občerstvení. Každý den od 8 do 20 hodin si můžete dát něco dobrého na zahřátí a nakoupit vše, co k Vánocům patří.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://cs.wikipedia.org/wiki/Anděl_(Praha)",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-trhy-namesti-miru/": {
 "booking": null,
 "description": "Vánoční trhy na náměstí Míru každoročně otevírají adventní sezónu v Praze a ani letošní rok nebude výjimkou. Před kostelem sv. Ludmily vyroste řada malebných stánků, které nabídnou široký výběr vánočního zboží — od ozdob, keramických betlémů či dřevěných hraček až po výrobky z ovčího rouna, umělecké šperky a tradiční sváteční dobroty. Zapomenout můžete na předvánoční shon a vychutnat si kouzelnou atmosféru adventu provoněnou svařeným vínem a typickým vánočním občerstvením. Trhy na Míráku jsou jedním velkých pražských vánočních trhů a nabídka bude opět bohatá a plná originálního zboží.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "http://www.vanocnitrhy.cz/namesti-miru",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-trhy-namesti-republiky/": {
 "booking": null,
 "description": "Vánoční trhy na náměstí Republiky přinesou od 25. listopadu do 24. prosince 2026 tradiční předvánoční atmosféru do centra Prahy. V prostoru směrem do ulice V Celnici vyrostou desítky stánků s pestrou nabídkou vánočního zboží — od jmelí, adventních věnců, svíček, svícnů či ozdob až po hračky, cukrovinky, betlémy, adventní kalendáře i výrobky uměleckých řemesel. Nechybět bude ani typické vánoční občerstvení, které krásně dokreslí slavnostní náladu. Stačí se zastavit, zapomenout na shon a vychutnat si kouzlo Vánoc pod širým nebem.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "http://www.vanocnitrhy.cz/namesti-republiky",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-trhy-staromestske-namesti/": {
 "booking": "https://trhypraha.cz/program/kulturni-program-staromestske-namesti",
 "description": "Vánoční trhy na Staroměstském náměstí patří k největším a nejnavštěvovanějším svátečním akcím v České republice. Každoročně oživují historické centrum Prahy a přibližují návštěvníkům tradice českých Vánoc. V posledních letech si získávají pozornost a uznání světových médií, která je pravidelně řadí mezi nejkrásnější vánoční trhy na světě. Návštěvníky čekají desítky stylových stánků především s českými výrobky, pestrá nabídka gastronomických specialit i každodenní kulturní program plný hudby a folkloru. Dominantou náměstí je slavnostně nasvícený vánoční strom, zatímco vůně svařeného vína a tóny vánočních koled dotvářejí sváteční atmosféru.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://trhypraha.cz/",
 "slots": [
 {
@@ -2081,7 +2068,7 @@
 "https://prague.eu/cs/akce/vanocni-trhy-vaclavske-namesti/": {
 "booking": "https://trhypraha.cz/program/kulturni-program-vaclavske-namesti",
 "description": "Vánoční trhy na Václavském náměstí 2026 nabídnou adventní čas v jeho nejživější podobě, s vůní svařeného vína, ručně vyráběnými dárky z českých dílen a každodenním kulturním programem přímo v srdci města. Dřevěné domky lemující spodní část náměstí spojí tradiční řemesla s moderní gastronomií, zatímco hudební vystoupení, pěvecké sbory i rodinné programy budou doprovázet celé období až do Tří králů.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-24",
 "link": "https://trhypraha.cz/",
 "slots": []
 },
