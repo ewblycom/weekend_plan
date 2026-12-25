@@ -1264,26 +1264,6 @@
 "link": "https://brevnovskyklaster.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/muj-boj-zamilovany-muz/": {
-"booking": "https://www.nazabradli.cz/repertoar/muj-boj-zamilovany-muz/",
-"description": "Zapsaná reality show, autobiografická zpověď i literární událost 21. století — to vše lze napsat o šestidílné románové sérii Můj boj Karla Ove Knausgårda, norského spisovatele žijícího ve Švédsku.",
-"fetched": "2026-12-22",
-"link": "https://www.nazabradli.cz/repertoar/muj-boj-zamilovany-muz/",
-"slots": [
-{
-"date": "2026-12-04",
-"time": "19:00"
-},
-{
-"date": "2026-12-05",
-"time": "19:00"
-},
-{
-"date": "2027-01-08",
-"time": "19:00"
-}
-]
-},
 "https://prague.eu/cs/akce/my-dear-ada/": {
 "booking": null,
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
@@ -1389,6 +1369,42 @@
 {
 "date": "2027-01-07",
 "time": "19:00"
+}
+]
+},
+"https://prague.eu/cs/akce/prague-jazz-ensemble/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Atmosféra živé improvizace v srdci Prahy! V klubu Jazz Republic se představí Prague Jazz Ensemble — kvartet špičkových instrumentalistů, kteří přetvářejí jazzové tradice v neustále se vyvíjející hudební dialog. Lídrem kapely je Milan Potoček, v mládí byl ovlivněn uměním kultovního slovenského art-rockového klávesisty Mariana Vargy nebo multiinstrumentalistickým přístupem Mike Oldfielda.",
+"fetched": "2026-12-25",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-11-02",
+"time": "20:00"
+},
+{
+"date": "2026-11-13",
+"time": "20:00"
+},
+{
+"date": "2026-11-16",
+"time": "20:00"
+},
+{
+"date": "2026-12-03",
+"time": "20:00"
+},
+{
+"date": "2026-12-21",
+"time": "20:00"
+},
+{
+"date": "2026-12-28",
+"time": "20:00"
+},
+{
+"date": "2026-12-31",
+"time": "20:00"
 }
 ]
 },
