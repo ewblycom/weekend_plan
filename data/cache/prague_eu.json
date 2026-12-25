@@ -32,7 +32,7 @@
 "https://prague.eu/cs/akce/bara-mrazkova-charge-flipping/": {
 "booking": null,
 "description": "Co se stane s nerostem, když se jeho význam začne odvíjet od očekávání budoucnosti?    Sólová výstava Báry Mrázkové zkoumá, jak se nerostné materiály proměňují ve vědecky měřitelné a ekonomicky obchodovatelné hodnoty.    Audiovizuální esej a imerzivní instalace odhalují způsoby, jimiž se komplexita přírodních materiálů převádí do dat a parametrů, které určují jejich význam pro současné i budoucí technologie. Výstava se zaměřuje na způsoby, jakými jsou nerosty zobrazovány a představovány trhu, a zároveň na to, jak se při tomto procesu vytrácí jejich materiální původ a širší ekologické, ekonomické a geopolitické souvislosti. Otevírá tak otázku, jak hodnotu nerostů vedle jejich fyzických vlastností určují také potřeby technologií a představy o budoucnosti.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://etcgalerie.cz",
 "slots": []
 },
@@ -1294,8 +1294,8 @@
 "https://prague.eu/cs/akce/nadilka-u-zvirat/": {
 "booking": null,
 "description": "Od 28. do 30. prosince se mohou návštěvníci těšit na netradiční podívanou, při které zvířata dostanou desítky neprodaných vánočních stromečků. Smrky a jedle jim poslouží jako chutné zpestření jídelníčku, zajímavá hračka nebo podnět k objevování a zábavě. Přijďte se podívat, jak si obyvatelé zoo s vánoční nadílkou poradí!",
-"fetched": "2026-12-17",
-"link": "https://www.zoopraha.cz",
+"fetched": "2026-12-25",
+"link": "https://www.zoopraha.cz/aktualne/akce-v-zoo-praha/16480-vanocni-sleva-je-zpet-do-zoo-praha-za-stovku-az-do-konce-prazdnin",
 "slots": []
 },
 "https://prague.eu/cs/akce/nam-nam-narodil-se/": {
@@ -1585,14 +1585,14 @@
 "https://prague.eu/cs/akce/svatojakubske-vanoce/": {
 "booking": null,
 "description": "Prožijte druhý svátek vánoční v atmosféře baziliky sv. Jakuba. Tradiční koncert Svatojakubské Vánoce nabídne výběr českých i evropských vánočních skladeb, pastorel a koled, které rozezní jeden z nejkrásnějších pražských chrámových prostor. Vedle sopránu, houslí a flétny zazní také majestátní zvuk největších pražských varhan v podání Ireny Chřibkové. Na programu jsou díla, která vytvoří slavnostní hudební mozaiku vrcholícího vánočního času.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://auditeorganum.cz/koncerty/svatojakubske-vanoce-26-12-2026-v-16-00-hodin/",
 "slots": []
 },
 "https://prague.eu/cs/akce/swing-into-the-new-year/": {
 "booking": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
 "description": "Nový rok v rytmu swingu! Jazzová zpěvačka Elena Sonenshine vás v pražském klubu Reduta Jazz Club provede večerem plným nestárnoucích swingových melodií a jazzových klasik. Společně se svým kvartetem nabídne výběr toho nejlepšího ze swingového repertoáru a jedinečnou hudební atmosféru.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
 "slots": []
 },
@@ -1724,7 +1724,7 @@
 "https://prague.eu/cs/akce/valentyna-janu-hold-your-keys-tight/": {
 "booking": null,
 "description": "Výstava Hold Your Keys Tight představuje Valentýnu Janů jako autorku, která dlouhodobě zkoumá, jakými gesty, rytmy a postoji si ženy a queer lidé vytváří viditelnost ve veřejném prostoru, a která tuto otázku nyní přenáší do nočního města, tedy do prostředí, v němž se zranitelnost a svoboda těla prolínají nejzřetelněji. Název výstavy odkazuje k nenápadnému, ale přesto všeobecně srozumitelnému gestu klíčů sevřených mezi prsty, k tiché strategii sebeobrany, kterou si mnohé ženy osvojují cestou domů po setmění a která zároveň připomíná, že samozřejmost nočního pohybu nebyla nikdy rozdělena rovným dílem. Ústředním prvkem instalace je hybridní film, jehož námět se zrodil během autorčiny rezidence v newyorském Pioneer Works, scénář následně vznikal na rezidenci LaunchPad ve Francii a natáčení proběhlo v roce 2026 během rezidence v ISCP v New Yorku. Jeho hlavní postavou je stylizovaná hrdinka čerpající z noirové estetiky i z archetypu superhrdinky, která si však namísto role femme fatale, definované fascinací mužského pohledu (male gaze), určuje vlastní svébytnost. Ztvárňuje ji střídavě několik performerek, a Keywoman se tak místo portrétu jedné ženy stává zrcadlem kolektivní zkušenosti. Její cesta vede bytem, ulicemi nočního New Yorku i abstraktní tmou studia, a v jejím pohybu se kriticky přepisují historické figury flâneura a nightwalkera, pro něž byla svoboda toulat se městem samozřejmostí, ale pouze z mužské perspektivy.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://www.meetfactory.cz/cs",
 "slots": []
 },
@@ -1916,21 +1916,21 @@
 "https://prague.eu/cs/akce/vanocni-koncert-jakub-jan-ryba-ceska-mse-vanocni/": {
 "booking": "https://bsop.enigoo.cz/app/tickets/events/34",
 "description": "Česká mše vánoční bývá uváděná také jako mše „Hej, mistře“, nebo lidově „Rybovka“. Děj má zasazený do českého prostředí, pro svou prostotu a radostnou svěží atmosféru zůstává srozumitelnou a přístupnou širokému obecenstvu. Vánoční klasika v podání Bohemian Symphony Orchestra Prague, Bohemian Choir Prague a předních českých sólistů které povede šéfdirigent orchestru Martin Šanda.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://www.bsop.eu/events/vanocni-koncert-ceska-mse-vanocni/",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-koncert-na-starem-meste-prazskem/": {
 "booking": "https://www.bsop.eu/events/vanocni-koncert-26-12-2026/",
 "description": "Kostel U Salvátora rozezní vánoční a klasické melodie v podání členů Bohemian Symphony Orchestra Prague. Komorní koncert nabídne svátečně laděný, a přesto dokonale pestrý hudební mix. Nebudou v něm chybět tradiční vánoční skladby jako O Holy Night Adopha Adama nebo Gruberova Silent Night, kterou všichni znají pod názvem Tichá noc. Na své si přijdou také milovníci těch největších mistrů světové klasiky. Vivaldiho Čtvero ročních dob či Pachelbelův Kánon patří mezi nejznámější díla klasické hudby vůbec.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://www.kostelusalvatora.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/vanocni-koncert-v-kostele-sv-mikulase/": {
 "booking": null,
 "description": "Na první a druhý svátek vánoční se v kostele sv. Mikuláše uskuteční tradiční vánoční koncerty. V programu zazní Česká mše vánoční „Hej, mistře!“ od Jakuba Jana Ryby, jedno z nejznámějších děl české hudební tradice.",
-"fetched": "2026-12-17",
+"fetched": "2026-12-25",
 "link": "https://www.stnicholas.cz/kalendar-akci/vanocni-koncert-7/",
 "slots": [
 {
