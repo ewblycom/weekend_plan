@@ -25,7 +25,7 @@
 "https://prague.eu/cs/akce/alena-kotzmannova-magnetic-trip/": {
 "booking": null,
 "description": "Výstavní projekt Magnetic Trip Aleny Kotzmannové, který vzniká ve spolupráci s kurátorem Pavlem Kubesou přímo pro prostor Galerie NoD, přináší autorskou uměleckou sondu do magnetického dění uvnitř Země.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.nod.roxy.cz",
 "slots": []
 },
@@ -292,7 +292,7 @@
 "https://prague.eu/cs/akce/design-pro-vaclava-havla/": {
 "booking": null,
 "description": "Jakou roli může hrát design v životě prezidenta, nebo dokonce v životě celé země? Výstava Design pro Václava Havla, která vznikla u příležitosti nedožitých 90. narozenin prezidenta Václava Havla, představuje první polistopadovou hlavu státu prostřednictvím předmětů, kterými se obklopoval a které vznikaly pro Pražský hrad během jeho prezidentství.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
 },
@@ -335,14 +335,14 @@
 "https://prague.eu/cs/akce/duhovy-silvestr-disco-royale/": {
 "booking": null,
 "description": "Přivítejte rok 2027 ve stylu Studia 54 — čeká vás noc plná flitrů, divokého tance, zlaté éry disca, nespoutané zabavy a queer safe space. Přeneste se na jednu noc do konce 70. let v New Yorku. Do místa, kde se potkávaly legendy, šampaňské teklo proudem a noc nikdy nekončila. Legendární Studio 54 ožívá v luxusních prostorách sálu Empire Hall v srdci Slovanského domu — tentokrát v ještě zářivější a duhové edici Disco Royale.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.praguepride.com/silvestr/",
 "slots": []
 },
 "https://prague.eu/cs/akce/dvojice-karolina-rossi-a-janek-rous/": {
 "booking": null,
 "description": "Série komorních výstav Dvojice tematizuje partnerské soužití dvou aktivních umělců. Pátá výstava tohoto cyklu přivádí do ateliéru Věry a Vladimíra Janouškových Karolínu Rossí a Janka Rouse. Vedle odkazu Janouškových se poprvé představuje umělecký pár, jehož práce stojí na zcela odlišných prostředcích. Karolína Rossí je vizuální umělkyně, která vytváří především obrazy, které občas přecházejí do objektů. Janek Rous se pohybuje na pomezí performance, videa a práce se zvukem. Právě tato rozdílnost možná vysvětluje, proč spolu vystavují teprve poprvé.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.nvvj.cz",
 "slots": []
 },
@@ -433,151 +433,167 @@
 "https://prague.eu/cs/akce/farmarsky-trh-hermanak/": {
 "booking": null,
 "description": "Na trhu na Řezáčově náměstí můžete nakupovat udržitelně do proutěných košíků a po zvážení odnášet v papírových nebo vlastních obalech. Nakoupíte zde kvalitní a čerstvé potraviny podle sezóny přímo od farmářů, v bio i ne-bio kvalitě, řezané byliny, houby, koření, cukrovinky, mošty, med, oleje, pečivo a chléb, domácí vajíčka od slepic s výběhem, nakládanou zeleninu, květiny, víno, pivo, různé lahůdky. Můžete se tu najíst, napít a dát si dát kávu. Sympatické je umístění trhu pod stromy, které i v letních měsících dávají příjemný stín.",
-"fetched": "2026-12-16",
+"fetched": "2026-12-26",
 "link": "https://www.farmarsketrziste.cz/trh/hermanak",
 "slots": [
 {
-"date": "2026-02-07",
+"date": "2027-01-16",
 "time": "09:00"
 },
 {
-"date": "2026-02-14",
+"date": "2027-01-23",
 "time": "09:00"
 },
 {
-"date": "2026-02-21",
+"date": "2027-01-30",
 "time": "09:00"
 },
 {
-"date": "2026-02-28",
+"date": "2027-02-06",
 "time": "09:00"
 },
 {
-"date": "2026-03-07",
+"date": "2027-02-13",
 "time": "09:00"
 },
 {
-"date": "2026-03-14",
+"date": "2027-02-20",
 "time": "09:00"
 },
 {
-"date": "2026-03-21",
-"time": "08:30"
-},
-{
-"date": "2026-04-11",
-"time": "08:30"
-},
-{
-"date": "2026-04-18",
-"time": "08:30"
-},
-{
-"date": "2026-05-02",
-"time": "08:30"
-},
-{
-"date": "2026-05-09",
-"time": "08:30"
-},
-{
-"date": "2026-05-16",
-"time": "08:30"
-},
-{
-"date": "2026-05-23",
-"time": "08:30"
-},
-{
-"date": "2026-06-06",
-"time": "08:30"
-},
-{
-"date": "2026-06-13",
-"time": "08:30"
-},
-{
-"date": "2026-06-20",
-"time": "08:30"
-},
-{
-"date": "2026-07-11",
-"time": "08:30"
-},
-{
-"date": "2026-07-18",
-"time": "08:30"
-},
-{
-"date": "2026-08-01",
-"time": "08:30"
-},
-{
-"date": "2026-08-08",
-"time": "08:30"
-},
-{
-"date": "2026-08-15",
-"time": "08:30"
-},
-{
-"date": "2026-08-22",
-"time": "08:30"
-},
-{
-"date": "2026-09-05",
-"time": "08:30"
-},
-{
-"date": "2026-09-12",
-"time": "08:30"
-},
-{
-"date": "2026-09-19",
-"time": "08:30"
-},
-{
-"date": "2026-10-03",
-"time": "08:30"
-},
-{
-"date": "2026-10-10",
-"time": "08:30"
-},
-{
-"date": "2026-10-17",
-"time": "08:30"
-},
-{
-"date": "2026-10-24",
-"time": "08:30"
-},
-{
-"date": "2026-11-07",
-"time": "08:30"
-},
-{
-"date": "2026-11-14",
-"time": "08:30"
-},
-{
-"date": "2026-11-21",
-"time": "08:30"
-},
-{
-"date": "2026-11-28",
-"time": "08:30"
-},
-{
-"date": "2026-12-05",
+"date": "2027-02-27",
 "time": "09:00"
 },
 {
-"date": "2026-12-12",
+"date": "2027-03-06",
 "time": "09:00"
 },
 {
-"date": "2026-12-19",
+"date": "2027-03-13",
+"time": "09:00"
+},
+{
+"date": "2027-03-20",
+"time": "08:30"
+},
+{
+"date": "2027-04-03",
+"time": "08:30"
+},
+{
+"date": "2027-04-10",
+"time": "08:30"
+},
+{
+"date": "2027-04-17",
+"time": "08:30"
+},
+{
+"date": "2027-05-01",
+"time": "08:30"
+},
+{
+"date": "2027-05-08",
+"time": "08:30"
+},
+{
+"date": "2027-05-15",
+"time": "08:30"
+},
+{
+"date": "2027-05-22",
+"time": "08:30"
+},
+{
+"date": "2027-06-05",
+"time": "08:30"
+},
+{
+"date": "2027-06-12",
+"time": "08:30"
+},
+{
+"date": "2027-06-19",
+"time": "08:30"
+},
+{
+"date": "2027-07-10",
+"time": "08:30"
+},
+{
+"date": "2027-07-17",
+"time": "08:30"
+},
+{
+"date": "2027-07-24",
+"time": "08:30"
+},
+{
+"date": "2027-08-07",
+"time": "08:30"
+},
+{
+"date": "2027-08-14",
+"time": "08:30"
+},
+{
+"date": "2027-08-21",
+"time": "08:30"
+},
+{
+"date": "2027-09-04",
+"time": "08:30"
+},
+{
+"date": "2027-09-11",
+"time": "08:30"
+},
+{
+"date": "2027-09-18",
+"time": "08:30"
+},
+{
+"date": "2027-10-02",
+"time": "08:30"
+},
+{
+"date": "2027-10-09",
+"time": "08:30"
+},
+{
+"date": "2027-10-16",
+"time": "08:30"
+},
+{
+"date": "2027-10-23",
+"time": "08:30"
+},
+{
+"date": "2027-11-06",
+"time": "08:30"
+},
+{
+"date": "2027-11-13",
+"time": "08:30"
+},
+{
+"date": "2027-11-20",
+"time": "08:30"
+},
+{
+"date": "2027-11-27",
+"time": "08:30"
+},
+{
+"date": "2027-12-04",
+"time": "09:00"
+},
+{
+"date": "2027-12-11",
+"time": "09:00"
+},
+{
+"date": "2027-12-18",
 "time": "09:00"
 }
 ]
@@ -613,7 +629,7 @@
 "https://prague.eu/cs/akce/hospodyne-umelkyne-milenka-tridy-superlux/": {
 "booking": null,
 "description": "Výstava se prostřednictvím historického materiálu zaměřuje na představy o roli žen v rodině, práci i společnosti. Ukazuje proměnu takových představ v závislosti na dobových společenských normách a kulturních očekáváních a zároveň otevírá otázku, nakolik tyto stereotypy ovlivňují naše dnešní životy.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.vipergallery.org/cs",
 "slots": []
 },
@@ -876,6 +892,13 @@
 "time": "16:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/judo-gala-ples/": {
+"booking": "https://www.judogalaples.cz/#stoly",
+"description": "Judo Gala ples velkolepě završí oslavy 90 let juda v České republice. Slavnostní večer přivítá olympioniky, bývalé i současné reprezentanty, trenéry, mladé judisty i osobnosti veřejného života a nabídne bohatý kulturní program. Hlavní hvězdou akce bude dvojnásobný olympijský vítěz Lukáš Krpálek. Gala ples se uskuteční v sobotu 16. ledna 2027 od 19 hodin v Empire Hall ve Slovanském domě v Praze 1.",
+"fetched": "2026-12-26",
+"link": "https://www.judogalaples.cz/",
+"slots": []
 },
 "https://prague.eu/cs/akce/justin-lavash/": {
 "booking": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
@@ -1267,7 +1290,7 @@
 "https://prague.eu/cs/akce/my-dear-ada/": {
 "booking": null,
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.meetfactory.cz",
 "slots": []
 },
@@ -1546,7 +1569,7 @@
 "https://prague.eu/cs/akce/silvestr-na-staromestskem-namesti/": {
 "booking": null,
 "description": "Návštěvníky Staroměstského náměstí čeká oslava konce roku v rytmu různých hudebních žánrů. Sedmihodinová show začne odpolední oslavou konce roku pro nejmenší a následovat bude hudební maraton ve velkém stylu.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": null,
 "slots": []
 },
@@ -1560,7 +1583,7 @@
 "https://prague.eu/cs/akce/silvestrovske-derby/": {
 "booking": "https://www.ticketportal.cz/event/40-SILVESTROVSKE-DERBY-INTERNACIONALU",
 "description": "Silvestrovské derby pražských „S“ uzavírá tradičně fotbalový rok v Česku. Na stadionu se 31. prosince od 11 hodin nejprve utkají veteráni v již 23. vzájemném derby, na které naváže jubilejní 40. zápas internacionálů. V obou duelech nastoupí bývalí hráči dvou nejslavnějších českých klubů, SK Slavia Praha a AC Sparta Praha. Tradice Silvestrovského derby sahá až do roku 1986 a každoročně přináší setkání fotbalových legend, které symbolicky uzavírá sportovní dění uplynulého roku.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.silvestrovskederby.cz/vstupenky",
 "slots": []
 },
@@ -1638,7 +1661,7 @@
 "https://prague.eu/cs/akce/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa/": {
 "booking": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
 "description": "Pan L. A. Davison, původem z Oklahomy, kde získal hudební vzdělání je nejen skvělý zpěvák, ale též omračující showman. Do Reduty tentokrát přijde se svým zbrusu novým projektem, na kterém se podílí celá řada nejlepších českých hudebníků. Uslyšíte legendy soulu a jazzu, od Raye Charlese po Jamese Browna, v neotřelých aranžích a skvělém provedení.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
 "slots": []
 },
@@ -1747,7 +1770,7 @@
 "https://prague.eu/cs/akce/vanoce-na-vinici/": {
 "booking": null,
 "description": "Akce Vánoce na vinici zve o víkendech do vyhřívaného stanu na sklenku svařeného vína či punče, k procházkám mezi vinicemi i k obdivování výhledů na adventně rozzářenou Prahu.",
-"fetched": "2026-12-18",
+"fetched": "2026-12-26",
 "link": "https://www.villarichter.cz/silvestr-na-vinici/",
 "slots": []
 },
