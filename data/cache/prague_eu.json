@@ -1,20 +1,4 @@
 {
-"https://prague.eu/cs/akce/352342/": {
-"booking": "https://www.minor.cz/repertoar/libozvuky",
-"description": "Interaktivní hudební inscenace pro celou rodinu.",
-"fetched": "2026-12-24",
-"link": "https://www.minor.cz/repertoar/libozvuky/",
-"slots": [
-{
-"date": "2026-11-15",
-"time": "15:00"
-},
-{
-"date": "2026-12-27",
-"time": "15:00"
-}
-]
-},
 "https://prague.eu/cs/akce/adventni-trhy-na-jiraku/": {
 "booking": null,
 "description": "Vánoční trhy před kostelem Nejsvětějšího Srdce Páně nabídnou tradiční adventní stánky s dárky, řemeslnými výrobky, vánočními dekoracemi, horkými nápoji a svátečními specialitami. Sváteční atmosféru vytvoří slavnostně rozsvícený vánoční strom, oblíbená Srdíčková lípa a bohatý kulturní program plný koncertů, pohádek, vystoupení dětí i dalších adventních překvapení.",
@@ -82,19 +66,19 @@
 "link": "https://www.betlemskesvetlo.cz/rozvoz-a-mistni-akce/",
 "slots": []
 },
-"https://prague.eu/cs/akce/casokryt/": {
-"booking": "https://www.nazabradli.cz/repertoar/casokryt/",
-"description": "Lidé obecně touží ve svých vzpomínkách utíkat do šťastné minulosti, chtějí ji znovu prožít. Ale co se stane, když do minulosti chtějí utéct celé národy?",
-"fetched": "2026-12-22",
-"link": "https://www.nazabradli.cz/repertoar/casokryt/",
+"https://prague.eu/cs/akce/cerny-partyzan/": {
+"booking": "https://www.minor.cz/repertoar/cerny-partyzan",
+"description": "Western z Vysočiny. Inscenace podle skutečného příběhu romského hrdiny Josefa Serinka.",
+"fetched": "2026-12-28",
+"link": "https://www.minor.cz/repertoar/cerny-partyzan",
 "slots": [
 {
-"date": "2026-12-09",
-"time": "19:00"
+"date": "2026-12-29",
+"time": "18:00"
 },
 {
-"date": "2027-01-07",
-"time": "19:00"
+"date": "2027-01-09",
+"time": "15:00"
 }
 ]
 },
@@ -296,22 +280,14 @@
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
 },
-"https://prague.eu/cs/akce/dobre-rano-s-findou/": {
-"booking": "https://zdjc.cz/cs/program/dobre-rano-s-findou/",
-"description": "Nekorektní komedie o hyperkorektnosti, v níž autor a režisér Jan Svěrák trefně komentuje témata dnešní společnosti a přitom otvírá dilemata, která rozčeří názory diváků.",
-"fetched": "2026-12-16",
-"link": "https://zdjc.cz/cs/program/dobre-rano-s-findou/",
+"https://prague.eu/cs/akce/discoland/": {
+"booking": "https://www.nazabradli.cz/repertoar/discoland/",
+"description": "Říká se, že kdo si pamatuje devadesátky, ten je neprožil. Ale co když se na tuto dobu snažíme zapomenout i z jiných důvodů?",
+"fetched": "2026-12-28",
+"link": "https://www.nazabradli.cz/repertoar/discoland/",
 "slots": [
 {
-"date": "2026-09-19",
-"time": "19:00"
-},
-{
-"date": "2026-11-02",
-"time": "19:00"
-},
-{
-"date": "2026-12-22",
+"date": "2027-01-12",
 "time": "19:00"
 }
 ]
@@ -345,22 +321,6 @@
 "fetched": "2026-12-26",
 "link": "https://www.nvvj.cz",
 "slots": []
-},
-"https://prague.eu/cs/akce/encyklopedie-akcniho-filmu/": {
-"booking": "https://podpalmovkou.cz/inscenace/encyklopedie-akcniho-filmu",
-"description": "Sci-fi komedie o svobodných lidech v nesvobodné době.",
-"fetched": "2026-12-16",
-"link": "https://podpalmovkou.cz/inscenace/encyklopedie-akcniho-filmu",
-"slots": [
-{
-"date": "2026-11-02",
-"time": "19:00"
-},
-{
-"date": "2026-12-22",
-"time": "19:00"
-}
-]
 },
 "https://prague.eu/cs/akce/extraliga-ledniho-hokeje-zapasy-hc-sparta-praha-v-o2-arene/": {
 "booking": "https://www.hcsparta.cz/vstupenky.asp",
@@ -598,6 +558,18 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/ferda-mravenec-2-dobrodruzstvi-brouka-pytlika/": {
+"booking": "https://www.imagetheatre.cz/show/ferda-mravenec-2-dobrodruzstvi-brouka-pytlika/",
+"description": "Všechno zná, všechno ví, na všechno nám odpoví … Pohádkový muzikál na motivy slavné knížky Ondřeje Sekory. Děti se setkají s Ferdou Mravencem, Broukem Pytlíkem, Pavoukem Vodouchem, zlým Potápníkem, půvabnou Splešťulí Blátivou, Cvrčkem a dalšími postavičkami známých dětských bajek.",
+"fetched": "2026-12-28",
+"link": "https://www.imagetheatre.cz/show/ferda-mravenec-2-dobrodruzstvi-brouka-pytlika/",
+"slots": [
+{
+"date": "2027-01-09",
+"time": "11:00"
+}
+]
+},
 "https://prague.eu/cs/akce/franck-alasseur-reveles/": {
 "booking": null,
 "description": "Nové malby nabízí hluboký vhled do samotného procesu tvorby Francka Alasseura. Odhalují logiku svého vzniku – pigment, tlak nástroje a doba schnutí se zde prolínají v jedinečné harmonii.    Kurátor: Jakub Grosz",
@@ -611,6 +583,18 @@
 "fetched": "2026-12-21",
 "link": "https://www.o2universum.cz/events/frank-sinatra-friends-live-show-from-las-vegas/?lang=cs",
 "slots": []
+},
+"https://prague.eu/cs/akce/gulliverovy-cesty/": {
+"booking": "https://www.mestskadivadlaprazska.cz/inscenace/2131/gulliverovy-cesty/",
+"description": "Rodinné představení podle slavného fantastického cestopisu propojující loutky, masky, činohru a hudební divadlo.",
+"fetched": "2026-12-28",
+"link": "https://www.mestskadivadlaprazska.cz/inscenace/2131/gulliverovy-cesty/",
+"slots": [
+{
+"date": "2027-01-09",
+"time": "15:00"
+}
+]
 },
 "https://prague.eu/cs/akce/havel-alive/": {
 "booking": "https://www.hrad.cz/cs/kultura-na-hrade/program/havel-alive-13823#from-list",
@@ -775,7 +759,7 @@
 "https://prague.eu/cs/akce/infinite-frontiers/": {
 "booking": null,
 "description": "Od oceánských hlubin po vesmír se společnost vydává za hranice známého a obyvatelného světa. Vzdálená a neznámá místa si představujeme, mapujeme a zkoumáme. Technologiemi mediované procesy místa přetváří v krajiny zdrojů a příležitostí. Těmto imaginativním světům čísel a užitku pak podléhají všechny další hodnoty, vztahy a podoby, které si s krajinou spojujeme.  Výstava Infinite Frontiers zkoumá, jak se vědecké poznání a technologický pokrok prolínají s koloniálními představami, mocenskými zájmy a touhou po nových územích. Připomíná, že žádná hranice není jen čárou na mapě a žádné „neznámé“ místo není prázdné. Jaké vztahy ke vzdáleným světům vytváříme – a co si do nich přenášíme ze světa, který už obýváme?",
-"fetched": "2026-12-20",
+"fetched": "2026-12-28",
 "link": "https://www.gamu.cz",
 "slots": []
 },
@@ -825,26 +809,6 @@
 "link": "https://pragjesu.cz/j-j-ryba-ceska-mse-vanocni/",
 "slots": []
 },
-"https://prague.eu/cs/akce/jakub-jan-ryba-ceska-mse-vanocni-4/": {
-"booking": "https://www.hybernia.eu/predstaveni/jakub-jan-ryba-ceska-mse-vanocni/",
-"description": "Jaké by to byly Vánoce bez tradiční „Rybovky“, tedy České mše vánoční od Jakuba Jana Ryby? Vždy v předvánoční čas se jako zázrakem Divadlo Hybernia promění na kostel, kde diváci zažijí kouzelné chvíle, které připomenou původní poselství Vánoc, které je o rodinné pohodě a především naději. Neopakovatelná vánoční podívaná s živým orchestrem, zpěváky, divadelním představením a velkolepými projekcemi v jednom.",
-"fetched": "2026-12-24",
-"link": "https://www.hybernia.eu/predstaveni/jakub-jan-ryba-ceska-mse-vanocni/",
-"slots": [
-{
-"date": "2026-12-23",
-"time": "14:00"
-},
-{
-"date": "2026-12-23",
-"time": "17:00"
-},
-{
-"date": "2026-12-26",
-"time": "14:00"
-}
-]
-},
 "https://prague.eu/cs/akce/jenicek-a-marenka-2/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/jenicek-a-marenka-1873824",
 "description": "Nejslavnější opera německého skladatele Engelberta Humperdincka na námět oblíbené pohádky bratří Grimmů v poetickém zpracování režiséra Matěje Formana a s českým textem básníka Radka Malého. Kouzelná a napínavá pohádková opera plná dobrodružství, nebezpečí a odvahy.",
@@ -870,26 +834,6 @@
 {
 "date": "2027-01-01",
 "time": "17:00"
-}
-]
-},
-"https://prague.eu/cs/akce/jeziskovi-v-patach/": {
-"booking": null,
-"description": "Jeden hoch. Tisíc otázek. Jedno kouzelné dobrodružství na cestě kolem světa! Dobrodružné putování okolo světa po stopách Ježíška, spojené s pátráním po smyslu vánočních tradic a velkolepým odhalením kouzla Vánoc.",
-"fetched": "2026-12-16",
-"link": "https://divadlopohadek.cz/porad/2037-jeziskovi-v-patach/",
-"slots": [
-{
-"date": "2026-12-21",
-"time": "16:00"
-},
-{
-"date": "2026-12-22",
-"time": "16:00"
-},
-{
-"date": "2026-12-23",
-"time": "16:00"
 }
 ]
 },
@@ -970,12 +914,21 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/kam-na-rybovu-ceskou-msi-vanocni/": {
-"booking": null,
-"description": "V době vánoční rozeznívá prostory kostelů, koncertních sálů i náměstí nejznámější skladba českých Vánoc — Česká mše vánoční Jakuba Jana Ryby, pastorální mše z roku 1796 o zvěstování Kristova narození a příchodu pastýřů k jesličkám.",
-"fetched": "2026-12-23",
-"link": null,
-"slots": []
+"https://prague.eu/cs/akce/kasparek-v-pekle/": {
+"booking": "https://www.riseloutek.cz/repertoar/kasparek-v-pekle/",
+"description": "Princezna Majdalenka se omylem dostane do pekla. Kašpárek, vždy připraven přispěchat na pomoc každému, kdo je v nebezpečí, se se svým kamarádem Honzou vydá princeznu osvobodit.",
+"fetched": "2026-12-28",
+"link": "https://www.riseloutek.cz/repertoar/kasparek-v-pekle/",
+"slots": [
+{
+"date": "2027-01-09",
+"time": "14:00"
+},
+{
+"date": "2027-01-09",
+"time": "16:00"
+}
+]
 },
 "https://prague.eu/cs/akce/kluziste-na-letne/": {
 "booking": null,
@@ -987,12 +940,44 @@
 "https://prague.eu/cs/akce/kluziste-vaclavske-namesti/": {
 "booking": "https://www.ice-tec.cz/#rezervaceblok",
 "description": "Od 28. listopadu si můžete zabruslit na kluzišti na Václavském náměstí. Ledová plocha nabídne prostor pro aktivní odpočinek v centru Prahy začátečníkům, rekreačním bruslařům i zkušenějším návštěvníkům. Stačí si přinést vlastní brusle, případně využít půjčovnu přímo na místě. Kluziště může být příjemným zpestřením zimní procházky městem i příležitostí k setkání s přáteli nebo rodinnému výletu.",
-"fetched": "2026-12-20",
+"fetched": "2026-12-28",
 "link": "https://praguevisitorpass.eu/",
 "slots": [
 {
 "date": "2026-12-31",
 "time": "09:00"
+}
+]
+},
+"https://prague.eu/cs/akce/kocour-v-botach/": {
+"booking": "https://www.svandovodivadlo.cz/inscenace/463/kocour-v-botach/5930",
+"description": "Žili byli tři bratři a tatínek jim nechal dědictví...",
+"fetched": "2026-12-28",
+"link": "https://www.svandovodivadlo.cz/inscenace/463/kocour-v-botach/5930",
+"slots": [
+{
+"date": "2027-01-10",
+"time": "15:00"
+},
+{
+"date": "2027-01-10",
+"time": "17:00"
+}
+]
+},
+"https://prague.eu/cs/akce/kocourek-modroocko/": {
+"booking": "https://www.imagetheatre.cz/show/kocourek-modroocko/",
+"description": "Kocourek Modroočko je malé kotě, které se teprve učí pořádnému kočičímu životu. Jeho průvodcem je učený Bělovous Zrzunda a krásná kočka Zelenoočka. Postupně zjišťuje, jak dovede být ten „opravdový“ kočičí život zajímavý, někdy trochu krutý, ale především krásný. Na svém prvním výletě potkává různá zvířátka — křečka, krtka, králíka, psa, myši a různé kočičí kamarády. On i děti tak mohou poznávat jejich zvyky, chování, místa, kde žijí, čím se živí ale také jak se k nim chová člověk.",
+"fetched": "2026-12-28",
+"link": "https://www.imagetheatre.cz/show/kocourek-modroocko/",
+"slots": [
+{
+"date": "2026-12-13",
+"time": "15:00"
+},
+{
+"date": "2027-01-10",
+"time": "15:00"
 }
 ]
 },
@@ -1031,6 +1016,13 @@
 "time": "19:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/koncerty-v-zrcadlove-kapli/": {
+"booking": "https://www.viamusica.cz/cs/misto-akce/klementinum-zrcadlova-kaple",
+"description": "Zrcadlová kaple Klementina, jeden z nejvýznamnějších barokních interiérů Prahy, představuje důstojné a akusticky výjimečné prostředí pro pravidelné koncerty klasické hudby. Návštěvníci zde mohou v reprezentativním prostoru zdobeném mramorem, zrcadly a bohatou freskovou výmalbou vyslechnout špičková hudební vystoupení, zahrnující tvorbu předních českých i světových skladatelů, jako jsou Vivaldi, Mozart, Bach či Beethoven. Kaple, jež je součástí historického komplexu Klementina, nabízí jedinečnou možnost propojit kulturní zážitek s architektonickým skvostem evropského baroka.",
+"fetched": "2026-12-28",
+"link": "https://www.viamusica.cz/cs/misto-akce/klementinum-zrcadlova-kaple",
+"slots": []
 },
 "https://prague.eu/cs/akce/konec-jara/": {
 "booking": "https://www.nazabradli.cz/repertoar/konec-jara/",
@@ -1287,6 +1279,18 @@
 "link": "https://brevnovskyklaster.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/": {
+"booking": "https://zdjc.cz/cs/program/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/",
+"description": "Divadelní fantasy z podivného i podivuhodného města Ankh-Morporku, které ohrožuje neznámá, ozbrojená postava. Místní občanské nepokoje může uklidnit jen přímý potomek bývalých králů, současný člen Noční hlídky, adoptovaný trpaslík, desátník Karotka. Ten však o získání takového postu nestojí… Po čem tedy touží?",
+"fetched": "2026-12-28",
+"link": "http://www.divadloaqu­alung.cz",
+"slots": [
+{
+"date": "2027-01-10",
+"time": "19:00"
+}
+]
+},
 "https://prague.eu/cs/akce/my-dear-ada/": {
 "booking": null,
 "description": "Výstava My Dear Ada (umělá a umělecká inteligence) ohledává a testuje možnosti tvorby a interpretace obrazů a textů v době vývoje umělé inteligence (AI). Představuje výběr z vědeckých a uměleckých děl předznamenávajících vznik a inovativní způsoby používání univerzálních počítačů (Ada Lovelace, Zdeněk Sýkora) a uvádí je do souvislostí s tvorbou vizuálního umění před AI a během učení AI expertních systémů (Milan Guštar, Magdalena Wutkowska, Jana Bernartová). Pro výstavu vznikly práce v interakci s AI proto-agenty (Virtuální futuroložka A°D°A), jsou tedy výsledkem sítě lidských a mimolidských aktérů (Paleofuture Lab, Zdeňka Němcová Zedníčková a Haruka Kajiura) a působí napříč vizuálním uměním, architekturou, technikou a technologií.",
@@ -1301,34 +1305,6 @@
 "link": "https://www.zoopraha.cz/aktualne/akce-v-zoo-praha/16480-vanocni-sleva-je-zpet-do-zoo-praha-za-stovku-az-do-konce-prazdnin",
 "slots": []
 },
-"https://prague.eu/cs/akce/nam-nam-narodil-se/": {
-"booking": "https://www.riseloutek.cz/program-2/",
-"description": "Josef s Marií marně hledají nocleh v Betlémě, a tak se nakonec Ježíšek narodí ve chlévě. Andělé tu novinu oznámí pastýřům, obyvatelům Betléma i třem králům, všichni pospíchají k jesličkám pozdravit narozené děťátko.Představení rodinného typu o narození Ježíše Krista doprovází instrumentální trio a dívčí pěvecké kvarteto. Zazní i některé známé koledy, které si na závěr můžete s účinkujícími zazpívat.",
-"fetched": "2026-12-24",
-"link": "https://www.riseloutek.cz/repertoar/nam-nam-narodil-se/",
-"slots": [
-{
-"date": "2026-12-13",
-"time": "14:00"
-},
-{
-"date": "2026-12-13",
-"time": "16:00"
-},
-{
-"date": "2026-12-19",
-"time": "14:00"
-},
-{
-"date": "2026-12-19",
-"time": "16:00"
-},
-{
-"date": "2026-12-25",
-"time": "15:00"
-}
-]
-},
 "https://prague.eu/cs/akce/neruda-field-neumann/": {
 "booking": null,
 "description": "J. Neruda, S. K. Neumann, T. R. Field – Třikrát nově v Muzeu literatury. Na hraně zítřka, Bílovice nad Svitavou 1915 a Špatně jsem dopad jsou názvy nových sálů, které se otevírají v rámci stále expozice Muzea literatury PNP.   Tři pozoruhodní autoři: Jan Neruda coby novinář, který v lehkém duchu nového žurnalistického útvaru – fejetonu – předjímá mnoho ze současných technických nástrojů každodennosti. Speciálně pro tento sál byl natočen krátký film na motivy Nerudovy sci-fi povídky. Stanislav Kostka Neumann jako básník zahradník, snící tulák a zároveň burácející hlas znějící svého času z moravských Bílovic. A v posledku nezařaditelný T. R. Field, bůh outsiderů a zpěvák nonsensových rýmů. To vše zasazeno v originální architektuře stálé expozice „Rozečtený svět“.",
@@ -1341,6 +1317,13 @@
 "description": "Dne 5. února 2026 uplynulo 230 let od založení Společnosti vlasteneckých přátel umění, soukromé společnosti, jejímž hlavním záměrem bylo otevření veřejně přístupné obrazárny a posléze i vytvoření umělecké sbírky. Umělecká díla získaná Společností vlasteneckých přátel umění jsou dodnes základními kameny sbírkového fondu NGP a řada z nich je vystavena v expozici 1796—1918: Umění dlouhého století, která se již svým názvem k tomuto spolku vztahuje. V rámci této expozice bude u příležitosti výročí otevřena komorní výstava, jež stručně nastíní 230 let vývoje, který vyústil v dnešní podobu NGP, jež byla zřízena zákonem v roce 1949, a tedy i existenci druhé předchůdkyně NGP, kterou byla Moderní galerie, založená roku 1902 císařem Františkem Josefem I.",
 "fetched": "2026-12-24",
 "link": "https://www.ngprague.cz/udalost/4659/ngp-230-let",
+"slots": []
+},
+"https://prague.eu/cs/akce/novorocni-koncert-v-kostele-sv-mikulase/": {
+"booking": "https://www.viamusica.cz/cs/akce-detail/novorocni-koncert/2027-01-01-17-00",
+"description": "Přivítejte rok 2027 koncertem klasické hudby v kostele sv. Mikuláše na Malé Straně.",
+"fetched": "2026-12-28",
+"link": "https://www.stnicholas.cz/kalendar-akci/novorocni-koncert-4/",
 "slots": []
 },
 "https://prague.eu/cs/akce/o-velike-repe/": {
@@ -1380,6 +1363,29 @@
 {
 "date": "2026-12-30",
 "time": "18:00"
+}
+]
+},
+"https://prague.eu/cs/akce/palacinkova-pepinka/": {
+"booking": "https://praha-vysehrad.cz/cs/program/palacinkova-pepinka:343/",
+"description": "Vzorná a pečlivá Palačinková Pepinka má ráda svůj dům a zahrádku plnou červených jahůdek. Jak to dopadne, když do zahrádky zavítá nezvaný, hladový drak Marmelajda? V bříšku mu škrundá jak v prázdných hodinách… A skutečně je tak zlý? Co se musí stát, aby se z postrachu stal kamarád?",
+"fetched": "2026-12-28",
+"link": "https://praha-vysehrad.cz/cs/program/palacinkova-pepinka:343/",
+"slots": []
+},
+"https://prague.eu/cs/akce/pernikova-chaloupka-3/": {
+"booking": "https://www.riseloutek.cz/repertoar/pernikova-chaloupka/",
+"description": "Jeníček je nezbedný kluk. Když v lese s Mařenkou sbírá jahody, schválně jí utíká, a tak se stane, že děti zabloudí. Jeníček vyleze na nejvyšší strom a zahlédne světýlko...",
+"fetched": "2026-12-28",
+"link": "https://www.riseloutek.cz/repertoar/pernikova-chaloupka/",
+"slots": [
+{
+"date": "2027-01-10",
+"time": "14:00"
+},
+{
+"date": "2027-01-10",
+"time": "16:00"
 }
 ]
 },
@@ -1499,19 +1505,19 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/princ-a-vecernice/": {
-"booking": "https://divadlopohadek.cz/porad/2035-princ-a-vecernice/",
-"description": "Stačila jediná noc, aby se mladému princi Velenovi změnil celý svět. V okamžiku, kdy mu starý otec svěřil péči o království, učinil Velen rozhodnutí, které nešlo vzít zpět — provdal své tři sestry za tajemné a mocné vládce slunce, měsíce a větru. Sám přitom zahořel láskou ke krásné Večernici, sestře svých nových švagrů.",
-"fetched": "2026-12-24",
-"link": "https://divadlopohadek.cz/porad/2035-princ-a-vecernice/",
+"https://prague.eu/cs/akce/prilis-kratka-telomera/": {
+"booking": "https://podpalmovkou.cz/inscenace/prilis-kratka-telomera",
+"description": "Příběh o hranicích, které jsme ochotni překročit, když se touha po nesmrtelnosti promění v byznys.",
+"fetched": "2026-12-28",
+"link": "https://podpalmovkou.cz/inscenace/prilis-kratka-telomera",
 "slots": [
 {
-"date": "2026-11-14",
-"time": "15:00"
+"date": "2026-12-19",
+"time": "19:30"
 },
 {
-"date": "2026-12-27",
-"time": "15:00"
+"date": "2027-01-12",
+"time": "19:30"
 }
 ]
 },
@@ -1594,26 +1600,6 @@
 "link": "https://online.colosseumticket.cz/ct/standard/Hall/Index/4192158/O1_plu_cbYtTaf62evoi2h_plu_Gfw_rov__rov__xcodex_AGA1gFbU4wiWQi1FQlJ7El5hIcv16rn3xZYikg__?",
 "slots": []
 },
-"https://prague.eu/cs/akce/spunt/": {
-"booking": "https://www.minor.cz/repertoar/spunt",
-"description": "Rodiče jsou taky děti.",
-"fetched": "2026-12-24",
-"link": "https://www.minor.cz/repertoar/spunt",
-"slots": [
-{
-"date": "2026-11-28",
-"time": "09:30"
-},
-{
-"date": "2026-12-27",
-"time": "15:00"
-},
-{
-"date": "2026-12-27",
-"time": "16:30"
-}
-]
-},
 "https://prague.eu/cs/akce/stedry-den-v-zoo/": {
 "booking": null,
 "description": "Zapojte se do vánoční nadílky pro zvířata a přineste jim jablka nebo mrkev. Chovatelé jim je v následujících dnech předají. Štědrý den v zoo zpestří komentovaná krmení oblíbených zvířat i ukázka tréninku lachtanů.",
@@ -1634,6 +1620,34 @@
 "fetched": "2026-12-25",
 "link": "https://www.redutajazzclub.cz/artists-cs/swing-into-the-new-year",
 "slots": []
+},
+"https://prague.eu/cs/akce/tajemstvi-3/": {
+"booking": "https://www.narodni-divadlo.cz/cs/predstaveni/tajemstvi-146378963",
+"description": "Důvtipné libreto, bohatá výprava i kostýmy v opeře, která mistrně kombinuje lyriku, humor a dramatické napětí.",
+"fetched": "2026-12-28",
+"link": "https://www.narodni-divadlo.cz/cs/predstaveni/tajemstvi-146378963?t=2025-05-15-19-00",
+"slots": [
+{
+"date": "2026-11-06",
+"time": "19:00"
+},
+{
+"date": "2026-12-06",
+"time": "19:00"
+},
+{
+"date": "2026-12-18",
+"time": "19:00"
+},
+{
+"date": "2026-12-28",
+"time": "19:00"
+},
+{
+"date": "2027-01-09",
+"time": "18:00"
+}
+]
 },
 "https://prague.eu/cs/akce/tajny-denik-adriana-molea-ve-veku-13-a-%C2%BE/": {
 "booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/tajny-denik-adriana-molea-ve-veku-13-a/",
@@ -1732,6 +1746,30 @@
 "link": "https://www.zoopraha.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/tri-musketyri-a-ja/": {
+"booking": "https://www.narodni-divadlo.cz/cs/predstaveni/tri-musketyri-a-ja-dedEg4VSRi-KKVUhtnwSbw",
+"description": "Inscenace pro všechny generace inspirovaná romány Tři mušketýři Alexandra Dumase a 20 000 mil pod mořem Julesa Verna.",
+"fetched": "2026-12-28",
+"link": "https://www.narodni-divadlo.cz/cs/predstaveni/tri-musketyri-a-ja-dedEg4VSRi-KKVUhtnwSbw?t=2025-05-29-19-00",
+"slots": [
+{
+"date": "2026-12-20",
+"time": "14:00"
+},
+{
+"date": "2026-12-20",
+"time": "19:00"
+},
+{
+"date": "2027-01-05",
+"time": "19:00"
+},
+{
+"date": "2027-01-10",
+"time": "17:00"
+}
+]
+},
 "https://prague.eu/cs/akce/trikralove-otuzilecke-plavani/": {
 "booking": null,
 "description": "Otužilci z České otužilecké unie se vnoří na Tři krále do Vltavy. Děje se tak každoročně 6. ledna, v pravé poledne, pod Karlovým mostem v místech, kde byl shozen do vody Jan Nepomucký. Otužilci se do Vltavy ponoří z paluby lodi Vodouch u pátého mostního pilíře Karlova mostu (počítáno ze staroměstské strany). Poplavou asi dvě stě metrů směrem k Muzeu Karlova mostu do přístaviště pod posledním dochovaným obloukem Juditina mostu. Zváni jsou nejen příznivci otužování, ale i všichni ti, kteří chtějí otužilce podpořit. Celou akci můžete sledovat z Karlova mostu a Křižovnického náměstí.",
@@ -1752,6 +1790,22 @@
 "fetched": "2026-12-24",
 "link": "https://prahasportovni.cz/tyden-sportu-zdarma/",
 "slots": []
+},
+"https://prague.eu/cs/akce/u-kocici-baziny/": {
+"booking": "https://podpalmovkou.cz/inscenace/u-kocici-baziny",
+"description": "„Maminko, můžu jít tatínkovi na svatbu?“ Drsná komedie o lásce a svobodě v irských mlhách.",
+"fetched": "2026-12-28",
+"link": "https://podpalmovkou.cz/inscenace/u-kocici-baziny",
+"slots": [
+{
+"date": "2026-12-04",
+"time": "19:00"
+},
+{
+"date": "2027-01-11",
+"time": "19:00"
+}
+]
 },
 "https://prague.eu/cs/akce/vaclavske-vanoce/": {
 "booking": null,
@@ -1774,22 +1828,6 @@
 "link": "https://www.villarichter.cz/silvestr-na-vinici/",
 "slots": []
 },
-"https://prague.eu/cs/akce/vanoce-s-choreou-ve-stavovske-divadle/": {
-"booking": "https://www.narodni-divadlo.cz/cs/predstaveni/chorea-bohemica-koncert-1520234",
-"description": "Vánoční atmosféra, české lidové tradice, koledy a poetika starých betlémů. Soubor Chorea Bohemica zve do Stavovského divadla na jedinečné hudebně-taneční představení, které propojuje lidovou hudbu, zpěv, tanec a divadelní hravost. Nechte se vtáhnout do kouzelného světa českých vánočních zvyků, legend a příběhů, v nichž nechybí humor, poezie ani radost ze života. A nezapomeňte si s sebou vzít zvonečky a dárky pro děti!",
-"fetched": "2026-12-16",
-"link": "https://www.narodni-divadlo.cz/cs/predstaveni/chorea-bohemica-koncert-1520234",
-"slots": [
-{
-"date": "2026-12-23",
-"time": "15:00"
-},
-{
-"date": "2026-12-23",
-"time": "19:00"
-}
-]
-},
 "https://prague.eu/cs/akce/vanoce-s-ufounem/": {
 "booking": "https://www.riseloutek.cz/repertoar/vanoce-s-ufounem/",
 "description": "Uf, už jsou tu zase svátky. Venku zvoní rolničky. Z reprobeden se linou koledy. Maminka peče vánočku, tatínek jde pro kapra a Josífek s Maruškou sáňkují. Najednou je ale všechno vzhůru nohama. Místo těšení na Ježíška musí celá rodina vzít rozum do hrsti a zachránit Ufouna, malého trosečníka z vánoční planety. Stačí jeden, jeden malý vánoční zázrak a vše bude zase v pořádku. Ale kde vzít zázrak? A co jsou vůbec ty pravé Vánoce?",
@@ -1807,94 +1845,6 @@
 {
 "date": "2027-01-03",
 "time": "10:30"
-}
-]
-},
-"https://prague.eu/cs/akce/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/": {
-"booking": "https://www.mestskadivadlaprazska.cz/inscenace/2071/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/",
-"description": "Rodinné vánoční představení o tom, jak to asi mohlo vypadat na Vánoce u slavného spisovatele pana Karla Čapka a oslňující herečky paní Olgy Scheinpflugové.",
-"fetched": "2026-12-24",
-"link": "https://www.mestskadivadlaprazska.cz/inscenace/2071/vanoce-u-capku-aneb-jak-karel-a-olinka-varili-dort-cukrovi/",
-"slots": [
-{
-"date": "2026-11-29",
-"time": "15:00"
-},
-{
-"date": "2026-12-13",
-"time": "14:00"
-},
-{
-"date": "2026-12-13",
-"time": "16:00"
-},
-{
-"date": "2026-12-20",
-"time": "14:00"
-},
-{
-"date": "2026-12-20",
-"time": "16:00"
-},
-{
-"date": "2026-12-22",
-"time": "11:00"
-},
-{
-"date": "2026-12-23",
-"time": "11:00"
-},
-{
-"date": "2026-12-26",
-"time": "15:00"
-}
-]
-},
-"https://prague.eu/cs/akce/vanoce/": {
-"booking": "https://www.minor.cz/repertoar/vanoce",
-"description": "Příběh o narození Ježíška se nemění, protože jak to tehdy bylo, stojí už jednou provždy psáno. Mění se ale doba a tím pádem i lidé, kteří si tenhle příběh vyprávějí. Cukroví, kapr a bramborový salát, koledy, svíčky, ozdoby, pohádky — jenže kdo byl vlastně Ježíšek a proč se narodil? Inscenace vytváří prostřednictvím scénických obrazů snovou, tajuplnou atmosféru Vánoc; dávná biblická historie se tu odvíjí z obyčejného příběhu Josefa a Marie, světy nadpřirozené a všední se prolnou, aby na okamžik zachytily naději, utrpení, zlobu i radost.",
-"fetched": "2026-12-24",
-"link": "https://www.minor.cz/repertoar/vanoce",
-"slots": [
-{
-"date": "2026-12-18",
-"time": "18:00"
-},
-{
-"date": "2026-12-19",
-"time": "15:00"
-},
-{
-"date": "2026-12-19",
-"time": "18:00"
-},
-{
-"date": "2026-12-20",
-"time": "11:00"
-},
-{
-"date": "2026-12-20",
-"time": "15:00"
-},
-{
-"date": "2026-12-21",
-"time": "18:00"
-},
-{
-"date": "2026-12-22",
-"time": "18:00"
-},
-{
-"date": "2026-12-23",
-"time": "11:00"
-},
-{
-"date": "2026-12-25",
-"time": "18:00"
-},
-{
-"date": "2026-12-26",
-"time": "18:00"
 }
 ]
 },
@@ -2017,6 +1967,70 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/vanocni-koncerty-v-zrcadlove-kapli/": {
+"booking": "https://www.viamusica.cz/cs/akce/vse?MainFilterDateFrom=01.12.2026&MainFilterDateTo=31.12.2026&hCalThisMonth=&MainFilterCategoryCode=ec26b83e-af0e-4c96-97be-7a5a4c9c8ceb&MainFilterVenueCode=000301",
+"description": "Vánoční koncerty v Zrcadlové kapli Klementina nabízejí příležitost prožít adventní i sváteční čas v jednom z nejkrásnějších barokních interiérů Prahy. V průběhu prosince se od 15 hodin opakovaně rozezní skladby W. A. Mozarta, A. Vivaldiho, J. S. Bacha i tradiční vánoční koledy v podání komorních hudebníků Royal Czech Orchestra.",
+"fetched": "2026-12-28",
+"link": "https://www.viamusica.cz/cs/akce/vse?MainFilterDateFrom=01.12.2026&MainFilterDateTo=31.12.2026&hCalThisMonth=&MainFilterCategoryCode=ec26b83e-af0e-4c96-97be-7a5a4c9c8ceb&MainFilterVenueCode=000301",
+"slots": [
+{
+"date": "2026-12-05",
+"time": "15:00"
+},
+{
+"date": "2026-12-12",
+"time": "15:00"
+},
+{
+"date": "2026-12-18",
+"time": "15:00"
+},
+{
+"date": "2026-12-19",
+"time": "15:00"
+},
+{
+"date": "2026-12-20",
+"time": "15:00"
+},
+{
+"date": "2026-12-21",
+"time": "15:00"
+},
+{
+"date": "2026-12-22",
+"time": "15:00"
+},
+{
+"date": "2026-12-23",
+"time": "15:00"
+},
+{
+"date": "2026-12-24",
+"time": "15:00"
+},
+{
+"date": "2026-12-25",
+"time": "15:00"
+},
+{
+"date": "2026-12-26",
+"time": "15:00"
+},
+{
+"date": "2026-12-27",
+"time": "15:00"
+},
+{
+"date": "2026-12-30",
+"time": "15:00"
+},
+{
+"date": "2026-12-31",
+"time": "15:00"
+}
+]
+},
 "https://prague.eu/cs/akce/vanocni-koncerty-ve-kostele-sv-martina-ve-zdi/": {
 "booking": null,
 "description": "Adventní a vánoční čas v kostele u Martina ve zdi tradičně rozezní cyklus svátečních koncertů. Přijďte se zastavit uprostřed předvánočního shonu a zaposlouchat se do hudby, která přináší ztišení, radost i atmosféru Vánoc v prostoru historického pražského chrámu.",
@@ -2114,7 +2128,7 @@
 "https://prague.eu/cs/akce/vanocni-vystava-v-botanicke-zahrade-prirodovedecke-fakulty-univerzity-karlovy/": {
 "booking": null,
 "description": "V adventních týdnech a o vánočních svátcích proběhne v Botanické zahradě Přírodovědecké fakulty UK Vánoční výstava. Ocitnete se ve světě našich předků. Okouzlí vás stovky ozdob vycházejících z lidových tradic. Oživíte staré zvyky nerozlučně spjaté s vánočními svátky. Uvidíte ozdoby z rozličných materiálů, nápadité dekorace, betlémy v různém provedení, figurky s vánoční a mikulášskou tematikou, pohádkové postavičky a spoustu dalších krásných a rozmanitých výtvarných počinů. Nebude chybět ani bohatý doprovodný program, v němž si přijdou na své děti i hraví a tvořiví dospělí.",
-"fetched": "2026-12-20",
+"fetched": "2026-12-28",
 "link": "https://www.bz-uk.cz",
 "slots": []
 },
@@ -2135,7 +2149,7 @@
 "https://prague.eu/cs/akce/zavirani-vanoc-na-chvalskem-zamku/": {
 "booking": null,
 "description": "Rozlučte se s vánočním časem na Chvalském zámku! V neděli 10. ledna 2027 vás čeká tradiční Zavírání Vánoc s živým obrazem Klanění tří králů, kteří dorazí na koních. Děti se mohou těšit na projížďky na koních, slavnostní atmosféru doplní vánoční koledy v podání dětského sboru Rokytka. Chybět nebude ani teplé občerstvení.",
-"fetched": "2026-12-20",
+"fetched": "2026-12-28",
 "link": "https://chvalskyzamek.cz/udalost/zavirani-vanoc-na-chvalskem-zamku-2/",
 "slots": []
 },
