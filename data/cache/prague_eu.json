@@ -6,6 +6,18 @@
 "link": "https://www.facebook.com/events/1164680406120524/1164680459453852",
 "slots": []
 },
+"https://prague.eu/cs/akce/akt/": {
+"booking": "https://zdjc.cz/cs/program/akt/",
+"description": "Hra se zpěvy a tanci...",
+"fetched": "2026-12-29",
+"link": "https://zdjc.cz/cs/program/akt/",
+"slots": [
+{
+"date": "2027-01-13",
+"time": "19:00"
+}
+]
+},
 "https://prague.eu/cs/akce/alena-kotzmannova-magnetic-trip/": {
 "booking": null,
 "description": "Výstavní projekt Magnetic Trip Aleny Kotzmannové, který vzniká ve spolupráci s kurátorem Pavlem Kubesou přímo pro prostor Galerie NoD, přináší autorskou uměleckou sondu do magnetického dění uvnitř Země.",
@@ -30,7 +42,7 @@
 "https://prague.eu/cs/akce/basic-quartet/": {
 "booking": "https://www.jazzrepublic.cz/cz/program",
 "description": "Jazz Republic zve na večer s The Basic Quartet, jazzovým uskupením vedeným basovým virtuosem Filipem Spáleným, které patří k výrazným formacím české jazzové scény. Kapela složená z vynikajících profesionálních hudebníků nabídne publiku večer plný živé energie a jazzových standardů.",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.jazzrepublic.cz",
 "slots": [
 {
@@ -279,18 +291,6 @@
 "fetched": "2026-12-26",
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
-},
-"https://prague.eu/cs/akce/discoland/": {
-"booking": "https://www.nazabradli.cz/repertoar/discoland/",
-"description": "Říká se, že kdo si pamatuje devadesátky, ten je neprožil. Ale co když se na tuto dobu snažíme zapomenout i z jiných důvodů?",
-"fetched": "2026-12-28",
-"link": "https://www.nazabradli.cz/repertoar/discoland/",
-"slots": [
-{
-"date": "2027-01-12",
-"time": "19:00"
-}
-]
 },
 "https://prague.eu/cs/akce/don-juan-a-ja/": {
 "booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/don-juan-a-ja/",
@@ -580,7 +580,7 @@
 "https://prague.eu/cs/akce/frank-sinatra-friends-live-show/": {
 "booking": "https://www.ticketportal.cz/event/FRANK-SINATRA-FRIENDS",
 "description": "Dopřejte si návrat do zlaté éry Las Vegas. Frank Sinatra & Friends Live Show přiváží 29. prosince do pražského O2 universa večer plný nestárnoucích hitů, noblesy a šarmu legendárního Rat Packu. V podání světově oceňovaného tria Stephena Triffitta, Marka Adamse a George Daniela Longa zazní skladby, které změnily historii populární hudby.",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.o2universum.cz/events/frank-sinatra-friends-live-show-from-las-vegas/?lang=cs",
 "slots": []
 },
@@ -1024,22 +1024,6 @@
 "link": "https://www.viamusica.cz/cs/misto-akce/klementinum-zrcadlova-kaple",
 "slots": []
 },
-"https://prague.eu/cs/akce/konec-jara/": {
-"booking": "https://www.nazabradli.cz/repertoar/konec-jara/",
-"description": "Dokumentární inscenace vychází ze záznamů napínavých jednání, ale zároveň naráží na naši přetrvávající rozpolcenost: patříme na Východ, nebo na Západ? Jsme schopni hájit vlastní hodnoty, nebo znovu sklouzáváme k přizpůsobení, když se setkáme s tlakem? O jakých hodnotách se vlastně bavíme? A není Pražské jaro jen iluzí?",
-"fetched": "2026-12-22",
-"link": "https://www.nazabradli.cz/repertoar/konec-jara/",
-"slots": [
-{
-"date": "2026-12-03",
-"time": "19:00"
-},
-{
-"date": "2027-01-06",
-"time": "19:00"
-}
-]
-},
 "https://prague.eu/cs/akce/kouzelna-rybovka-mateje-formana/": {
 "booking": "https://fok.cz/kouzelna-rybovka-2026",
 "description": "Tradiční české Vánoce v neobyčejné divadelní podobě přináší Kouzelná Rybovka v nastudování Matěje Formana. Oblíbená Česká mše vánoční od Jakub Jan Ryba ožívá v poetickém scénickém zpracování plném loutek, barevných kulis a hravé imaginace, která oslovuje děti i dospělé. Pod taktovkou Zdeňka Klaudy a v podání Symfonický orchestr hl. m. Prahy FOK vzniká kouzelný vánoční příběh, jenž spojuje hudbu, divadlo i emoce a vrací publikum do světa dětské fantazie.",
@@ -1261,7 +1245,7 @@
 "https://prague.eu/cs/akce/mikulas-medek-jan-koblasa-zakazu-navzdory/": {
 "booking": null,
 "description": "Výstava Zákazu navzdory přibližuje prostřednictvím snímků Jiřího Hampla a děl Mikuláše Medka a Jana Koblasy z let 1959–1963 jejich legendární expozici uskutečněnou v srpnu roku 1963 v Teplicích – v zámecké jízdárně, v tehdejší výstavní síni Klementa Gottwalda. Ve vývoji československého moderního umění poválečné doby představovala mimořádnou a zlomovou událost. Nebývalou už proto, že se přes předchozí zákazy nečekaně konala, a to díky štěstěně tzv. milostivého léta, které zásluhou Čestmíra Císaře, tajemníka ÚV KSČ s odpovědností za oblast masmédií, školství, kultury i mezinárodních vztahů, rozvolnilo od dubna do poloviny září 1963 ideologická nařízení státu. Poprvé se tak umělcům podařilo představit široké veřejnosti existenciálně zaměřené abstraktní práce stíhané výhrůžkami komunistického režimu. Velkolepou, myšlenkově koncentrovanou instalací obrazů a soch s odvahou ťali spolu s kurátory Věrou Linhartovou a Františkem Šmejkalem do opatrnosti a licoměrnosti zdejších uměleckých poměrů; málokdo si ji proto nechal ujít.",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.museumkampa.cz",
 "slots": []
 },
@@ -1540,7 +1524,7 @@
 "https://prague.eu/cs/akce/radka-a-vlastimil-vodakovi-mishmash/": {
 "booking": null,
 "description": "Galerie U lávky zve na výstavu Mishmash, výběr z různorodé tvorby dvojice textilních výtvarníků.  Hlavní slovo zde mají unikátní autorské techniky: vazebné tapiserie, šité obrazy, hračky i prostorová socha Na hraně, tkaná z hliníkových drátů a barevné drátěné paličkované krajky. Důstojným doplňkem výstavy jsou fotografie dalších autorských hliníkových tkanin a padesát společných PF linorytových grafik.  Radka Vodáková-Šrotová a Vlastimil Vodák výrazně obohatili české textilní výtvarnictví díky svým originálním autorským technikám a odvaze posouvat hranice tradičního řemesla.",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.mctroja.cz/galerie-u-lavky/",
 "slots": []
 },
@@ -2132,10 +2116,26 @@
 "link": "https://www.bz-uk.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/vegetarianka/": {
+"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/vegetarianka/",
+"description": "Jihokorejský literární skvost s hororovými prvky.",
+"fetched": "2026-12-29",
+"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/vegetarianka/",
+"slots": [
+{
+"date": "2026-12-09",
+"time": "19:00"
+},
+{
+"date": "2027-01-13",
+"time": "19:00"
+}
+]
+},
 "https://prague.eu/cs/akce/vojtech-pisarik-magika-tvare/": {
 "booking": null,
 "description": "Laterna magika, světově proslulý český divadelní vynález, představuje pro fotografa technickou i estetickou výzvu: jak zachytit na políčko kinofilmu světelné kontrasty a prolínání filmové projekce s baletní a divadelní akcí?",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.lgp.cz",
 "slots": []
 },
@@ -2156,7 +2156,7 @@
 "https://prague.eu/cs/akce/zeleninovy-trh-v-holesovicke-trznici/": {
 "booking": null,
 "description": "V hale 22 můžete po celý rok, kromě nedělí, nakupovat nepřeberné množství čerstvých produktů. Čeká vás ovoce a zelenina, pečivo, vejce, mléko, sýry, bylinky, ryby i maso, ale také med, houby, květiny či asijské speciality — vše od lokálních i zahraničních prodejců, často v bio kvalitě. V sezóně navíc najdete některé stánky i venku před halou.",
-"fetched": "2026-12-21",
+"fetched": "2026-12-29",
 "link": "https://www.holesovickatrznice.cz/hala-22",
 "slots": [
 {
