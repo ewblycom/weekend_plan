@@ -25,6 +25,13 @@
 "link": "https://www.nod.roxy.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/andros/": {
+"booking": null,
+"description": "Mužské tělo v současném středoevropském umění.  To jediné, co má současná západní společnost k dispozici, je torzo. Torzo žitého světa, v němž se ztratil jeden sdílený smysl, i torzo jedince, který může po své komplexitě leda toužit, protože ho od ní neustále vzdaluje jazyk i zastávané sociální role. Mužství se dnes tato neúplnost týká zcela nepochybně. Revize zavedených šablon a rozvolnění rigidních genderových rolí totiž v posledních dekádách zesílilo diskuse o povaze maskulinity a nutně vede i k existenciálním otázkám. Kdo je to vlastně muž? A co ho určuje?   Výstavní projekt ANDROS sleduje, jak se k těmto otázkám staví současné středoevropské umění při zobrazování mužského těla. Hmotná složka genderové identity, která po staletí slouží jako klasické výtvarné téma, se totiž v současné tvorbě stává i projekční plochou pro pochyby, hledání a opětovné ustavování mužského tvaru.  Kolektivní výstava ANDROS téma sleduje v širším regionálním kontextu a vedle domácích děl představuje také práce umělců z Německa, Rakouska a zemí Visegrádu. Pozice kurátora se ujal spisovatel Vratislav Maňák, který jejím prostřednictvím rozpracovává a posouvá koncepty představené v knize S Wittgensteinem v gay sauně (2026).",
+"fetched": "2026-12-29",
+"link": "https://www.dox.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/bara-mrazkova-charge-flipping/": {
 "booking": null,
 "description": "Co se stane s nerostem, když se jeho význam začne odvíjet od očekávání budoucnosti?    Sólová výstava Báry Mrázkové zkoumá, jak se nerostné materiály proměňují ve vědecky měřitelné a ekonomicky obchodovatelné hodnoty.    Audiovizuální esej a imerzivní instalace odhalují způsoby, jimiž se komplexita přírodních materiálů převádí do dat a parametrů, které určují jejich význam pro současné i budoucí technologie. Výstava se zaměřuje na způsoby, jakými jsou nerosty zobrazovány a představovány trhu, a zároveň na to, jak se při tomto procesu vytrácí jejich materiální původ a širší ekologické, ekonomické a geopolitické souvislosti. Otevírá tak otázku, jak hodnotu nerostů vedle jejich fyzických vlastností určují také potřeby technologií a představy o budoucnosti.",
@@ -77,6 +84,22 @@
 "fetched": "2026-12-18",
 "link": "https://www.betlemskesvetlo.cz/rozvoz-a-mistni-akce/",
 "slots": []
+},
+"https://prague.eu/cs/akce/buchty-a-loutky-tri-zlate-vlasy-deda-vseveda/": {
+"booking": "https://www.svandovodivadlo.cz/inscenace/721/tri-zlate-vlasy-deda-vseveda/5865",
+"description": "Jak se ze syna chudého uhlíře stal král.",
+"fetched": "2026-12-29",
+"link": "https://www.svandovodivadlo.cz/inscenace/721/tri-zlate-vlasy-deda-vseveda/5865",
+"slots": [
+{
+"date": "2027-01-16",
+"time": "15:00"
+},
+{
+"date": "2027-01-16",
+"time": "17:00"
+}
+]
 },
 "https://prague.eu/cs/akce/cerny-partyzan/": {
 "booking": "https://www.minor.cz/repertoar/cerny-partyzan",
@@ -336,22 +359,6 @@
 },
 {
 "date": "2027-01-15",
-"time": "19:00"
-}
-]
-},
-"https://prague.eu/cs/akce/don-juan-a-ja/": {
-"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/don-juan-a-ja/",
-"description": "Nekompromisně dokumentární příběh dnešního Dona Juana z Vysočan. Naléhavá sonda do reality, o níž nelze s jistotou tvrdit, že realitou je, neboť svět, který nás obklopuje, nás ve skutečnosti neobklopuje. To, co nás obklopuje, jsou jen platónské stíny na stěně jeskyně, z nichž umělá inteligence není než stínem, který vidíme právě teď.",
-"fetched": "2026-12-22",
-"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/don-juan-a-ja/",
-"slots": [
-{
-"date": "2026-12-21",
-"time": "19:00"
-},
-{
-"date": "2027-01-05",
 "time": "19:00"
 }
 ]
@@ -672,6 +679,13 @@
 "link": "https://www.galerieubetlemskekaple.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/igor-hosnedl-slumber/": {
+"booking": null,
+"description": "Galerie Hunt Kastner s potěšením představuje druhou samostatnou výstavu Igora Hosnedla a jeho novou sérií obrazů a kreseb. Výstava Slumber spojuje několik přístupů v autorově tvorbě, které se vyvíjely po dlouhou dobu, a sjednocuje je do jednoho uceleného cyklu. Vrací se tak k Hosnedlově zájmu o vytváření symbolů prostřednictvím objektů a zátiší a zároveň zdůrazňuje jeho trvalou fascinaci komplexními strukturami. Doprovodný text k výstavě napsal Tevž Logar.",
+"fetched": "2026-12-29",
+"link": "https://huntkastner.com",
+"slots": []
+},
 "https://prague.eu/cs/akce/infinite-frontiers/": {
 "booking": null,
 "description": "Od oceánských hlubin po vesmír se společnost vydává za hranice známého a obyvatelného světa. Vzdálená a neznámá místa si představujeme, mapujeme a zkoumáme. Technologiemi mediované procesy místa přetváří v krajiny zdrojů a příležitostí. Těmto imaginativním světům čísel a užitku pak podléhají všechny další hodnoty, vztahy a podoby, které si s krajinou spojujeme.  Výstava Infinite Frontiers zkoumá, jak se vědecké poznání a technologický pokrok prolínají s koloniálními představami, mocenskými zájmy a touhou po nových územích. Připomíná, že žádná hranice není jen čárou na mapě a žádné „neznámé“ místo není prázdné. Jaké vztahy ke vzdáleným světům vytváříme – a co si do nich přenášíme ze světa, který už obýváme?",
@@ -940,6 +954,18 @@
 "link": "https://www.viamusica.cz/cs/misto-akce/klementinum-zrcadlova-kaple",
 "slots": []
 },
+"https://prague.eu/cs/akce/konec-rudeho-cloveka/": {
+"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/doba-z-druhe-ruky-konec-rudeho-cloveka/",
+"description": "„Otázka na rádio Jerevan: Co bylo dřív: vejce, nebo slepice? Odpověď: Dřív? Dřív bylo všechno – vejce, slepice, maso, cukr…“",
+"fetched": "2026-12-29",
+"link": "https://www.divadlovdlouhe.cz/repertoar/doba-z-druhe-ruky-konec-rudeho-cloveka/#Program",
+"slots": [
+{
+"date": "2027-01-08",
+"time": "19:00"
+}
+]
+},
 "https://prague.eu/cs/akce/kouzelna-rybovka-mateje-formana/": {
 "booking": "https://fok.cz/kouzelna-rybovka-2026",
 "description": "Tradiční české Vánoce v neobyčejné divadelní podobě přináší Kouzelná Rybovka v nastudování Matěje Formana. Oblíbená Česká mše vánoční od Jakub Jan Ryba ožívá v poetickém scénickém zpracování plném loutek, barevných kulis a hravé imaginace, která oslovuje děti i dospělé. Pod taktovkou Zdeňka Klaudy a v podání Symfonický orchestr hl. m. Prahy FOK vzniká kouzelný vánoční příběh, jenž spojuje hudbu, divadlo i emoce a vrací publikum do světa dětské fantazie.",
@@ -975,6 +1001,13 @@
 "time": "10:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/kristalova-zahrada-3/": {
+"booking": null,
+"description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
+"fetched": "2026-12-29",
+"link": "https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace",
+"slots": []
 },
 "https://prague.eu/cs/akce/laco-deczi/": {
 "booking": "https://www.jazzdock.cz/cs/hledat/deczi",
@@ -1195,22 +1228,6 @@
 "link": "https://brevnovskyklaster.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/mistr-a-marketka/": {
-"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/mistr-a-marketka/",
-"description": "Nikdy se nepouštějte do řeči s neznámými lidmi!",
-"fetched": "2026-12-29",
-"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/mistr-a-marketka/",
-"slots": [
-{
-"date": "2026-12-11",
-"time": "19:00"
-},
-{
-"date": "2027-01-14",
-"time": "19:00"
-}
-]
-},
 "https://prague.eu/cs/akce/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/": {
 "booking": "https://zdjc.cz/cs/program/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/",
 "description": "Divadelní fantasy z podivného i podivuhodného města Ankh-Morporku, které ohrožuje neznámá, ozbrojená postava. Místní občanské nepokoje může uklidnit jen přímý potomek bývalých králů, současný člen Noční hlídky, adoptovaný trpaslík, desátník Karotka. Ten však o získání takového postu nestojí… Po čem tedy touží?",
@@ -1229,6 +1246,18 @@
 "fetched": "2026-12-26",
 "link": "https://www.meetfactory.cz",
 "slots": []
+},
+"https://prague.eu/cs/akce/mystical-self/": {
+"booking": "https://www.mestskadivadlaprazska.cz/inscenace/2050/mystical-self/",
+"description": "Taneční inscenace zve k prozkoumání hlubin našeho vnitřního světa, k přijetí jeho tajemství a hledání útěchy, zatímco stíny tančí a šepot se ozývá.",
+"fetched": "2026-12-29",
+"link": "https://www.mestskadivadlaprazska.cz/inscenace/2050/mystical-self/",
+"slots": [
+{
+"date": "2027-01-15",
+"time": "19:30"
+}
+]
 },
 "https://prague.eu/cs/akce/nadilka-u-zvirat/": {
 "booking": null,
@@ -1327,6 +1356,30 @@
 "fetched": "2026-12-28",
 "link": "https://praha-vysehrad.cz/cs/program/palacinkova-pepinka:343/",
 "slots": []
+},
+"https://prague.eu/cs/akce/pat-a-mat-jedou-na-dovolenou/": {
+"booking": "https://www.imagetheatre.cz/show/patamatjedounadovolenou/",
+"description": "Legendární kutilové v akci! Představení nápaditě spojuje zdánlivě nespojitelné — animovaný loutkový film a hraný projev se živými herci — a vtipně rozvíjí anekdotickou zápletku o tom, jak se dva kutilové vydají na cesty, aby projeli světa kraj, a nakonec beztak zjistili, že doma je to nejlepší.",
+"fetched": "2026-12-29",
+"link": "http://www.divadlopohadek.cz",
+"slots": [
+{
+"date": "2026-12-05",
+"time": "15:00"
+},
+{
+"date": "2026-12-19",
+"time": "15:00"
+},
+{
+"date": "2027-01-02",
+"time": "11:00"
+},
+{
+"date": "2027-01-16",
+"time": "15:00"
+}
+]
 },
 "https://prague.eu/cs/akce/pernikova-chaloupka-3/": {
 "booking": "https://www.riseloutek.cz/repertoar/pernikova-chaloupka/",
@@ -1511,6 +1564,13 @@
 "link": "https://www.sherlockholmespraha.cz",
 "slots": []
 },
+"https://prague.eu/cs/akce/silicon-glitch/": {
+"booking": null,
+"description": "Silicon Glitch vzniká někde mezi světem, který se snaží být dokonale naprogramovaný, a tím, co se naprogramovat nedá.    Rukou, materiálem, náhodou, intuicí nebo jednoduše časem. Věcmi, které nemáme úplně pod kontrolou a které se mohou pokazit, a právě díky tomu dopadnout jinak, než jsme čekali.    Glitch je chyba v systému, krátké vychýlení z očekávaného průběhu. Něco se zadrhne, posune nebo přestane fungovat tak, jak má. Výstava s tímto momentem pracuje jako s místem, kde se otevírá prostor pro experiment a odchylku od toho, co už známe.    Každý z autorů k tomu přistupuje jinak. Módní designérka Šárka Zejdová propojuje experiment, upcycling a DIY principy s osobní zkušeností a rodinnou pamětí. Její současná kolekce věnovaná otci se dotýká i toho, jak si vytváříme vlastní obrazy a teorie světa ve chvíli, kdy začneme pochybovat o systémech kolem nás.",
+"fetched": "2026-12-29",
+"link": null,
+"slots": []
+},
 "https://prague.eu/cs/akce/silvestr-na-staromestskem-namesti/": {
 "booking": null,
 "description": "Návštěvníky Staroměstského náměstí čeká oslava konce roku v rytmu různých hudebních žánrů. Sedmihodinová show začne odpolední oslavou konce roku pro nejmenší a následovat bude hudební maraton ve velkém stylu.",
@@ -1585,22 +1645,6 @@
 {
 "date": "2027-01-09",
 "time": "18:00"
-}
-]
-},
-"https://prague.eu/cs/akce/tajny-denik-adriana-molea-ve-veku-13-a-%C2%BE/": {
-"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/tajny-denik-adriana-molea-ve-veku-13-a/",
-"description": "„Láska a big beat jsou to jediné, co mě chrání před šílenstvím.“",
-"fetched": "2026-12-22",
-"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/tajny-denik-adriana-molea-ve-veku-13-a/",
-"slots": [
-{
-"date": "2026-12-14",
-"time": "19:00"
-},
-{
-"date": "2027-01-04",
-"time": "19:00"
 }
 ]
 },
@@ -2046,22 +2090,6 @@
 "fetched": "2026-12-28",
 "link": "https://www.bz-uk.cz",
 "slots": []
-},
-"https://prague.eu/cs/akce/vegetarianka/": {
-"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/vegetarianka/",
-"description": "Jihokorejský literární skvost s hororovými prvky.",
-"fetched": "2026-12-29",
-"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/vegetarianka/",
-"slots": [
-{
-"date": "2026-12-09",
-"time": "19:00"
-},
-{
-"date": "2027-01-13",
-"time": "19:00"
-}
-]
 },
 "https://prague.eu/cs/akce/vojtech-pisarik-magika-tvare/": {
 "booking": null,
