@@ -94,6 +94,30 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/ceska-filharmonie-novorocni-koncert/": {
+"booking": "https://www.ceskafilharmonie.cz/event/35551-silvestrovske-anovorocni-koncerty-ceska-filharmonie/",
+"description": "Hudební vítání nového roku v podání předního českého orchestru. Silvestrovské a novoroční koncerty České filharmonie tradičně nabídnou slavnostní rozloučení se starým rokem i radostný vstup do toho nového v noblesní atmosféře Rudolfina. Oblíbený sváteční program přinese hudbu plnou optimismu, elegance a virtuozity v podání České filharmonie a jejích hostů. Oslavte přelom roku s hudbou, která spojuje slavnostní lesk, jemný humor i novoroční naději.",
+"fetched": "2026-12-29",
+"link": "https://www.ceskafilharmonie.cz/event/35551-silvestrovske-anovorocni-koncerty-ceska-filharmonie/",
+"slots": [
+{
+"date": "2026-12-31",
+"time": "11:00"
+},
+{
+"date": "2026-12-31",
+"time": "15:00"
+},
+{
+"date": "2027-01-01",
+"time": "15:00"
+},
+{
+"date": "2027-01-01",
+"time": "20:00"
+}
+]
+},
 "https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre-2/": {
 "booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szlnhiy/",
 "description": "Vánoční koncert Bach-Collegia Praha je tradiční hudební akce, která se koná každoročně vždy na Boží hod vánoční 25. prosince v kostele sv. Václava na Smíchově v Praze 5. Koncert je vždy obsazen předními českými sólisty a hudebníky, kteří jsou zárukou vysoce hodnotného uměleckého zážitku. Vrcholem koncertu je společný zpěv účinkujících i diváků vánoční písně Narodil se Kristus Pán a varhanní dohra na velké varhany kostela sv. Václava.",
@@ -291,6 +315,30 @@
 "fetched": "2026-12-26",
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
+},
+"https://prague.eu/cs/akce/dobry-proti-severaku/": {
+"booking": "https://zdjc.cz/cs/program/dobry-proti-severaku/",
+"description": "Romantická tragikomedie je adaptací populárního rakouského románu v e-mailech.",
+"fetched": "2026-12-29",
+"link": "http://www.3dcompany.cz",
+"slots": [
+{
+"date": "2026-09-26",
+"time": "19:00"
+},
+{
+"date": "2026-10-19",
+"time": "19:00"
+},
+{
+"date": "2026-12-21",
+"time": "19:00"
+},
+{
+"date": "2027-01-15",
+"time": "19:00"
+}
+]
 },
 "https://prague.eu/cs/akce/don-juan-a-ja/": {
 "booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/don-juan-a-ja/",
@@ -623,138 +671,6 @@
 "fetched": "2026-12-27",
 "link": "https://www.galerieubetlemskekaple.cz",
 "slots": []
-},
-"https://prague.eu/cs/akce/image-of-love/": {
-"booking": "https://cs.black-light-theatre.com/",
-"description": "Podoby lásky, které se z filmových projekcí promění v živé scény černého divadla, nabízejících divákům jedinečnou příležitost prožít příběh romantiky a emocí. Od prvního setkání dvou lidí, přes vzrušení prvních rande a tanečních večerů, se diváci ponoří do snového světa, kde se láska vyvíjí a mění. Sny nás zavedou k mnohoruké bohyni, která symbolizuje různorodost lásky, ale také k temným nočním můrám, které hrozí, že zničí romantické kouzlo a vtáhnou zamilovaný pár do stereotypu.",
-"fetched": "2026-12-22",
-"link": "https://www.hilt-theatre.cz/?gad_source=1&gclid=EAIaIQobChMIwr-Ygp2piAMVjpKDBx1LvyflEAAYASAAEgIEP_D_BwE",
-"slots": [
-{
-"date": "2026-10-20",
-"time": "20:30"
-},
-{
-"date": "2026-10-23",
-"time": "20:30"
-},
-{
-"date": "2026-10-25",
-"time": "20:30"
-},
-{
-"date": "2026-10-27",
-"time": "20:30"
-},
-{
-"date": "2026-10-30",
-"time": "20:30"
-},
-{
-"date": "2026-11-01",
-"time": "20:30"
-},
-{
-"date": "2026-11-03",
-"time": "20:30"
-},
-{
-"date": "2026-11-06",
-"time": "20:30"
-},
-{
-"date": "2026-11-08",
-"time": "20:30"
-},
-{
-"date": "2026-11-10",
-"time": "20:30"
-},
-{
-"date": "2026-11-13",
-"time": "20:30"
-},
-{
-"date": "2026-11-15",
-"time": "20:30"
-},
-{
-"date": "2026-11-17",
-"time": "20:30"
-},
-{
-"date": "2026-11-20",
-"time": "20:30"
-},
-{
-"date": "2026-11-22",
-"time": "20:30"
-},
-{
-"date": "2026-11-24",
-"time": "20:30"
-},
-{
-"date": "2026-11-27",
-"time": "20:30"
-},
-{
-"date": "2026-11-29",
-"time": "20:30"
-},
-{
-"date": "2026-12-01",
-"time": "20:30"
-},
-{
-"date": "2026-12-04",
-"time": "20:30"
-},
-{
-"date": "2026-12-06",
-"time": "20:30"
-},
-{
-"date": "2026-12-08",
-"time": "20:30"
-},
-{
-"date": "2026-12-11",
-"time": "20:30"
-},
-{
-"date": "2026-12-13",
-"time": "20:30"
-},
-{
-"date": "2026-12-15",
-"time": "20:30"
-},
-{
-"date": "2026-12-18",
-"time": "20:30"
-},
-{
-"date": "2026-12-20",
-"time": "20:30"
-},
-{
-"date": "2026-12-22",
-"time": "20:30"
-},
-{
-"date": "2026-12-25",
-"time": "20:30"
-},
-{
-"date": "2026-12-27",
-"time": "20:30"
-},
-{
-"date": "2026-12-29",
-"time": "20:30"
-}
-]
 },
 "https://prague.eu/cs/akce/infinite-frontiers/": {
 "booking": null,
@@ -1242,6 +1158,22 @@
 "link": "https://www.otuzilci-praha.cz/cz/",
 "slots": []
 },
+"https://prague.eu/cs/akce/midnight-pilgrims/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "To nejlepší, co může jazzový koncert divákům nabídnout, je sdílený zážitek z hudební improvizace. A právě tu nabídne koncert Midnight Pilgrims v Jazz Republic. Lídrem kapely je Lukáš Chejn, jehož absolutní zaujetí pro hru hypnotizuje publikum stejně jako jeho osobité jazzové improvizace, často překračující obvyklé hranice žánru. Kytarista s rockovou energií, který se vypracoval takřka jako samouk k mimořádnému muzikantství, je úzce spjat s Českým národním symfonickým orchestrem. Sólo Lukáše Chejna můžete slyšet také na albu Freedom Over Everything Vince Mendozy, které v roce 2021 získalo dvě nominace na Grammy.",
+"fetched": "2026-12-29",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-11-28",
+"time": "20:00"
+},
+{
+"date": "2027-01-01",
+"time": "20:00"
+}
+]
+},
 "https://prague.eu/cs/akce/mikulas-medek-jan-koblasa-zakazu-navzdory/": {
 "booking": null,
 "description": "Výstava Zákazu navzdory přibližuje prostřednictvím snímků Jiřího Hampla a děl Mikuláše Medka a Jana Koblasy z let 1959–1963 jejich legendární expozici uskutečněnou v srpnu roku 1963 v Teplicích – v zámecké jízdárně, v tehdejší výstavní síni Klementa Gottwalda. Ve vývoji československého moderního umění poválečné doby představovala mimořádnou a zlomovou událost. Nebývalou už proto, že se přes předchozí zákazy nečekaně konala, a to díky štěstěně tzv. milostivého léta, které zásluhou Čestmíra Císaře, tajemníka ÚV KSČ s odpovědností za oblast masmédií, školství, kultury i mezinárodních vztahů, rozvolnilo od dubna do poloviny září 1963 ideologická nařízení státu. Poprvé se tak umělcům podařilo představit široké veřejnosti existenciálně zaměřené abstraktní práce stíhané výhrůžkami komunistického režimu. Velkolepou, myšlenkově koncentrovanou instalací obrazů a soch s odvahou ťali spolu s kurátory Věrou Linhartovou a Františkem Šmejkalem do opatrnosti a licoměrnosti zdejších uměleckých poměrů; málokdo si ji proto nechal ujít.",
@@ -1262,6 +1194,22 @@
 "fetched": "2026-12-24",
 "link": "https://brevnovskyklaster.cz",
 "slots": []
+},
+"https://prague.eu/cs/akce/mistr-a-marketka/": {
+"booking": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/mistr-a-marketka/",
+"description": "Nikdy se nepouštějte do řeči s neznámými lidmi!",
+"fetched": "2026-12-29",
+"link": "https://www.divadlovdlouhe.cz/repertoar/nase-inscenace/mistr-a-marketka/",
+"slots": [
+{
+"date": "2026-12-11",
+"time": "19:00"
+},
+{
+"date": "2027-01-14",
+"time": "19:00"
+}
+]
 },
 "https://prague.eu/cs/akce/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/": {
 "booking": "https://zdjc.cz/cs/program/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/",
@@ -1303,12 +1251,35 @@
 "link": "https://www.ngprague.cz/udalost/4659/ngp-230-let",
 "slots": []
 },
+"https://prague.eu/cs/akce/novorocni-koncert-2/": {
+"booking": "https://bohemianconcerts.com/events/st-james-new-years-concert/?_gl=1*1qv5luk*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMI5Mir2tnFlwMV8dhEBx03HB05EAAYASAAEgK0tvD_BwE&gbraid=0AAAAAobZtu-IKrFqKacRlA9LBEOUwioxp",
+"description": "Oslavte příchod nového roku noblesní hudbou v barokním kostele svatého Jakuba Staršího na Starém Městě pražském. Přijďte si vyslechnout Novoroční koncert pro dvě trubky a varhany.",
+"fetched": "2026-12-29",
+"link": "https://www.viamusica.cz/cs/akce-detail/novorocni-koncert-u-sv-jakuba/2027-01-01-16-00",
+"slots": []
+},
 "https://prague.eu/cs/akce/novorocni-koncert-v-kostele-sv-mikulase/": {
 "booking": "https://www.viamusica.cz/cs/akce-detail/novorocni-koncert/2027-01-01-17-00",
 "description": "Přivítejte rok 2027 koncertem klasické hudby v kostele sv. Mikuláše na Malé Straně.",
 "fetched": "2026-12-28",
 "link": "https://www.stnicholas.cz/kalendar-akci/novorocni-koncert-4/",
 "slots": []
+},
+"https://prague.eu/cs/akce/novorocni-koncert/": {
+"booking": "https://fok.cz/novorocni-2027",
+"description": "Slavnostní Novoroční koncert Symfonického orchestru hl. m. Prahy FOK navazuje na odkaz svého někdejšího šéfdirigenta Václava Smetáčka a jeho tradici spojovat začátek roku s hudbou Petra Iljiče Čajkovského. Pod vedením Tomáše Netopila a se sólistou Romanem Patočkou zazní program plný emocí i virtuozity, korunovaný monumentální Pátou symfonií. Koncert je nejen oslavou hudby a nového roku, ale i symbolickým vyvrcholením první části sezóny.",
+"fetched": "2026-12-29",
+"link": "https://fok.cz/novorocni-2027",
+"slots": [
+{
+"date": "2027-01-01",
+"time": "15:00"
+},
+{
+"date": "2027-01-01",
+"time": "19:30"
+}
+]
 },
 "https://prague.eu/cs/akce/o-velike-repe/": {
 "booking": "https://www.minor.cz/repertoar/o-velike-repe",
@@ -1489,22 +1460,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/prilis-kratka-telomera/": {
-"booking": "https://podpalmovkou.cz/inscenace/prilis-kratka-telomera",
-"description": "Příběh o hranicích, které jsme ochotni překročit, když se touha po nesmrtelnosti promění v byznys.",
-"fetched": "2026-12-28",
-"link": "https://podpalmovkou.cz/inscenace/prilis-kratka-telomera",
-"slots": [
-{
-"date": "2026-12-19",
-"time": "19:30"
-},
-{
-"date": "2027-01-12",
-"time": "19:30"
-}
-]
-},
 "https://prague.eu/cs/akce/ptak-ohnivak/": {
 "booking": "https://www.riseloutek.cz/hoste/ptak-ohnivak/",
 "description": "Nejmladší princ, celý život odstrkovaný a přehlížený, se vydává na dalekou cestu pro ptáka Ohniváka, aby zachránil svého stárnoucího otce a celé království. Cestou potká moudrou Lišku a díky ní nakonec získá nejen ptáka Ohniváka, koně Zlatohříváka a zlatovlasou pannu, ale také moudrost, odvahu a sebevědomí.",
@@ -1655,6 +1610,22 @@
 "fetched": "2026-12-24",
 "link": "https://www.ghmp.cz",
 "slots": []
+},
+"https://prague.eu/cs/akce/tesla/": {
+"booking": "https://www.mestskadivadlaprazska.cz/inscenace/1366/tesla/",
+"description": "Trojice herců, fyzikální pokusy plné blesků a řada spotřebičů nesoucích Teslovo jméno.",
+"fetched": "2026-12-29",
+"link": "https://www.mestskadivadlaprazska.cz/inscenace/1366/tesla/",
+"slots": [
+{
+"date": "2026-12-29",
+"time": "19:30"
+},
+{
+"date": "2027-01-14",
+"time": "19:30"
+}
+]
 },
 "https://prague.eu/cs/akce/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa/": {
 "booking": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
@@ -1829,46 +1800,6 @@
 {
 "date": "2027-01-03",
 "time": "10:30"
-}
-]
-},
-"https://prague.eu/cs/akce/vanocni-host/": {
-"booking": "https://zdjc.cz/cs/program/vanocni-host/",
-"description": "Přijďte se naladit na vánoční atmosféru. Vrátíte se v čase o více jak sto let a prožijete Štědrý den společně s jednou chudou žižkovskou rodinou.",
-"fetched": "2026-12-22",
-"link": "https://zdjc.cz/cs/program/vanocni-host/",
-"slots": [
-{
-"date": "2026-11-29",
-"time": "11:00"
-},
-{
-"date": "2026-11-29",
-"time": "14:00"
-},
-{
-"date": "2026-12-05",
-"time": "11:00"
-},
-{
-"date": "2026-12-05",
-"time": "14:00"
-},
-{
-"date": "2026-12-12",
-"time": "11:00"
-},
-{
-"date": "2026-12-12",
-"time": "14:00"
-},
-{
-"date": "2026-12-28",
-"time": "14:00"
-},
-{
-"date": "2026-12-28",
-"time": "17:00"
 }
 ]
 },
@@ -2237,18 +2168,18 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/zkroceni-zle-zeny/": {
-"booking": "https://podpalmovkou.cz/inscenace/zkroceni-zle-zeny",
-"description": "Muži v hlavní roli, aneb jak zkrotit ženu po Shakespearovsku. Divoká pánská jízda plná humoru a ironie!",
-"fetched": "2026-12-22",
-"link": "https://podpalmovkou.cz/inscenace/zkroceni-zle-zeny",
+"https://prague.eu/cs/akce/zitkovske-bohyne/": {
+"booking": "https://podpalmovkou.cz/inscenace/zitkovske-bohyne",
+"description": "Inscenace se silnými příběhy několika generací žen, která zkoumá zášť, pomstu a nevyhnutelnost minulosti.",
+"fetched": "2026-12-29",
+"link": "https://podpalmovkou.cz/inscenace/zitkovske-bohyne",
 "slots": [
 {
-"date": "2026-12-02",
+"date": "2026-12-19",
 "time": "19:00"
 },
 {
-"date": "2027-01-08",
+"date": "2027-01-15",
 "time": "19:00"
 }
 ]
