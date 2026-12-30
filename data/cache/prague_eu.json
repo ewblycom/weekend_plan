@@ -71,6 +71,30 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/bass-clef-company/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Na jazzovém večeru v Jazz Republic vystoupí česká formace Bass Clef Company pod vedením kontrabasisty Víta Švece. Lídr skupiny je kontrabasista uznávaný kritikou i publikem, oceňovaný za své inspirující jazzové nahrávky a dlouholetou hudební dráhu. Vít Švec působí na české scéně už od 80. let a jeho mezinárodní zkušenosti jsou zřetelné jak v improvizační energii kapely, tak ve výběru repertoáru, který propojuje jazzové standardy s osobitými aranžemi. Bass Clef Company je rezidentní kapelou Jazz Republic, kde pravidelně vystupuje ve formátu čtyřčlenného jazzového kvartetu tvořeného profesionálními hudebníky.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-11-27",
+"time": "20:00"
+},
+{
+"date": "2026-12-25",
+"time": "20:00"
+},
+{
+"date": "2026-12-27",
+"time": "20:00"
+},
+{
+"date": "2027-01-06",
+"time": "20:00"
+}
+]
+},
 "https://prague.eu/cs/akce/buchty-a-loutky-tri-zlate-vlasy-deda-vseveda/": {
 "booking": "https://www.svandovodivadlo.cz/inscenace/721/tri-zlate-vlasy-deda-vseveda/5865",
 "description": "Jak se ze syna chudého uhlíře stal král.",
@@ -86,6 +110,13 @@
 "time": "17:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/cappella-mariana-lhomme-arme/": {
+"booking": "https://fok.cz/cappella-mariana-2027",
+"description": "Soubor Cappella Mariana přináší do Prahy sugestivní program L’homme armé, který odhaluje, jak jediná melodie formovala hudební svět pozdního středověku a renesance. V kostele sv. Šimona a Judy zazní mistrovská díla autorů jako Guillaume Dufay či Andrea Gabrieli v interpretaci špičkových vokalistů pod vedením Vojtěcha Semeráda.",
+"fetched": "2026-12-30",
+"link": "https://fok.cz/cappella-mariana-2027",
+"slots": []
 },
 "https://prague.eu/cs/akce/cerny-partyzan/": {
 "booking": "https://www.minor.cz/repertoar/cerny-partyzan",
@@ -127,18 +158,11 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre-2/": {
-"booking": "https://goout.net/cs/jakub-jan-ryba-ceska-mse-vanocni/szlnhiy/",
-"description": "Vánoční koncert Bach-Collegia Praha je tradiční hudební akce, která se koná každoročně vždy na Boží hod vánoční 25. prosince v kostele sv. Václava na Smíchově v Praze 5. Koncert je vždy obsazen předními českými sólisty a hudebníky, kteří jsou zárukou vysoce hodnotného uměleckého zážitku. Vrcholem koncertu je společný zpěv účinkujících i diváků vánoční písně Narodil se Kristus Pán a varhanní dohra na velké varhany kostela sv. Václava.",
-"fetched": "2026-12-24",
-"link": "https://www.colosseumticket.cz/cs/akce/EtfHj98WRtqDSfjKEq6ZOw-jakub-jan-ryba-ceska-mse-vanocni-hej-mistre",
-"slots": []
-},
-"https://prague.eu/cs/akce/ceska-mse-vanocni-hej-mistre/": {
-"booking": null,
-"description": "V rámci kulturního programu na vánočních trzích na Staroměstském náměstí každoročně probíhá na Štědrý den koncert České mše vánoční „Hej mistře!“ od Jakuba Jana Ryby. Účinkují smíšený pěvecký sbor Vox Pragae, orchestr Praga Sinfonietta a sólisté.",
-"fetched": "2026-12-22",
-"link": null,
+"https://prague.eu/cs/akce/cesky-spolek-pro-komorni-hudbu-smetanovo-trio/": {
+"booking": "https://tickets.ceskafilharmonie.cz/ceska-filharmonie/standard/Hall/Index/4208064/XNJqtGuJaVy8SW64Kv51lA_rov__rov__xcodex_AGA1gFbU4wj5m7YVUglvdRoilXFK6tHixsDcWw__?",
+"description": "Smetanovo trio, jeden z významných českých komorních souborů, představí v Rudolfinu program ve znamení pozdního romantismu. Vedle mistrovského Klavírního tria f moll Antonína Dvořáka zazní také působivá díla Zdeňka Fibicha a Waltera Rabla.",
+"fetched": "2026-12-30",
+"link": "https://www.ceskafilharmonie.cz/event/35592-cesky-spolek-pro-komorni-hudbu-smetanovo-trio/",
 "slots": []
 },
 "https://prague.eu/cs/akce/chance-liga-zapasy-ac-sparta-praha/": {
@@ -188,13 +212,6 @@
 "time": "18:00"
 }
 ]
-},
-"https://prague.eu/cs/akce/charlie-slavik-revue/": {
-"booking": "https://www.jazzdock.cz/cs/koncert/charlie-slavik-revue-15",
-"description": "Charlie Slavík už více než dvacet pět let úspěšně a s obrovským ohlasem představuje domácímu i evropskému publiku rock n roll a blues ve všech odstínech těchto uhrančivých žánrů. Jeho hudba je nekompromisně pulzující, živelná, hraná s nespoutanou energií. Zatím poslední autorské CD \"A Nice Reminder\" pořídil s renomovanými americkými hudebníky ve slavném studiu Sound Emporium v Nashville, TN. Na dalším chystaném CD se autorsky podílí také nový člen CHSR, kytarista a hudební producent Tomáš Frolík. Charlie Slavík je skladatel, textař, nejuznávanější hráč na foukací harmoniku v ČR. Jako jediný Čech v historii se v roce 2013 zúčastnil prestižní mezinárodní bluesové soutěže IBC v americkém Memphisu, TN, kde postoupil až do semifinále. Jeho schopnost použití nástroje napříč žánry dokládá množství hudebních nosičů, na kterých se jako sólista podílel. Vystupuje s celou řadou domácích i zahraničních kapel nejen v Evropě, ale i v USA. Na svém kontě má i řadu nahrávak filmové hudby.",
-"fetched": "2026-12-22",
-"link": "https://www.jazzdock.cz/cs/koncert/charlie-slavik-revue-15",
-"slots": []
 },
 "https://prague.eu/cs/akce/cirk-la-putyka-foolmoon/": {
 "booking": "https://www.jatka78.cz/cs/inscenace/foolmoon",
@@ -260,50 +277,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/come-together-in-jazz-a-beatles-tribute/": {
-"booking": "https://www.redutajazzclub.cz/artists-cs/the-beatles-groove-a-jazz-tribute",
-"description": "Večer plný jazzového podání oblíbených klasických skladeb Beatles.",
-"fetched": "2026-12-21",
-"link": "https://www.redutajazzclub.cz/artists-cs/the-beatles-groove-a-jazz-tribute",
-"slots": [
-{
-"date": "2026-07-18",
-"time": "21:15"
-},
-{
-"date": "2026-07-25",
-"time": "21:15"
-},
-{
-"date": "2026-09-05",
-"time": "21:15"
-},
-{
-"date": "2026-10-17",
-"time": "21:15"
-},
-{
-"date": "2026-10-31",
-"time": "21:15"
-},
-{
-"date": "2026-11-06",
-"time": "21:15"
-},
-{
-"date": "2026-11-27",
-"time": "21:15"
-},
-{
-"date": "2026-12-22",
-"time": "21:15"
-},
-{
-"date": "2026-12-27",
-"time": "21:15"
-}
-]
-},
 "https://prague.eu/cs/akce/coppelia/": {
 "booking": "https://www.narodni-divadlo.cz/cs/predstaveni/coppelia-146378954",
 "description": "Okouzlující rodinný balet o třech jednáních pro diváky všech generací.",
@@ -361,6 +334,13 @@
 "link": "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky",
 "slots": []
 },
+"https://prague.eu/cs/akce/diva-baara/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/diva-baara-14",
+"description": "Diva Baara, vlastním jménem Bára Vaculíková, skládá hudbu na pomezí jazzu, popu, retro groovu, elektroswingu a ženského písničkářství. Její živelné písně, často za doprovodu ukulele, se tematicky věnují hlavně ženám, jejich pocitům a vztahovým peripetiím.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzdock.cz/cs/koncert/diva-baara-14",
+"slots": []
+},
 "https://prague.eu/cs/akce/dobry-proti-severaku/": {
 "booking": "https://zdjc.cz/cs/program/dobry-proti-severaku/",
 "description": "Romantická tragikomedie je adaptací populárního rakouského románu v e-mailech.",
@@ -398,6 +378,62 @@
 "fetched": "2026-12-26",
 "link": "https://www.nvvj.cz",
 "slots": []
+},
+"https://prague.eu/cs/akce/ella-fitzgerald-the-voice-of-jazz-forever-resonating/": {
+"booking": "https://www.redutajazzclub.cz/artists-cs/ella-fitzgerald-the-voice-of-jazz-forever-resona",
+"description": "Nejznámější jazzová zpěvačka všech dob, skutečná královna svého žánru. Poslechněte si nezapomenutelný koncert k poctě Elly Fitzgerald v podání mistryně skatu a klasického jazzu, skvělé Eleny Sonenshine a jejího výtečného kvartetu těch nejlepších jazzových profesionálů.",
+"fetched": "2026-12-30",
+"link": "https://www.redutajazzclub.cz/artists-cs/ella-fitzgerald-the-voice-of-jazz-forever-resona",
+"slots": [
+{
+"date": "2026-10-23",
+"time": "19:00"
+},
+{
+"date": "2026-11-02",
+"time": "19:00"
+},
+{
+"date": "2026-11-13",
+"time": "19:00"
+},
+{
+"date": "2026-11-16",
+"time": "19:00"
+},
+{
+"date": "2026-11-23",
+"time": "19:00"
+},
+{
+"date": "2026-11-30",
+"time": "19:00"
+},
+{
+"date": "2026-12-04",
+"time": "19:00"
+},
+{
+"date": "2026-12-11",
+"time": "21:15"
+},
+{
+"date": "2026-12-14",
+"time": "21:15"
+},
+{
+"date": "2026-12-21",
+"time": "19:00"
+},
+{
+"date": "2027-01-16",
+"time": "19:00"
+},
+{
+"date": "2027-01-18",
+"time": "19:00"
+}
+]
 },
 "https://prague.eu/cs/akce/extraliga-ledniho-hokeje-zapasy-hc-sparta-praha-v-o2-arene/": {
 "booking": "https://www.hcsparta.cz/vstupenky.asp",
@@ -654,13 +690,6 @@
 "link": "https://www.ethera.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/frank-sinatra-friends-live-show/": {
-"booking": "https://www.ticketportal.cz/event/FRANK-SINATRA-FRIENDS",
-"description": "Dopřejte si návrat do zlaté éry Las Vegas. Frank Sinatra & Friends Live Show přiváží 29. prosince do pražského O2 universa večer plný nestárnoucích hitů, noblesy a šarmu legendárního Rat Packu. V podání světově oceňovaného tria Stephena Triffitta, Marka Adamse a George Daniela Longa zazní skladby, které změnily historii populární hudby.",
-"fetched": "2026-12-29",
-"link": "https://www.o2universum.cz/events/frank-sinatra-friends-live-show-from-las-vegas/?lang=cs",
-"slots": []
-},
 "https://prague.eu/cs/akce/gulliverovy-cesty/": {
 "booking": "https://www.mestskadivadlaprazska.cz/inscenace/2131/gulliverovy-cesty/",
 "description": "Rodinné představení podle slavného fantastického cestopisu propojující loutky, masky, činohru a hudební divadlo.",
@@ -754,11 +783,38 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/jakub-jan-ryba-ceska-mse-vanocni-2/": {
-"booking": null,
-"description": "Tradiční Česká mše vánoční Jakuba Jana Ryby rozezní na Boží hod vánoční prostor Pražského jezulátka, kostela Panny Marie Vítězné. Jedno z nejoblíbenějších děl české vánoční hudby zazní v podání sólistů, smíšeného sboru a orchestru pod vedením Janka Makaria. Dobrovolné vstupné podpoří humanitární pomoc Ukrajině.",
-"fetched": "2026-12-22",
-"link": "https://pragjesu.cz/j-j-ryba-ceska-mse-vanocni/",
+"https://prague.eu/cs/akce/jan-spaleny-aspm/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/jan-spaleny-a-s-p-m-26",
+"description": "Zpěvák a pianista Jan Spálený je otcem jedné z živých podob českého blues. Jako multiinstrumentalista a multižánrový hudebník hrál kromě klavíru v dětství i na housle a po „prokymácení se“ pubertou objevil dixieland, první bránu do světa jazzu a improvizace. Využíval střídavě trombón, tubu, barytonsaxofon a v šestapadesátém roce svého věku se začal učit hrát na kornet. V průběhu let hrával dixieland, rock´n´roll, rhythm & blues, s bratrem Petrem měli kapely Hipp´s a Apollobeat, hostoval v popových souborech i ve vážné hudbě.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzdock.cz/cs/koncert/jan-spaleny-a-s-p-m-26",
+"slots": []
+},
+"https://prague.eu/cs/akce/jazz-harmony-collective/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Zažijte večer, kde se autentický jazz tradičního swingu prolíná s improvizací a živou energií v podání kapely Jazz Harmony Collective v klubu Jazz Republic. Kvarteto vedené saxofonistou Bedřichem Šmardou, známým svou precizní swingovou frázi a jedinečnou schopností propojit klasický styl 30. let s moderní jazzovou energií,přináší do pražského klubu hudbu, která má šarm, rytmus i hloubku.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-12-19",
+"time": "20:00"
+},
+{
+"date": "2026-12-26",
+"time": "20:00"
+},
+{
+"date": "2027-01-14",
+"time": "20:00"
+}
+]
+},
+"https://prague.eu/cs/akce/jazz-union/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Lídrem jazzové formace je Jaroslav Friedl, uctívaný kytarista s tak citlivým přístupem k hudbě, že ani v nejmenším nelze rozpoznat jeho původně matematické vzdělání absolventa ČVUT. Na české scéně se proslavil především svým desetiletým působením v kapele Illustratosphere zpěváka Dana Bárty. O čistě jazzovém přístupu k věci pak svědčí jeho účinkování s multiinstrumentalistou Baharatou Rajnoškem.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzrepublic.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/jenicek-a-marenka-2/": {
@@ -796,11 +852,11 @@
 "link": "https://www.judogalaples.cz/",
 "slots": []
 },
-"https://prague.eu/cs/akce/justin-lavash/": {
-"booking": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
-"description": "V Čechách žijící britský fingerstyle kytarista — kytarista mimořádného talentu a uznávaný zpěvák/skladatel Justin Lavash oslaví vydání svého nového alba Witness v Jazz Docku. Album je bohatou směsí jemného šansonu a chytlavých rytmů, inspirované rozmanitou směsicí vlivů, jako jsou funk, hip hop, folk a francouzský šanson. Koncerty Lavashe jsou fascinující cestou napříč hudebními žánry a styly, dokonale provedené s vnímavými texty, procítěným hlasem a mistrovskou hrou na kytaru. Kromě skladeb z nového alba se můžeme těšit také na klasické písně z Lavashova repertoáru.",
-"fetched": "2026-12-21",
-"link": "https://www.jazzdock.cz/cs/koncert/justin-lavash-11",
+"https://prague.eu/cs/akce/juwana-jenkins-and-her-all-star-mojo-band/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/juwana-jenkins-and-her-all-star-mojo-band-1-6",
+"description": "Charismatická americká bluesová zpěvačka Juwana Jenkins byla některými kritiky označena jako „královna blues“ a její živá vystoupení jim dávají za pravdu. Juwana natočila singl Long Time a představila krátký film, zachycující 20 let, které strávila na evropských pódiích. Zpěvačka se zastřeným a chraplavým hlasem vystupuje jako frontmanka vlastní kapely All-Star Mojo Band a proslavila se také na albu Charlieho Slavíka The Blues Keep You Alive. Vystoupení Juwany jsou velmi spontánní, plné vášně a pozitivní energie.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzdock.cz/cs/koncert/juwana-jenkins-and-her-all-star-mojo-band-1-6",
 "slots": []
 },
 "https://prague.eu/cs/akce/kabaret-hurvajz/": {
@@ -949,26 +1005,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/koncert-v-rudolfinu-mistri-klasicke-hudby/": {
-"booking": "https://www.rudolfinum.cz/event/33197--mistri-klasicke-hudby/",
-"description": "Hodinové koncerty Parnas Ensemble v Sukově síni Rudolfina.",
-"fetched": "2026-12-21",
-"link": "https://www.rudolfinum.cz/event/33197--mistri-klasicke-hudby/",
-"slots": [
-{
-"date": "2026-12-01",
-"time": "19:00"
-},
-{
-"date": "2026-12-26",
-"time": "19:00"
-},
-{
-"date": "2026-12-28",
-"time": "19:00"
-}
-]
-},
 "https://prague.eu/cs/akce/koncerty-v-zrcadlove-kapli/": {
 "booking": "https://www.viamusica.cz/cs/misto-akce/klementinum-zrcadlova-kaple",
 "description": "Zrcadlová kaple Klementina, jeden z nejvýznamnějších barokních interiérů Prahy, představuje důstojné a akusticky výjimečné prostředí pro pravidelné koncerty klasické hudby. Návštěvníci zde mohou v reprezentativním prostoru zdobeném mramorem, zrcadly a bohatou freskovou výmalbou vyslechnout špičková hudební vystoupení, zahrnující tvorbu předních českých i světových skladatelů, jako jsou Vivaldi, Mozart, Bach či Beethoven. Kaple, jež je součástí historického komplexu Klementina, nabízí jedinečnou možnost propojit kulturní zážitek s architektonickým skvostem evropského baroka.",
@@ -988,42 +1024,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/kouzelna-rybovka-mateje-formana/": {
-"booking": "https://fok.cz/kouzelna-rybovka-2026",
-"description": "Tradiční české Vánoce v neobyčejné divadelní podobě přináší Kouzelná Rybovka v nastudování Matěje Formana. Oblíbená Česká mše vánoční od Jakub Jan Ryba ožívá v poetickém scénickém zpracování plném loutek, barevných kulis a hravé imaginace, která oslovuje děti i dospělé. Pod taktovkou Zdeňka Klaudy a v podání Symfonický orchestr hl. m. Prahy FOK vzniká kouzelný vánoční příběh, jenž spojuje hudbu, divadlo i emoce a vrací publikum do světa dětské fantazie.",
-"fetched": "2026-12-24",
-"link": "https://fok.cz/kouzelna-rybovka-mateje-formana-https://fok.cz/kouzelna-rybovka-2026",
-"slots": [
-{
-"date": "2026-12-25",
-"time": "15:00"
-},
-{
-"date": "2026-12-25",
-"time": "18:00"
-}
-]
-},
-"https://prague.eu/cs/akce/kouzelna-rybovka-v-obecnim-dome/": {
-"booking": "https://fok.cz/rybovka-2026",
-"description": "Česká mše vánoční Jakuba Jana Ryby neodmyslitelně patří k českým vánočním svátkům. V režii Matěje Formana však ožívá úplně jinak. Vedle orchestru, sboru a sólistů se rozhýbe kouzelný svět loutek, který vás přenese v čase, abyste mohli vyprávění Rybovy mše prožít na vlastní oči. Obklopeni věrným vyobrazením klasického českého betléma můžeme sledovat příběh zrození Ježíše Krista a následné putování pastýřů do Betléma. Toto poetické představení s pestrobarevnými kulisami, dřevěnými loutkami, kostýmovanými pěvci a zářící hvězdnou oblohou zazní ve Smetanově síni Obecního domu.",
-"fetched": "2026-12-22",
-"link": "https://fok.cz/rybovka-2026",
-"slots": [
-{
-"date": "2026-12-22",
-"time": "16:00"
-},
-{
-"date": "2026-12-22",
-"time": "19:30"
-},
-{
-"date": "2026-12-23",
-"time": "10:00"
-}
-]
-},
 "https://prague.eu/cs/akce/kristalova-zahrada-3/": {
 "booking": null,
 "description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
@@ -1031,33 +1031,12 @@
 "link": "https://www.botanicka.cz/clanky/akce/kristalova-zahrada-i-rozzarene-sklenene-instalace",
 "slots": []
 },
-"https://prague.eu/cs/akce/laco-deczi/": {
-"booking": "https://www.jazzdock.cz/cs/hledat/deczi",
-"description": "Legendární trumpetista, žijící již mnoho let v USA, přijíždí opět do České republiky a jednou ze zastávek jeho turné bude také Jazz Dock. Od svého vstupu na profesionální hudební scénu před více než padesáti lety byl Laco Deczi jejím enfant terrible a punc výjimečnosti mu zůstal dodnes.",
-"fetched": "2026-12-21",
-"link": "https://www.jazzdock.cz/cs/hledat/laco",
-"slots": [
-{
-"date": "2026-10-16",
-"time": "22:00"
-},
-{
-"date": "2026-10-30",
-"time": "22:00"
-},
-{
-"date": "2026-12-25",
-"time": "22:00"
-},
-{
-"date": "2026-12-26",
-"time": "22:00"
-},
-{
-"date": "2026-12-27",
-"time": "20:00"
-}
-]
+"https://prague.eu/cs/akce/kristina-bartas-red-landscape-ft-petra-brabencova-jure-pukl-2/": {
+"booking": "https://www.jazzdock.cz/cs/koncert/kristina-barta-red-landscape-1",
+"description": "Projekt Kristina Barta’s Red Landscape představuje výrazné a energické uskupení současné evropské jazzové scény vedené pianistkou, skladatelkou a bandleaderkou Kristinou Barta (MgA. Kristýna Urbánková Bárta). Kvintet stojí na silné autorské tvorbě a mimořádné souhře pěti osobitých hudebníků, jejichž interakce vytváří napětí, hloubku i spontánní svobodu. Hudba projektu vychází z hlubokého porozumění jazzové tradici i klasickým kořenům své leaderky, které se zde proměňují v moderní, otevřený a mezinárodně srozumitelný hudební jazyk.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzdock.cz/cs/koncert/kristina-barta-red-landscape-1",
+"slots": []
 },
 "https://prague.eu/cs/akce/ladovy-vanoce-na-marianskem/": {
 "booking": null,
@@ -1199,13 +1178,6 @@
 "link": "https://www.dscgallery.com",
 "slots": []
 },
-"https://prague.eu/cs/akce/marz/": {
-"booking": "https://www.jazzdock.cz/cs/koncert/marz-9",
-"description": "Nezávislá jazz-popová kapela jménem MarZ — hudební vesmír zpěvačky, kytaristky a písničkářky Markéty Zdeňkové. Její písně se pohybují na orbitě témat od upřímných zpovědí přes žertovné hříčky až po šamanský rituál. Píše převážně v češtině a má schopnost vytvořit nápadité melodie a zároveň zachovat přirozenost svého mateřského jazyka. Díky tomu nachází stále se rozrůstající publikum napříč žánry i generacemi.",
-"fetched": "2026-12-21",
-"link": "https://www.jazzdock.cz/cs/koncert/marz-9",
-"slots": []
-},
 "https://prague.eu/cs/akce/midnight-pilgrims/": {
 "booking": "https://www.jazzrepublic.cz/cz/program",
 "description": "To nejlepší, co může jazzový koncert divákům nabídnout, je sdílený zážitek z hudební improvizace. A právě tu nabídne koncert Midnight Pilgrims v Jazz Republic. Lídrem kapely je Lukáš Chejn, jehož absolutní zaujetí pro hru hypnotizuje publikum stejně jako jeho osobité jazzové improvizace, často překračující obvyklé hranice žánru. Kytarista s rockovou energií, který se vypracoval takřka jako samouk k mimořádnému muzikantství, je úzce spjat s Českým národním symfonickým orchestrem. Sólo Lukáše Chejna můžete slyšet také na albu Freedom Over Everything Vince Mendozy, které v roce 2021 získalo dvě nominace na Grammy.",
@@ -1241,6 +1213,13 @@
 "description": "'Světlo a pohyb' jsou hlavní téma letošní výstavy. Uvidíte tedy zatím největší množství mechanických betlémů, které jsme kdy vystavovali. A i světel a světýlek si také užijete více, než kdy jindy. Vystavujeme především práce současných betlemářů. Betlémy pečlivě vybíráme z celé ČR tak, abychom Vám představili využití různých materiálů a pestrost technologií. Vedle nových betlémů vystavujeme i renovace starších betlémů.  Tvorba betlémů v Čechách byla a je velmi oblíbená. Je tedy z čeho vybírat. Těšíme se, že vás naše expozice bude inspirovat k vlastní tvorbě betlémů, případně i ke společnému vystavování.",
 "fetched": "2026-12-24",
 "link": "https://brevnovskyklaster.cz",
+"slots": []
+},
+"https://prague.eu/cs/akce/monika-melcova-film-bustera-keatona/": {
+"booking": null,
+"description": "Varhannice Monika Melcová rozezní Smetanovu síň živou improvizací k legendárnímu němému filmu Sherlock Jr. Bustera Keatona. Pražští symfonikové FOK tak přinášejí originální koncertní zážitek, v němž se klasická hudba setkává s filmovou klasikou a každý večer vzniká jedinečné, neopakovatelné provedení.",
+"fetched": "2026-12-30",
+"link": "https://fok.cz/melcova",
 "slots": []
 },
 "https://prague.eu/cs/akce/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/": {
@@ -1308,6 +1287,22 @@
 "fetched": "2026-12-29",
 "link": "https://www.viamusica.cz/cs/akce-detail/novorocni-koncert-u-sv-jakuba/2027-01-01-16-00",
 "slots": []
+},
+"https://prague.eu/cs/akce/novorocni-koncert-symfonicky-orchestr-ceskeho-rozhlasu/": {
+"booking": "https://socr.rozhlas.cz/novorocni-koncert-9605307",
+"description": "Novoroční koncert Symfonického orchestru Českého rozhlasu pod vedením Václava Lukse zahájí rok 2027 ve slavnostním duchu barokní a klasicistní hudby. V Dvořákově síni Rudolfina zazní díla Françoise Francœura, Wolfganga Amadea Mozarta a Josepha Haydna, sólově se představí ukrajinsko-německá sopranistka Kateryna Kasper. Program plný taneční energie, virtuózních árií i dramatických emocí vyvrcholí baletní hudbou z Mozartova Idomenea.",
+"fetched": "2026-12-30",
+"link": "https://socr.rozhlas.cz/novorocni-koncert-9605307",
+"slots": [
+{
+"date": "2027-01-02",
+"time": "10:00"
+},
+{
+"date": "2027-01-02",
+"time": "19:30"
+}
+]
 },
 "https://prague.eu/cs/akce/novorocni-koncert-v-kostele-sv-mikulase/": {
 "booking": "https://www.viamusica.cz/cs/akce-detail/novorocni-koncert/2027-01-01-17-00",
@@ -1535,6 +1530,34 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/privilege-of-the-blue/": {
+"booking": "https://www.jazzrepublic.cz/cz/program",
+"description": "Přijďte si vychutnat živou koncertní atmosféru do klubu Jazz Republic! Privilege of the Blue přináší energickou směs jazzu, rocku a blues s brilantními sóly kytaristy Karela Bárty a jeho kapely profesionálních hudebníků.",
+"fetched": "2026-12-30",
+"link": "https://www.jazzrepublic.cz",
+"slots": [
+{
+"date": "2026-11-22",
+"time": "20:00"
+},
+{
+"date": "2026-11-29",
+"time": "20:00"
+},
+{
+"date": "2026-12-14",
+"time": "20:00"
+},
+{
+"date": "2026-12-20",
+"time": "20:00"
+},
+{
+"date": "2027-01-03",
+"time": "20:00"
+}
+]
+},
 "https://prague.eu/cs/akce/ptak-ohnivak/": {
 "booking": "https://www.riseloutek.cz/hoste/ptak-ohnivak/",
 "description": "Nejmladší princ, celý život odstrkovaný a přehlížený, se vydává na dalekou cestu pro ptáka Ohniváka, aby zachránil svého stárnoucího otce a celé království. Cestou potká moudrou Lišku a díky ní nakonec získá nejen ptáka Ohniváka, koně Zlatohříváka a zlatovlasou pannu, ale také moudrost, odvahu a sebevědomí.",
@@ -1556,13 +1579,6 @@
 "description": "Galerie U lávky zve na výstavu Mishmash, výběr z různorodé tvorby dvojice textilních výtvarníků.  Hlavní slovo zde mají unikátní autorské techniky: vazebné tapiserie, šité obrazy, hračky i prostorová socha Na hraně, tkaná z hliníkových drátů a barevné drátěné paličkované krajky. Důstojným doplňkem výstavy jsou fotografie dalších autorských hliníkových tkanin a padesát společných PF linorytových grafik.  Radka Vodáková-Šrotová a Vlastimil Vodák výrazně obohatili české textilní výtvarnictví díky svým originálním autorským technikám a odvaze posouvat hranice tradičního řemesla.",
 "fetched": "2026-12-29",
 "link": "https://www.mctroja.cz/galerie-u-lavky/",
-"slots": []
-},
-"https://prague.eu/cs/akce/rybovka-na-hlavaku/": {
-"booking": null,
-"description": "23. prosince ve 13 hodin se vstupní hala hlavního nádraží opět promění v neobvyklou koncertní scénu. Tradiční Rybovka na hlaváku nabídne již 26. ročník společného provedení České mše vánoční Jakuba Jana Ryby, do něhož se může zapojit každý bez ohledu na hudební zkušenosti. Vítáni jsou zpěváci, instrumentalisté i posluchači, kteří si chtějí vychutnat jedinečnou atmosféru jednoho z nejoblíbenějších českých vánočních hudebních děl. Setkání se uskuteční v severní části vstupní haly hlavního nádraží. Známé melodie zazní v netradičním prostředí dopravního uzlu a připomenou, že vánoční čas je především obdobím sdílení, setkávání a společné radosti z hudby.",
-"fetched": "2026-12-22",
-"link": "https://www.cd.cz/stanice/5457076",
 "slots": []
 },
 "https://prague.eu/cs/akce/scandi/": {
@@ -1607,18 +1623,11 @@
 "link": "https://www.silvestrovskederby.cz/vstupenky",
 "slots": []
 },
-"https://prague.eu/cs/akce/slavnostni-vanocni-koncert-2/": {
-"booking": "https://online.colosseumticket.cz/ct/standard/Hall/Index/4192158/O1_plu_cbYtTaf62evoi2h_plu_Gfw_rov__rov__xcodex_AGA1gFbU4wiWQi1FQlJ7El5hIcv16rn3xZYikg__?",
-"description": "Slavnostní vánoční koncert v Rudolfinu se v roce 2026 uskuteční na Boží hod vánoční, tedy v pátek 25. prosince 2026 od 20:00 hodin ve Dvořákově síni. Pod taktovkou dirigenta Jana Šrámka vystoupí Orchestr symfoniků z Prahy. Diváci se mohou těšit na slavné skladby klasické hudby od Bedřicha Smetany, Wolfganga Amadea Mozarta či Georgese Bizeta, přičemž vrcholem večera bude Dvořákova Novosvětská symfonie.",
-"fetched": "2026-12-24",
-"link": "https://online.colosseumticket.cz/ct/standard/Hall/Index/4192158/O1_plu_cbYtTaf62evoi2h_plu_Gfw_rov__rov__xcodex_AGA1gFbU4wiWQi1FQlJ7El5hIcv16rn3xZYikg__?",
-"slots": []
-},
-"https://prague.eu/cs/akce/svatojakubske-vanoce/": {
+"https://prague.eu/cs/akce/soubory/": {
 "booking": null,
-"description": "Prožijte druhý svátek vánoční v atmosféře baziliky sv. Jakuba. Tradiční koncert Svatojakubské Vánoce nabídne výběr českých i evropských vánočních skladeb, pastorel a koled, které rozezní jeden z nejkrásnějších pražských chrámových prostor. Vedle sopránu, houslí a flétny zazní také majestátní zvuk největších pražských varhan v podání Ireny Chřibkové. Na programu jsou díla, která vytvoří slavnostní hudební mozaiku vrcholícího vánočního času.",
-"fetched": "2026-12-25",
-"link": "https://auditeorganum.cz/koncerty/svatojakubske-vanoce-26-12-2026-v-16-00-hodin/",
+"description": "Vychutnejte si pestrý hudební program v podání talentovaných studentů Westbourne Grammar School z australského Melbourne. V kostele sv. Mikuláše na Staroměstském náměstí zazní klasická, tradiční i jazzová hudba v podání školního orchestru, sboru a smyčcových, žesťových a jazzových souborů. Pod vedením dirigentů Andrewa Wernera a Stephanie Thom se můžete těšit na skladby od Bacha a Beethovena až po jazzové legendy Thelonia Monka a Duka Ellingtona.",
+"fetched": "2026-12-30",
+"link": "https://www.svmikulas.cz",
 "slots": []
 },
 "https://prague.eu/cs/akce/swing-into-the-new-year/": {
@@ -1679,12 +1688,61 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa/": {
-"booking": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
-"description": "Pan L. A. Davison, původem z Oklahomy, kde získal hudební vzdělání je nejen skvělý zpěvák, ale též omračující showman. Do Reduty tentokrát přijde se svým zbrusu novým projektem, na kterém se podílí celá řada nejlepších českých hudebníků. Uslyšíte legendy soulu a jazzu, od Raye Charlese po Jamese Browna, v neotřelých aranžích a skvělém provedení.",
-"fetched": "2026-12-26",
-"link": "https://www.redutajazzclub.cz/artists-cs/the-ultimate-jazz-soul-funk-experience-with-lee-andrew-davison-usa",
-"slots": []
+"https://prague.eu/cs/akce/to-nejlepsi-z-klasiky/": {
+"booking": "https://www.praguemusic.cz/",
+"description": "Koncerty The Best of Classics v Obecním domě zvou na večer plný nejslavnějších melodií klasické hudby. Ve Smetanově síni vystupuje Prague Music Orchestra, soubor složený z hráčů předních českých orchestrů, jako jsou Symfonický orchestr Českého rozhlasu, Česká filharmonie nebo PKF – Prague Philharmonia. Program nabízí výběr ikonických skladeb světového repertoáru od baroka po romantismus — zazní hudba autorů jako Wolfgang Amadeus Mozart, Antonio Vivaldi, Johann Sebastian Bach či Antonín Dvořák. V jedinečné secesní atmosféře sálu tak vzniká nezapomenutelný hudební zážitek, který představuje to nejlepší z klasické hudby v podání špičkových českých muzikantů.",
+"fetched": "2026-12-30",
+"link": "https://www.praguemusic.cz/",
+"slots": [
+{
+"date": "2026-10-19",
+"time": "20:00"
+},
+{
+"date": "2026-10-30",
+"time": "20:00"
+},
+{
+"date": "2026-11-04",
+"time": "20:00"
+},
+{
+"date": "2026-12-02",
+"time": "20:00"
+},
+{
+"date": "2026-12-07",
+"time": "20:00"
+},
+{
+"date": "2026-12-28",
+"time": "18:00"
+},
+{
+"date": "2027-01-04",
+"time": "20:00"
+}
+]
+},
+"https://prague.eu/cs/akce/to-nejlepsi-z-mazarta-dvoraka/": {
+"booking": "https://www.praguemusic.cz/",
+"description": "Koncert Prague Music Orchestra ve Smetanově síni Obecního domu.",
+"fetched": "2026-12-30",
+"link": "https://www.praguemusic.cz/",
+"slots": [
+{
+"date": "2026-12-28",
+"time": "20:00"
+},
+{
+"date": "2027-01-05",
+"time": "19:00"
+},
+{
+"date": "2027-01-13",
+"time": "19:00"
+}
+]
 },
 "https://prague.eu/cs/akce/tri-kralove-v-zoo/": {
 "booking": null,
@@ -1788,57 +1846,6 @@
 }
 ]
 },
-"https://prague.eu/cs/akce/vanocni-koncert-consortium-pragense-orchestra/": {
-"booking": "https://vstupenkaonline.cz/praha-20261225-vanocni-koncert/?fbclid=IwY2xjawWSAItleHRuA2FlbQIxMABwZG9mAXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR9sJJoksJL7fbcYRyFsTlGyMgAxfWtIO9XciQUw5m8csGjovNp41zLGdt2jUQ_aem_t7h-gU2olYveB0sF_pUsVA",
-"description": "Nechte se unést kouzlem Vánoc v prostředí pražského Kostela U Salvátora! V pátek 25. prosince 2026 od 17:00 vás Consortium Pragense Orchestra společně se sopranistkou Štěpánkou Heřmánkovou a trumpetistou Miroslavem Laštovkou pozve na sváteční hudební cestu od barokních mistrů přes slavné světové melodie až po tradiční vánoční koledy.",
-"fetched": "2026-12-18",
-"link": "https://www.kostelusalvatora.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-koncert-j-j-ryba-ceska-mse-vanocni-2/": {
-"booking": "https://goout.net/cs/vanocni-koncert-j-j-ryba-ceska-mse-vanocni/szouuoy/",
-"description": "Rybova Česká mše vánoční patří k neodmyslitelným symbolům českých Vánoc. Ve vánočním čase zazní v Dvořákově síni Rudolfina v podání předních sólistů, Komorního sboru EN ARCHÉ, Smíšeného pěveckého sboru Česká píseň a Komorního orchestru Vladimíra Sommera pod taktovkou Vojtěcha Jouzy. Slavnostní program doplní také moravské vánoční pastorely, které společně s oblíbenou „Rybovkou“ navodí výjimečnou atmosféru adventního období.",
-"fetched": "2026-12-24",
-"link": "https://www.rudolfinum.cz/event/38877-vanocni-koncert-j-j-ryba-ceska-mse-vanocni/",
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-koncert-jakub-jan-ryba-ceska-mse-vanocni/": {
-"booking": "https://bsop.enigoo.cz/app/tickets/events/34",
-"description": "Česká mše vánoční bývá uváděná také jako mše „Hej, mistře“, nebo lidově „Rybovka“. Děj má zasazený do českého prostředí, pro svou prostotu a radostnou svěží atmosféru zůstává srozumitelnou a přístupnou širokému obecenstvu. Vánoční klasika v podání Bohemian Symphony Orchestra Prague, Bohemian Choir Prague a předních českých sólistů které povede šéfdirigent orchestru Martin Šanda.",
-"fetched": "2026-12-25",
-"link": "https://www.bsop.eu/events/vanocni-koncert-ceska-mse-vanocni/",
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-koncert-na-starem-meste-prazskem/": {
-"booking": "https://www.bsop.eu/events/vanocni-koncert-26-12-2026/",
-"description": "Kostel U Salvátora rozezní vánoční a klasické melodie v podání členů Bohemian Symphony Orchestra Prague. Komorní koncert nabídne svátečně laděný, a přesto dokonale pestrý hudební mix. Nebudou v něm chybět tradiční vánoční skladby jako O Holy Night Adopha Adama nebo Gruberova Silent Night, kterou všichni znají pod názvem Tichá noc. Na své si přijdou také milovníci těch největších mistrů světové klasiky. Vivaldiho Čtvero ročních dob či Pachelbelův Kánon patří mezi nejznámější díla klasické hudby vůbec.",
-"fetched": "2026-12-25",
-"link": "https://www.kostelusalvatora.cz",
-"slots": []
-},
-"https://prague.eu/cs/akce/vanocni-koncert-v-kostele-sv-mikulase/": {
-"booking": null,
-"description": "Na první a druhý svátek vánoční se v kostele sv. Mikuláše uskuteční tradiční vánoční koncerty. V programu zazní Česká mše vánoční „Hej, mistře!“ od Jakuba Jana Ryby, jedno z nejznámějších děl české hudební tradice.",
-"fetched": "2026-12-25",
-"link": "https://www.stnicholas.cz/kalendar-akci/vanocni-koncert-7/",
-"slots": [
-{
-"date": "2026-12-25",
-"time": "17:00"
-},
-{
-"date": "2026-12-26",
-"time": "17:00"
-}
-]
-},
-"https://prague.eu/cs/akce/vanocni-koncert-v-kostele-sv-salvatora-corelli-a-rybova-ceska-mse-vanocni/": {
-"booking": "https://www.viamusica.cz/cs/akce-detail/j-j-ryba-ceska-mse-vanocni-s-welcome-drinkem/2026-12-23-15-00",
-"description": "Česká mše vánoční Jakuba Jana Ryby zazní v kostele U Salvátora na Starém Městě v podání komorního orchestru Benedictus, komorního sboru Adalbert a sólistů. Sváteční program doplní Corelliho Vánoční koncert, Rybova Pastorela Slavíček, koleda Narodil se Kristus Pán a vánoční griotka na uvítanou.",
-"fetched": "2026-12-22",
-"link": "https://www.kostelusalvatora.cz",
-"slots": []
-},
 "https://prague.eu/cs/akce/vanocni-koncerty-v-tynskem-chramu/": {
 "booking": "https://colosseumticket.cz/cs/akce/Z-mwuML2SkGpW7wGv0skoQ-vanocni-koncert-v-tynskem-chramu#visible=15",
 "description": "Vánoční atmosféra, slavné skladby klasické hudby a jedinečné prostředí historického Týnského chrámu na Staroměstském náměstí. Vánoční koncert v podání The Prague Philharmonic Chamber Orchestra nabídne díla Händela, Vivaldiho, Bacha či Mozarta i oblíbené vánoční koledy. Dopřejte si výjimečný hudební zážitek v srdci vánoční Prahy.",
@@ -1928,38 +1935,6 @@
 {
 "date": "2026-12-31",
 "time": "15:00"
-}
-]
-},
-"https://prague.eu/cs/akce/vanocni-koncerty-ve-kostele-sv-martina-ve-zdi/": {
-"booking": null,
-"description": "Adventní a vánoční čas v kostele u Martina ve zdi tradičně rozezní cyklus svátečních koncertů. Přijďte se zastavit uprostřed předvánočního shonu a zaposlouchat se do hudby, která přináší ztišení, radost i atmosféru Vánoc v prostoru historického pražského chrámu.",
-"fetched": "2026-12-21",
-"link": "https://martinvezdi.e-cirkev.cz/koncerty-a-akce/koncerty/vanocni-koncerty-2026/",
-"slots": [
-{
-"date": "2026-12-12",
-"time": "17:00"
-},
-{
-"date": "2026-12-13",
-"time": "17:00"
-},
-{
-"date": "2026-12-19",
-"time": "17:00"
-},
-{
-"date": "2026-12-20",
-"time": "17:00"
-},
-{
-"date": "2026-12-25",
-"time": "17:00"
-},
-{
-"date": "2026-12-26",
-"time": "17:00"
 }
 ]
 },
