@@ -32,45 +32,6 @@
 "link": "https://etcgalerie.cz",
 "slots": []
 },
-"https://prague.eu/cs/akce/barokni-podvecery-magnificat/": {
-"booking": "https://online.colosseum.eu/barokni-podvecery/standard/Hall/Index/4625906/_plu_zExeSW9Z31pRldPdMe_plu_gg_rov__rov__xcodex_AGA1gFbU4wgMCSRs8kxYC8q69lcJadCC9JNFCw__?",
-"description": "Závěrečný koncert cyklu Barokní podvečery přinese slavnostní setkání s hudbou Johanna Sebastiana Bacha a Jana Dismase Zelenky. V podání Collegia Marianum a předních sólistů zazní výběr z duchovní tvorby obou mistrů, vrcholící Zelenkovým monumentálním Magnificat, které v atmosféře vánočního času nabídne jedinečný zážitek plný radosti, kontemplace i hudební virtuozity.",
-"fetched": "2026-12-30",
-"link": "https://www.baroknipodvecery.cz/koncert/magnificat/",
-"slots": []
-},
-"https://prague.eu/cs/akce/basic-quartet/": {
-"booking": "https://www.jazzrepublic.cz/cz/program",
-"description": "Jazz Republic zve na večer s The Basic Quartet, jazzovým uskupením vedeným basovým virtuosem Filipem Spáleným, které patří k výrazným formacím české jazzové scény. Kapela složená z vynikajících profesionálních hudebníků nabídne publiku večer plný živé energie a jazzových standardů.",
-"fetched": "2026-12-29",
-"link": "https://www.jazzrepublic.cz",
-"slots": [
-{
-"date": "2026-11-07",
-"time": "20:00"
-},
-{
-"date": "2026-11-18",
-"time": "20:00"
-},
-{
-"date": "2026-11-25",
-"time": "20:00"
-},
-{
-"date": "2026-12-11",
-"time": "20:00"
-},
-{
-"date": "2026-12-13",
-"time": "20:00"
-},
-{
-"date": "2026-12-30",
-"time": "20:00"
-}
-]
-},
 "https://prague.eu/cs/akce/bass-clef-company/": {
 "booking": "https://www.jazzrepublic.cz/cz/program",
 "description": "Na jazzovém večeru v Jazz Republic vystoupí česká formace Bass Clef Company pod vedením kontrabasisty Víta Švece. Lídr skupiny je kontrabasista uznávaný kritikou i publikem, oceňovaný za své inspirující jazzové nahrávky a dlouholetou hudební dráhu. Vít Švec působí na české scéně už od 80. let a jeho mezinárodní zkušenosti jsou zřetelné jak v improvizační energii kapely, tak ve výběru repertoáru, který propojuje jazzové standardy s osobitými aranžemi. Bass Clef Company je rezidentní kapelou Jazz Republic, kde pravidelně vystupuje ve formátu čtyřčlenného jazzového kvartetu tvořeného profesionálními hudebníky.",
@@ -157,6 +118,13 @@
 "time": "20:00"
 }
 ]
+},
+"https://prague.eu/cs/akce/cesky-spolek-pro-komorni-hudbu-guarneri-trio-prague/": {
+"booking": "https://tickets.ceskafilharmonie.cz/ceska-filharmonie/standard/Hall/Index/4208070/3_plu__plu_wtEMDuCRKhi95Qp83Aw_rov__rov__xcodex_AGA1gFbU4wjQE0cUst1TnMg-7O76rIVhR7r6OA__?",
+"description": "Guarneri Trio Prague oslaví v pražském Rudolfinu ve Dvořákově síni čtyřicet let společného působení. Soubor složený z předních českých interpretů, Čeňka Pavlíka, Marka Jerieho a Ivana Klánského, uvede výběr vrcholných děl klasicismu a romantismu od Josepha Haydna, Ludwiga van Beethovena a Felixe Mendelssohna Bartholdyho. Posluchače čeká večer komorní hudby v podání ansámblu, který patří k jvýrazným českým komorním souborům současnosti.",
+"fetched": "2026-12-31",
+"link": "https://www.ceskafilharmonie.cz/event/35615-cesky-spolek-pro-komorni-hudbu-guarneri-trio-prague/",
+"slots": []
 },
 "https://prague.eu/cs/akce/cesky-spolek-pro-komorni-hudbu-smetanovo-trio/": {
 "booking": "https://tickets.ceskafilharmonie.cz/ceska-filharmonie/standard/Hall/Index/4208064/XNJqtGuJaVy8SW64Kv51lA_rov__rov__xcodex_AGA1gFbU4wj5m7YVUglvdRoilXFK6tHixsDcWw__?",
@@ -500,6 +468,118 @@
 {
 "date": "2027-03-05",
 "time": "17:30"
+}
+]
+},
+"https://prague.eu/cs/akce/farmarske-trhy-naplavka/": {
+"booking": null,
+"description": "Každou sobotu ožívá náplavka na břehu Vltavy jedním z největších farmářských trhů v republice, kde více než devadesát stánků nabízí čerstvé produkty od prověřených pěstitelů, chovatelů a výrobců. K pohodové sobotě patří bohatá gastronomie, kvalitní káva a živá hudba, které spolu s výhledem na Pražský hrad vytvářejí jedinečnou tržní atmosféru.",
+"fetched": "2026-12-31",
+"link": "https://www.farmarsketrziste.cz",
+"slots": [
+{
+"date": "2026-07-04",
+"time": "08:00"
+},
+{
+"date": "2026-07-11",
+"time": "08:00"
+},
+{
+"date": "2026-07-18",
+"time": "08:00"
+},
+{
+"date": "2026-07-25",
+"time": "08:00"
+},
+{
+"date": "2026-08-01",
+"time": "08:00"
+},
+{
+"date": "2026-08-08",
+"time": "00:00"
+},
+{
+"date": "2026-08-15",
+"time": "08:00"
+},
+{
+"date": "2026-08-22",
+"time": "08:00"
+},
+{
+"date": "2026-08-29",
+"time": "08:00"
+},
+{
+"date": "2026-09-05",
+"time": "08:00"
+},
+{
+"date": "2026-09-12",
+"time": "08:00"
+},
+{
+"date": "2026-09-19",
+"time": "08:00"
+},
+{
+"date": "2026-09-26",
+"time": "08:00"
+},
+{
+"date": "2026-10-03",
+"time": "08:00"
+},
+{
+"date": "2026-10-10",
+"time": "08:00"
+},
+{
+"date": "2026-10-17",
+"time": "08:00"
+},
+{
+"date": "2026-10-24",
+"time": "08:00"
+},
+{
+"date": "2026-10-31",
+"time": "08:00"
+},
+{
+"date": "2026-11-07",
+"time": "08:00"
+},
+{
+"date": "2026-11-14",
+"time": "08:00"
+},
+{
+"date": "2026-11-21",
+"time": "08:00"
+},
+{
+"date": "2026-11-28",
+"time": "08:00"
+},
+{
+"date": "2026-12-05",
+"time": "08:00"
+},
+{
+"date": "2026-12-12",
+"time": "08:00"
+},
+{
+"date": "2026-12-19",
+"time": "08:00"
+},
+{
+"date": "2027-01-30",
+"time": "08:00"
 }
 ]
 },
@@ -1024,6 +1104,13 @@
 }
 ]
 },
+"https://prague.eu/cs/akce/kostelni-slavnosti/": {
+"booking": null,
+"description": "Oslavu nádherné hudby i krásy našich kostelů nabízí jedinečný kulturní projekt s názvem Kostelní slavnosti, který připravuje vynikající pěvkyně Markéta Fassati ve spolupráci s Prahou 1 a Prahou 5. Prostřednictvím volného cyklu koncertů nahlédnou milovníci hudby každý měsíc do sakrálních staveb, kde budou představeny skladby české i světové klasické hudby. Další z koncertů se tentokrát uskuteční v kostele sv. Martina ve zdi.",
+"fetched": "2026-12-31",
+"link": "https://kostelnislavnosti.cz",
+"slots": []
+},
 "https://prague.eu/cs/akce/kristalova-zahrada-3/": {
 "booking": null,
 "description": "Botanická zahrada hl. m. Prahy připravuje třetí ročník výstavy Křišťálová zahrada. Zimní expozice se promění v jedinečnou galerii současného sklářského a vůbec výtvarného umění. Od 27. listopadu 2026 do 14. února 2027 se mezi živými rostlinami objeví skleněné květy, sochy a rozsáhlé umělecké instalace. Vedle tvorby sklářského mistra Jiřího Pačinka a jeho syna Jiřího Pačinka mladšího se letos představí také sochař Michal Trpák, sklář Ondřej Novotný a nizozemský umělec Hans van Bentem. Novinkou budou rovněž světelné instalace společnosti Preciosa Lighting. Výstavu doplní večerní osvětlení, hudební kompozice od Prague Philharmonia a nová videoprojekce vznikající ve spolupráci se studenty Vysoké školy uměleckoprůmyslové v Praze. Kulturní význam akce opět podtrhne záštita České komise pro UNESCO.",
@@ -1222,6 +1309,13 @@
 "link": "https://fok.cz/melcova",
 "slots": []
 },
+"https://prague.eu/cs/akce/mozart-bach-gluck/": {
+"booking": "https://pkf.enigoo.cz/app/tickets/events/551",
+"description": "Prague Philharmonia zve 19. ledna 2027 do Dvořákovy síně Rudolfina na večer věnovaný vrcholným dílům hudebního klasicismu. Program zahrne tvorbu Wolfganga Amadea Mozarta, Christopha Willibalda Glucka a Johanna Christiana Bacha a představí hudbu plnou elegance, lyriky i dramatického výrazu. Sólistou koncertu bude uznávaný britský kontratenorista Hugh Cutting, který patří k nejvýraznějším pěvcům své generace.",
+"fetched": "2026-12-31",
+"link": "https://www.prgphil.cz/33-sezona/orchestralni-cyklus/a5-mozart-bach-gluck",
+"slots": []
+},
 "https://prague.eu/cs/akce/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/": {
 "booking": "https://zdjc.cz/cs/program/muzi-ve-zbrani-aneb-cela-zemeplocha-jest-jevistem/",
 "description": "Divadelní fantasy z podivného i podivuhodného města Ankh-Morporku, které ohrožuje neznámá, ozbrojená postava. Místní občanské nepokoje může uklidnit jen přímý potomek bývalých králů, současný člen Noční hlídky, adoptovaný trpaslík, desátník Karotka. Ten však o získání takového postu nestojí… Po čem tedy touží?",
@@ -1252,13 +1346,6 @@
 "time": "19:30"
 }
 ]
-},
-"https://prague.eu/cs/akce/nadilka-u-zvirat/": {
-"booking": null,
-"description": "Od 28. do 30. prosince se mohou návštěvníci těšit na netradiční podívanou, při které zvířata dostanou desítky neprodaných vánočních stromečků. Smrky a jedle jim poslouží jako chutné zpestření jídelníčku, zajímavá hračka nebo podnět k objevování a zábavě. Přijďte se podívat, jak si obyvatelé zoo s vánoční nadílkou poradí!",
-"fetched": "2026-12-25",
-"link": "https://www.zoopraha.cz/aktualne/akce-v-zoo-praha/16480-vanocni-sleva-je-zpet-do-zoo-praha-za-stovku-az-do-konce-prazdnin",
-"slots": []
 },
 "https://prague.eu/cs/akce/neruda-field-neumann/": {
 "booking": null,
@@ -1584,7 +1671,7 @@
 "https://prague.eu/cs/akce/scandi/": {
 "booking": null,
 "description": "Objevte současnou severskou kulturu prostřednictvím oceňovaných filmů z pěti severských zemí. V lednu 2027 se do Prahy vrací přehlídka současné severské kinematografie. Nabídne pestrý výběr filmových žánrů i příběhů, které odrážejí témata rezonující v dnešní severské společnosti. Součástí programu budou také setkání s filmovými tvůrci a diskuse. Filmy se budou promítat nejen v pražských kinech, ale i v dalších městech České republiky.",
-"fetched": "2026-12-23",
+"fetched": "2026-12-31",
 "link": "https://scandifest.cz/kina",
 "slots": []
 },
@@ -1612,7 +1699,7 @@
 "https://prague.eu/cs/akce/silvestrovska-setkani-u-zvirat/": {
 "booking": null,
 "description": "Užijte si poslední den roku v Zoo Praha a nenechte si ujít oblíbená komentovaná krmení a setkání.",
-"fetched": "2026-12-23",
+"fetched": "2026-12-31",
 "link": "https://www.zoopraha.cz/aktualne/akce-v-zoo-praha/16480-vanocni-sleva-je-zpet-do-zoo-praha-za-stovku-az-do-konce-prazdnin",
 "slots": []
 },
@@ -1747,7 +1834,7 @@
 "https://prague.eu/cs/akce/tri-kralove-v-zoo/": {
 "booking": null,
 "description": "Tři králové Kašpar, Melichar a Baltazar jsou v pražské zoo každoročně vítanými hosty. S drobnými dárečky a požehnáním se budou také 6. ledna 2027 toulat areálem.",
-"fetched": "2026-12-23",
+"fetched": "2026-12-31",
 "link": "https://www.zoopraha.cz",
 "slots": []
 },
@@ -1843,34 +1930,6 @@
 {
 "date": "2027-01-03",
 "time": "10:30"
-}
-]
-},
-"https://prague.eu/cs/akce/vanocni-koncerty-v-tynskem-chramu/": {
-"booking": "https://colosseumticket.cz/cs/akce/Z-mwuML2SkGpW7wGv0skoQ-vanocni-koncert-v-tynskem-chramu#visible=15",
-"description": "Vánoční atmosféra, slavné skladby klasické hudby a jedinečné prostředí historického Týnského chrámu na Staroměstském náměstí. Vánoční koncert v podání The Prague Philharmonic Chamber Orchestra nabídne díla Händela, Vivaldiho, Bacha či Mozarta i oblíbené vánoční koledy. Dopřejte si výjimečný hudební zážitek v srdci vánoční Prahy.",
-"fetched": "2026-12-30",
-"link": "https://colosseumticket.cz/cs/akce/Z-mwuML2SkGpW7wGv0skoQ-vanocni-koncert-v-tynskem-chramu#visible=15",
-"slots": [
-{
-"date": "2026-12-12",
-"time": "18:00"
-},
-{
-"date": "2026-12-15",
-"time": "18:00"
-},
-{
-"date": "2026-12-18",
-"time": "18:00"
-},
-{
-"date": "2026-12-22",
-"time": "18:00"
-},
-{
-"date": "2026-12-30",
-"time": "19:30"
 }
 ]
 },
