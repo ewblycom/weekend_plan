@@ -28,7 +28,7 @@
 "https://prague.eu/cs/akce/bara-mrazkova-charge-flipping/": {
 "booking": null,
 "description": "Co se stane s nerostem, když se jeho význam začne odvíjet od očekávání budoucnosti?    Sólová výstava Báry Mrázkové zkoumá, jak se nerostné materiály proměňují ve vědecky měřitelné a ekonomicky obchodovatelné hodnoty.    Audiovizuální esej a imerzivní instalace odhalují způsoby, jimiž se komplexita přírodních materiálů převádí do dat a parametrů, které určují jejich význam pro současné i budoucí technologie. Výstava se zaměřuje na způsoby, jakými jsou nerosty zobrazovány a představovány trhu, a zároveň na to, jak se při tomto procesu vytrácí jejich materiální původ a širší ekologické, ekonomické a geopolitické souvislosti. Otevírá tak otázku, jak hodnotu nerostů vedle jejich fyzických vlastností určují také potřeby technologií a představy o budoucnosti.",
-"fetched": "2026-12-25",
+"fetched": "2027-01-02",
 "link": "https://etcgalerie.cz",
 "slots": []
 },
@@ -1680,6 +1680,13 @@
 "link": "https://www.mctroja.cz/galerie-u-lavky/",
 "slots": []
 },
+"https://prague.eu/cs/akce/rudolfinsky-ples/": {
+"booking": null,
+"description": "Ojedinělý ples s neopakovatelnou atmosférou renesanční slavnosti. Název akce odkazuje na rudolfinskou Prahu, která byla evropským centrem a kde se potkávaly různé hudební i taneční styly. Tančí se za svitu svíček na živou akustickou hudbu hranou na dobové nástroje. Pobýt může každý, tanečník i netanečník. Stačí obléci si oděv ve stylu evropské renesance či raného baroka a vydat se s námi na cestu časem. Zatímco tanečníci předvedou své hbité nožky ve víru tance, netančící mohou ochutnávat dobroty dle dochovaných receptur, poslouchat libý dívčí zpěv za doprovodu loutny či gamby nebo si zahrát staré společenské hry jako jsou karty, kostky nebo vrchcáby.",
+"fetched": "2027-01-02",
+"link": "https://www.rudolfinskyples.cz/",
+"slots": []
+},
 "https://prague.eu/cs/akce/scandi/": {
 "booking": null,
 "description": "Objevte současnou severskou kulturu prostřednictvím oceňovaných filmů z pěti severských zemí. V lednu 2027 se do Prahy vrací přehlídka současné severské kinematografie. Nabídne pestrý výběr filmových žánrů i příběhů, které odrážejí témata rezonující v dnešní severské společnosti. Součástí programu budou také setkání s filmovými tvůrci a diskuse. Filmy se budou promítat nejen v pražských kinech, ale i v dalších městech České republiky.",
@@ -1914,7 +1921,7 @@
 "https://prague.eu/cs/akce/valentyna-janu-hold-your-keys-tight/": {
 "booking": null,
 "description": "Výstava Hold Your Keys Tight představuje Valentýnu Janů jako autorku, která dlouhodobě zkoumá, jakými gesty, rytmy a postoji si ženy a queer lidé vytváří viditelnost ve veřejném prostoru, a která tuto otázku nyní přenáší do nočního města, tedy do prostředí, v němž se zranitelnost a svoboda těla prolínají nejzřetelněji. Název výstavy odkazuje k nenápadnému, ale přesto všeobecně srozumitelnému gestu klíčů sevřených mezi prsty, k tiché strategii sebeobrany, kterou si mnohé ženy osvojují cestou domů po setmění a která zároveň připomíná, že samozřejmost nočního pohybu nebyla nikdy rozdělena rovným dílem. Ústředním prvkem instalace je hybridní film, jehož námět se zrodil během autorčiny rezidence v newyorském Pioneer Works, scénář následně vznikal na rezidenci LaunchPad ve Francii a natáčení proběhlo v roce 2026 během rezidence v ISCP v New Yorku. Jeho hlavní postavou je stylizovaná hrdinka čerpající z noirové estetiky i z archetypu superhrdinky, která si však namísto role femme fatale, definované fascinací mužského pohledu (male gaze), určuje vlastní svébytnost. Ztvárňuje ji střídavě několik performerek, a Keywoman se tak místo portrétu jedné ženy stává zrcadlem kolektivní zkušenosti. Její cesta vede bytem, ulicemi nočního New Yorku i abstraktní tmou studia, a v jejím pohybu se kriticky přepisují historické figury flâneura a nightwalkera, pro něž byla svoboda toulat se městem samozřejmostí, ale pouze z mužské perspektivy.",
-"fetched": "2026-12-25",
+"fetched": "2027-01-02",
 "link": "https://www.meetfactory.cz/cs",
 "slots": []
 },
